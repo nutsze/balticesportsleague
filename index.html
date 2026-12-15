@@ -49,12 +49,12 @@ input{width:100%;padding:14px;border:1px solid #507a99;border-radius:10px;color:
 @media(max-width:1100px){header{padding:7px 16px;justify-content:space-between}.tools button.menu{display:grid}nav{display:none}nav.open{display:grid;background:#07172c;border:1px solid var(--line);border-radius:18px;position:absolute;top:65px;left:0;right:0;padding:14px}.title{margin-top:32px}.art{background-position:66% center}}
 @media(max-width:620px){.title span{display:none}.filters button{padding:10px 8px;gap:4px;font-size:12px}.filters{gap:0;margin-bottom:16px}.filters b{font-size:10px;width:15px;line-height:15px}.art{height:225px;background-position:76% center}.word{font-size:8.6vw;left:4%;bottom:3px}.word em{-webkit-text-stroke:1px #ddfaff}.info,.banner,.panel{padding:16px}.info p{font-size:12px}.numbers strong{font-size:16px}.numbers small{font-size:11px}.banner{align-items:flex-start;flex-direction:column;gap:13px}.badge{top:13px;left:13px;font-size:11px}.tools{gap:7px}.tools .btn{font-size:12px;padding:9px 11px}header{gap:6px;min-height:52px}h2{font-size:21px}.tabbar button{font-size:12px;padding:9px}.row{font-size:14px}.row small{font-size:12px}#route{display:grid}#route span{display:none}footer{margin-top:32px}.arrow{width:30px;height:30px;font-size:18px}.card{border-radius:18px}}
 @media(max-width:365px){.filters b{display:none}.tools .btn{padding:7px}.filters button{padding:9px 7px}}
-</style>
+#join h2{margin:0 24px 12px 0}#join p,#signup label{font-size:14px;line-height:1.55}#signup a{color:#adefff;text-decoration:underline}#signup input{margin-top:5px}.accept{display:flex;gap:10px;margin-bottom:16px}.accept input{width:18px;height:18px;flex:none}#letter{background:#071224;border:1px solid #507a99;color:white;width:100%;padding:12px;border-radius:12px;font:inherit;font-size:14px}#draft{margin-top:18px;overflow-wrap:anywhere}#draft .btn{margin-top:10px}#signup .btn{background:#acf0ff;color:#081730;width:100%}</style>
 <body>
 <svg class="glow" viewBox="0 0 1440 940" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="wave" x2="0.5" y2="1"><stop stop-color="#348bea" stop-opacity=".26"/><stop offset="1" stop-color="#1257be" stop-opacity="0"/></linearGradient></defs><g stroke="#479ffb" stroke-opacity=".19" stroke-width="4" fill="url(#wave)"><path d="M900 -60 Q490 20 270 87 T250 490 Q-90 330 -70 95Z"/><path d="M540 -80 Q80 100 180 260 T-60 430V-80Z"/><path d="M1500 350 Q1500 710 1170 728 T1020 1010H1510Z"/></g></svg>
 <header><a class="brand" href="#home" aria-label="Главная BEL">BEL</a>
 <nav><a href="#home">Турниры</a><a href="#calendar">Расписание</a><a href="#grid">Сетка</a><a href="#prizes">Призы</a><a href="#veto">Вето карт</a><a href="#docs">Регламент</a></nav>
-<div class="tools"><button aria-label="Поиск" onclick="searchBox.showModal()"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button><button class="btn" onclick="join.showModal()">Как участвовать</button><button class="menu" aria-label="Меню" onclick="document.querySelector('nav').classList.toggle('open')">☰</button></div></header>
+<div class="tools"><button aria-label="Поиск" onclick="searchBox.showModal()"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button><button class="btn" onclick="join.showModal()">Подать заявку</button><button class="menu" aria-label="Меню" onclick="document.querySelector('nav').classList.toggle('open')">☰</button></div></header>
 <div class="wrap"><div class="title"><h1>Турниры</h1><span>COUNTER-STRIKE 2　 /　 5×5</span></div>
 <main id="home"><div class="filters"><button>Предстоящие <b>1</b></button><button>Идут <b>0</b></button><button>Завершены <b>0</b></button></div>
 <a class="card" href="#open"><div class="art"><span class="badge">Предстоящий</span><div class="word">BEL OPEN <em>SEASON 1</em></div></div>
@@ -63,7 +63,7 @@ input{width:100%;padding:14px;border:1px solid #507a99;border-radius:10px;color:
 <div class="numbers"><div><strong>8 команд</strong><small>Вместимость</small></div><div><strong>250 ₽</strong><small>Взнос за команду</small></div><div><strong>1 500 ₽</strong><small>Призовой фонд</small></div></div></div></a>
 <div class="panel" id="empty" hidden><h2></h2><p>Посмотри ближайший сезон BEL Open.</p><button class="btn" onclick="filters[0].click()">К турнирам</button></div>
 <div class="banner"><div><b>Из OPEN в MAIN</b><p>Оба финалиста проходят в основной дивизион без повторной квалификации.</p></div><a class="btn" href="#grid">Путь в MAIN　→</a></div></main>
-<section id="open" class="panel" hidden><h2>21–25 декабря 2026 · CS2 5×5</h2><p>Восемь команд, две группы по четыре состава. Внутри группы каждый играет с каждым в BO1. Две лучшие команды каждой группы проходят в полуфиналы BO3. Гранд-финал — BO5.</p><p>Плановый срок заявок — 19 декабря, 23:59 МСК. Взнос — 250 ₽ за команду. Если команд меньше восьми, организатор может продлить набор до 30 дней.</p><div class="tabbar"><button onclick="join.showModal()">Как участвовать</button><a class="btn" href="#calendar">Расписание</a><a class="btn" href="#prizes">Призы</a><a class="btn" href="#docs">Регламент</a></div></section>
+<section id="open" class="panel" hidden><h2>21–25 декабря 2026 · CS2 5×5</h2><p>Восемь команд, две группы по четыре состава. Внутри группы каждый играет с каждым в BO1. Две лучшие команды каждой группы проходят в полуфиналы BO3. Гранд-финал — BO5.</p><p>Плановый срок заявок — 19 декабря, 23:59 МСК. Взнос — 250 ₽ за команду. Если команд меньше восьми, организатор может продлить набор до 30 дней.</p><div class="tabbar"><button onclick="join.showModal()">Подать заявку</button><a class="btn" href="#calendar">Расписание</a><a class="btn" href="#prizes">Призы</a><a class="btn" href="#docs">Регламент</a></div></section>
 <dialog id="searchBox"><button class="close" aria-label="Закрыть" onclick="searchBox.close()">×</button><h2>Поиск по лиге</h2><input placeholder="Турнир, расписание, регламент…" aria-label="Поиск по лиге" id="query"><div id="results"></div></dialog>
 <section hidden class="panel" id="calendar"><h2>Расписание</h2><div class="tabbar"><button aria-pressed="true">Все этапы</button><button aria-pressed="false">Группы</button><button aria-pressed="false">Плей-офф</button></div><div id="rows"></div><p class="note">Время московское. Капитаны согласуют начало каждого матча. Резервный день — 26 декабря.</p></section>
 <aside hidden class="panel" id="prizes"><h2>Призовые места</h2><div class="row"><span class="num medal">01</span><b>800 ₽</b><span class="prize">+ слот в MAIN</span></div><div class="row"><span class="num" style="color:#cad6e4">02</span><b>450 ₽</b><span class="prize">+ слот в MAIN</span></div><div class="row"><span class="num" style="color:#e79572">03</span><b>250 ₽</b></div><p>Оба финалиста выходят в ближайший сезон BEL MAIN без повторной квалификации.</p></aside>
@@ -72,8 +72,21 @@ input{width:100%;padding:14px;border:1px solid #507a99;border-radius:10px;color:
 <section hidden class="panel" id="docs"><h2>Документы турнира</h2>
 <a class="row" href="BEL_Open_Season_1.pdf" download><b>Регламент BEL Open Season 1</b><small>PDF ↓</small></a>
 <a class="row" href="BEL_Reglament.pdf" download><b>Общий регламент лиги</b><small>PDF ↓</small></a>
-</section><footer>© 2026 Baltic Esports League <span>balticesportsleague.online</span><a href="#home">Наверх ↑</a></footer></div>
-<dialog id="join"><button class="close" aria-label="Закрыть" onclick="join.close()">×</button><h2>Как участвовать</h2><p>Онлайн-регистрация пока закрыта.</p><p>1. Подготовьте состав из пяти игроков. Можно добавить двух запасных и тренера.</p><p>2. Согласуйте доступное время на 21–25 декабря по Москве и проверьте подключение к CYBERSHOKE.</p><p>3. После открытия набора капитан подаёт заявку по регламенту. Взнос — 250 ₽ с команды после подтверждения.</p><a class="btn" href="BEL_Open_Season_1.pdf" download>Скачать регламент ↓</a></dialog><script>
+</section><footer>© 2026 Baltic Esports League <a href="#home">Наверх ↑</a></footer></div>
+<dialog id="join"><button class="close" aria-label="Закрыть" onclick="join.close()">×</button><h2>Заявка на BEL Open</h2>
+<p>Season 1 · 21–25 декабря 2026 · 250 ₽ за команду</p>
+<p id="deadline">Предварительная регистрация до 19 декабря, 23:59 МСК. Место подтверждает организатор в личных сообщениях Telegram.</p>
+<form id="signup">
+<label>Название команды<input name="team" required maxlength="45" pattern=".*\S.*" placeholder="Например, Baltic Five"></label>
+<label>Когда можете играть 21–25 декабря (МСК)<input name="hours" required maxlength="130" pattern=".*\S.*" placeholder="Будни после 19:00, выходные с 14:00"></label>
+<p>Укажи только название команды и время. Состав согласуем отдельно. Отправь заявку в личные сообщения Telegram-канала BEL.</p>
+<p><a href="BEL_Reglament.pdf" target="_blank" rel="noopener">Общий регламент ↗</a> · <a href="BEL_Open_Season_1.pdf" target="_blank" rel="noopener">Правила сезона ↗</a></p>
+<label class="accept"><input required type="checkbox">У нас есть пять игроков, я принимаю правила турнира.</label>
+<button class="btn">Подготовить заявку →</button></form>
+<div id="draft" hidden><p><strong>Осталось отправить заявку</strong></p><p>Скопируй текст ниже и отправь его в личные сообщения Telegram-канала BEL. Сайт не отправляет заявку автоматически.</p>
+<textarea readonly id="letter" rows="6" aria-label="Текст заявки"></textarea>
+<button class="btn" id="copyText">Скопировать</button></div>
+</dialog><script>
 const schedule=[['15–19 дек','Приём заявок','до 23:59',0],['20 дек','Подтверждение и взнос','до 16:00',0],['20 дек','Жеребьёвка','19:00',0],['20 дек','Публикация пар','20:00',0],['21 дек','Группы · тур 1','BO1',1],['22 дек','Группы · тур 2','BO1',1],['23 дек','Группы · тур 3','BO1',1],['24 дек','Полуфиналы','BO3',2],['25 дек','Матч за третье место','BO3',2],['25 дек','Гранд-финал','BO5',2]];
 const tabs=document.querySelectorAll('#calendar .tabbar button');
 tabs.forEach((b,i)=>b.onclick=()=>{tabs.forEach(t=>t.setAttribute('aria-pressed',String(t===b)));document.querySelector('#rows').innerHTML=schedule.filter(x=>!i||i===x[3]).map(([d,n,f])=>'<div class="row"><time>'+d+'</time><b>'+n+'</b><small>'+f+'</small></div>').join('')});tabs[0].click();
@@ -121,4 +134,21 @@ el('query').oninput=()=>{
  if(!list.children.length)list.textContent='Ничего не найдено';
 };
 el('query').oninput();
+</script><script>
+(()=>{
+const get=id=>document.getElementById(id),form=get('signup'),draft=get('draft'),letter=get('letter'),copy=get('copyText');
+function expired(){
+ if(Date.now()<Date.parse('2026-12-20T00:00:00+03:00'))return false;
+ form.hidden=draft.hidden=true;get('deadline').textContent='Срок подачи заявок истёк.';return true
+}
+expired();
+form.oninput=()=>{draft.hidden=true;copy.textContent='Скопировать'};
+form.onsubmit=e=>{
+ e.preventDefault();if(expired())return;
+ const data=new FormData(form);
+ letter.value=['Заявка на BEL Open Season 1','Команда — '+data.get('team').trim(),'Время игр (МСК) — '+data.get('hours').trim(),'Пять игроков есть. Правила принимаю.'].join('\r\n');
+ draft.hidden=false;draft.scrollIntoView({block:'end'})
+};
+copy.onclick=async()=>{try{await navigator.clipboard.writeText(letter.value);copy.textContent='Скопировано'}catch{letter.select();copy.textContent='Скопируй выделенный текст'}};
+})();
 </script></html>
