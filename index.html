@@ -1,49 +1,81 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="BEL Open Season 1 — турнир Baltic Esports League по CS2. Расписание, призовые места, формат и регламент."><title>BEL Open Season 1 — Baltic Esports League</title>
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Турниры CS2 — Baltic Esports League</title>
+<meta name="description" content="BEL Open Season 1 — турнир Baltic Esports League по CS2. Расписание, призовые места, формат и регламент.">
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#f5f9ff;background:#070e19;font:16px/1.5 Arial,sans-serif;--ice:#59e5ff;--line:#253245}a,button{color:inherit;text-decoration:none;cursor:pointer;font:inherit}button{background:none;border:none}a:hover,button:hover{color:var(--ice)}.wrap{width:min(88%,1210px);margin:auto}header,.row,nav,.stats,.actions,footer,.tabbar{display:flex;align-items:center}header,footer,.row{justify-content:space-between}header{height:80px}nav{gap:36px;font-size:14px;font-weight:bold}.brand{display:flex;align-items:center;gap:14px}.brand strong{position:relative;font:italic 1000 37px/1 Arial;letter-spacing:-3px;transform:skew(-7deg);-webkit-text-stroke:1.6px}.brand strong:after{content:'';position:absolute;bottom:-4px;left:-3px;width:108%;height:7px;border-top:3px solid var(--ice);border-radius:60%;transform:rotate(-5deg)}.brand small{font:bold 10px/1.15 Arial;letter-spacing:1px;color:#c2d0e3}.outline,.btn{border:1px solid #53667c;padding:13px 22px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;gap:18px;font-size:15px;font-weight:bold}.btn{background:var(--ice);color:#061424;border-color:transparent}.btn:hover{background:#aaf3ff;color:#061424}.outline:hover{border-color:var(--ice)}.outline span,.btn span{font-size:21px;line-height:1}header .outline{font-size:14px;padding:10px 18px;color:var(--ice);border-color:#327588}
-.hero{background:linear-gradient(0deg,#070e19 0%,transparent 29%),linear-gradient(90deg,#03102188,transparent 70%),url(coast.png) center 30%/cover;border-top:1px solid #223043}.copy{padding:clamp(54px,5vw,82px) 0 74px}.tag,dt,.num,.meta{font:bold 12px/1.4 monospace;text-transform:uppercase;letter-spacing:1.4px;color:var(--ice)}.tag{display:flex;align-items:center;gap:12px}.tag:before{content:'';width:30px;border-top:2px solid}.tag i{color:#829bb5;font-style:normal}h1{font:italic 1000 clamp(68px,7.8vw,118px)/.93 Arial;letter-spacing:-.06em;transform:skew(-3deg);margin:24px 0 19px;-webkit-text-stroke:.025em}h1 em{color:var(--ice)}p{color:#bdcbde}.copy p{font-size:18px;margin:0 0 27px}.actions{gap:14px;flex-wrap:wrap}.stats{margin:-22px 0 0;background:#101d2eea;border:1px solid #27374d;border-radius:12px;padding:25px 0}.stats div{padding:0 3%;width:25%;border-right:1px solid #304056}.stats div:last-child{border:0}dt{color:#9eafc6;font-size:11px}dd{font-size:clamp(18px,2vw,29px);font-weight:bold;margin:5px 0 0;letter-spacing:-.04em}main{display:grid;grid-template-columns:1.55fr 1fr;gap:6%;padding:48px 0}h2{font-size:29px;letter-spacing:-1px;margin:0 0 20px}.row{padding:18px 0;border-top:1px solid var(--line);gap:10px}.row b{flex:1}.row time{width:26%;color:#a6bad2}.row small,footer{color:#95aac4}.row small{font:13px monospace}.num{font-size:17px;width:32px}.medal{color:#ffcb77}.prize{color:var(--ice);font-weight:bold}.tabbar{gap:8px;margin-bottom:16px}.tabbar button{font-size:13px;padding:7px 12px;background:#142236;border-radius:5px}.tabbar [aria-pressed=true]{color:var(--ice);background:#143747}aside p,details p{font-size:15px}details{border-top:1px solid var(--line);padding:17px 0}summary{cursor:pointer;font-weight:bold}footer{margin-top:42px;padding:26px 0;border-top:1px solid var(--line);gap:18px;flex-wrap:wrap;font-size:14px}dialog{background:#101d2e;color:white;border:1px solid #34465b;border-radius:14px;padding:30px;width:min(92%,510px)}dialog::backdrop{background:#020811ce}dialog .outline,dialog .btn{width:100%;margin-top:12px}dialog button{float:right;font-size:24px}.note{font-size:13px;color:#9eb3cd}.menu{display:none}
-@media(max-width:850px){nav{display:none}header{height:68px}.menu{display:block;font-size:23px}nav.open{position:absolute;top:68px;display:grid;z-index:5;left:0;right:0;background:#101d2e;padding:22px 6%;gap:16px}main{grid-template-columns:1fr;gap:36px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:18px 0}.stats div{width:auto;padding:0 12%}.stats div:nth-child(even){border:0}.hero{background-position:73% center}.copy{background:linear-gradient(90deg,#031021e6,transparent);width:100%;padding-left:6%}.brand small{display:none}.copy p{font-size:16px;max-width:65%}h1{font-size:clamp(48px,12vw,80px)}.actions .outline,.actions .btn{font-size:14px;padding:12px;gap:8px}.tag{font-size:10px}.row{font-size:14px}.row small{font-size:11px}header .outline{margin-left:auto;margin-right:12px}.actions{gap:8px}h2{font-size:25px}.tag:before{width:16px}}
-
-body{background:#edf3fa;color:#0b1c38;--ice:#0755bc;--line:#c5d3e2;background-image:radial-gradient(ellipse 52% 410px at 50% 230px,#85c7ff 0%,#c2e0fa 52%,transparent);background-repeat:no-repeat}
-header{margin:18px auto!important;background:#ffffff94;border:1px solid #fff;border-radius:48px;height:65px;padding:0 25px;position:relative;z-index:3}
-.brand small,.note,footer,.row time,.row small,dt,p{color:#465973}
-.hero{background:none;border:0;overflow:hidden}.copy{padding:10px 0 58px;text-align:center;background:none}
-.tag,.actions{justify-content:center}.tag:before{display:none}.tag{color:#174a87;letter-spacing:1px}
-h1{font-size:clamp(34px,5vw,77px);margin:16px auto;line-height:1;transform:none;letter-spacing:-.05em}
-.copy p{margin:0 auto 22px;max-width:95%;color:#374d67}
-.outline,.btn{border-radius:40px}.btn,header .outline{background:#0b2145;color:white;border:1px solid #0b2145}.btn:hover,header .outline:hover{background:#115fbf;color:white}.outline{border-color:#a8bed6}
-.stats,dialog,nav.open{background:#fff;color:#0b2145;border-color:#dbe5f1}.stats div{border-color:#dbe5f1}.stats{border-radius:21px;box-shadow:0 12px 30px #2245750c}
-.tabbar button,#seeds button,#maps button{background:#dce7f3;border-radius:22px;padding:8px 14px}
-.tabbar [aria-pressed=true],#seeds [aria-pressed=true]{background:#102849;color:#fff}
-.emblem{margin:0 auto 19px;position:relative;width:min(78vw,360px);height:clamp(150px,15vw,220px);display:grid;place-items:center;filter:drop-shadow(0 20px 14px #084a8460)}
-.emblem strong{font:italic 1000 min(28vw,142px)/1 Arial;-webkit-text-stroke:2px #0e366a;letter-spacing:-.09em;transform:skew(-9deg) rotate(-8deg) translateX(-6%);background:linear-gradient(165deg,#061831 10%,#25629e 39%,#00102d 41%,#00225c 70%,#60dbff);background-clip:text;color:transparent;filter:drop-shadow(1px 2px 0 white) drop-shadow(4px 6px 0 #174880)}
-.emblem i{position:absolute;width:100%;height:66%;border:3px solid #0c427a;border-radius:100%;transform:rotate(15deg);box-shadow:0 2px 1px white,inset 0 2px 1px #fff}
-.emblem i:last-child{clip-path:inset(61% 0 0 0)}
-.emblem i:before,.emblem i:after{content:'';position:absolute;top:20%;left:5%;width:17px;height:17px;border-radius:50%;background:radial-gradient(circle at 30% 20%,white,#1464b6 37%,#00112c 75%)}
-.emblem i:after{left:92%;top:71%;width:25px;height:25px}
-aside{background:#071526;color:white;border-radius:20px;padding:26px;align-self:start;--line:#304256}aside p{color:#c6d6e5}.prize{color:#6edfff}
-#grid,.veto{margin-bottom:44px;background:white;padding:28px;border-radius:22px}
-#seeds,#maps,#route{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-#route{margin-top:22px;gap:24px}#route span{color:#4681c6}
-.veto{background:linear-gradient(90deg,#021325ed,#0719329c),url(coast.png) center/cover;color:white;--line:#526e8d}
-.veto p{color:#d1e4ff}#maps button{background:#183354db;border:1px solid #91c6ee77;border-radius:9px;min-height:65px;flex:auto;font-weight:bold}
-#maps{margin-bottom:20px}#maps button:hover,.veto button:hover{color:#60ecff}#maps button:disabled{text-decoration:line-through;opacity:.5}#maps .winner:disabled{opacity:1;color:#041726;background:#73deff;text-decoration:none}
-@media(max-width:850px){.copy{padding:0 4% 48px}header{padding:0 12px;width:95%!important}.brand strong{font-size:28px}header .outline{font-size:12px;padding:8px 10px;gap:5px;margin-right:2px}h1{font-size:7vw}.tag{font-size:9px;letter-spacing:0}.wrap{width:93%}.tabbar{flex-wrap:wrap}.tabbar button{padding:7px 10px}.stats div{padding:0 8%}.stats dd{font-size:16px}.veto,#grid,aside{padding:18px}#route{display:grid;gap:5px}#route span{display:none}.row b{min-width:0}nav.open{top:70px;border-radius:16px}main{grid-template-columns:minmax(0,1fr)}.copy{width:100%}}
+*{box-sizing:border-box}body{margin:0;color:#f5f9ff;background:#030914;font:15px/1.5 Arial,sans-serif;--line:#ffffff1a;--ice:#73e5ff;--dim:#a4b5cb}
+body:before{content:'';position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse 50% 70% at 15% 0%,#11497d99,transparent),radial-gradient(ellipse 45% 45% at 85% 94%,#0b487060,transparent),linear-gradient(147deg,#081933,#040917 49%,#040c1b)}
+.glow{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;filter:blur(6px)}
+a,button{color:inherit;text-decoration:none;background:none;border:0;cursor:pointer;font:inherit;padding:0}
+a:hover,button:hover{color:var(--ice)}button:focus-visible,a:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+[hidden]{display:none!important}
+header,nav,.tools,.title,.filters,.row,.banner,footer,.tabbar,#seeds,#route,#maps,.numbers{display:flex;align-items:center}
+header,.title,.row,.banner,footer,.numbers{justify-content:space-between}
+header,.filters,.card,.banner,.panel,dialog{background:#050e20db;border:1px solid var(--line);backdrop-filter:blur(16px)}
+header{width:min(92%,1190px);margin:16px auto 0;border-radius:44px;padding:6px 15px 6px 22px;gap:25px;min-height:60px;position:relative;z-index:3}
+.brand{font:italic 1000 29px/1 Arial;letter-spacing:-2px;transform:skew(-9deg);-webkit-text-stroke:1px;position:relative;margin-right:5px}
+.brand:after{content:'';position:absolute;inset:90% -4px auto -3px;height:7px;border-top:3px solid var(--ice);border-radius:60%;transform:rotate(-5deg)}
+nav{gap:4px;margin-right:auto}nav a,.filters button,.tabbar button,#seeds button,.btn{border-radius:40px;padding:11px 17px;font-size:14px;font-weight:600;white-space:nowrap}
+nav a{border:1px solid transparent;color:#c5d0e0}nav a.on{background:#ffffff0b;border-color:#a6eaff;color:white}
+.tools{gap:18px}.tools button:not(.btn),.menu{display:grid;place-items:center;width:30px;height:36px}.tools button.menu{display:none}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#1a3b5f;color:#adefff}.btn:hover{background:#26557d;color:white}
+.wrap{width:min(93%,1270px);margin:0 auto}.title{border-bottom:1px solid var(--line);margin:40px 0 18px;padding-bottom:17px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,3.3vw,54px);letter-spacing:-.05em;line-height:1.15}h2{font-size:24px;letter-spacing:-.035em}p,small,footer{color:var(--dim)}.title span{font:bold 12px monospace;letter-spacing:1px;color:#99b2ce}
+.filters{border-radius:40px;padding:4px;width:max-content;max-width:100%;gap:3px;margin-bottom:24px}
+.filters button{display:flex;align-items:center;gap:10px;color:#bbcadc}.filters [aria-pressed=true],.tabbar [aria-pressed=true],#seeds [aria-pressed=true]{background:#e8f8ff;color:#07152a}
+.filters b{font:700 11px/18px Arial;background:#8299b948;border-radius:50%;width:18px}
+.card{display:block;width:100%;text-align:left;border-radius:24px;overflow:hidden;box-shadow:0 12px 45px #0003}
+.card:hover{border-color:#6ad9ff85;color:white}.card:hover .arrow{background:var(--ice);color:#001222}
+.art{height:clamp(300px,30vw,415px);background:linear-gradient(0deg,#02133288,transparent 55%),linear-gradient(100deg,#001239b0,transparent 75%),url(coast.png) center 32%/cover;position:relative;overflow:hidden}
+.badge{position:absolute;top:20px;left:22px;border-radius:18px;background:#e5f7ff;color:#091c38;font-size:12px;font-weight:700;padding:7px 13px;display:flex;gap:7px;align-items:center}
+.badge:before{content:'';width:7px;height:7px;border-radius:50%;background:#0085bc}
+.word{position:absolute;bottom:0;left:2%;font:italic 1000 clamp(58px,8.35vw,115px)/.79 Arial;letter-spacing:-.065em;white-space:nowrap;text-shadow:0 6px 30px #00234b44}
+.word em{color:transparent;-webkit-text-stroke:1.7px #c7f7ff}
+.info{padding:18px 24px 21px}.arrow{width:40px;height:40px;border:1px solid #ffffff33;border-radius:100%;display:grid;place-items:center;float:right;font-size:24px;transition:.2s}
+.info p{font-size:14px;margin-top:3px}.scale{display:flex;gap:5px;margin:17px 0 12px}.scale i{height:5px;border-radius:3px;background:#20334c;flex:1}
+.numbers div:last-child{text-align:right}.numbers strong{display:block;font-size:18px}.numbers small{font-size:13px}
+.banner,.panel{margin-top:24px;padding:22px 26px;border-radius:21px;gap:20px}.banner{background:linear-gradient(110deg,#12487566,#050c1bee)}.banner p{font-size:14px;margin-top:4px}
+footer{padding:26px 0;border-top:1px solid var(--line);font-size:13px;gap:14px;flex-wrap:wrap;margin-top:54px}
+.row{border-top:1px solid var(--line);padding:17px 0;gap:14px}.row b{flex:1}.row time{width:25%;color:#aac9e0}.row small{font-size:14px}.num{color:#a7cef1}.medal{color:#ffd084}.prize{color:var(--ice)}
+.panel h2,.panel p,dialog p{margin-bottom:16px}.tabbar,#seeds,#maps,#route{flex-wrap:wrap;gap:9px;margin-bottom:20px}
+.tabbar button,#seeds button,#maps button{background:#183354;border-radius:25px;padding:10px 16px}
+#maps button{border-radius:12px;flex:auto;min-height:90px;font-weight:bold}#maps button:disabled{opacity:.5;text-decoration:line-through}#maps .winner:disabled{opacity:1;color:#041726;background:var(--ice);text-decoration:none}
+#route b{background:#0d233d;padding:18px;border-radius:12px;flex:auto}
+dialog{background:#09162a;color:white;width:min(92vw,520px);border-radius:24px;padding:26px;max-height:88vh}
+dialog::backdrop{background:#00091cc9;backdrop-filter:blur(5px)}dialog h2{margin-bottom:16px}.close{float:right;font-size:24px;width:32px}
+input{width:100%;padding:14px;border:1px solid #507a99;border-radius:10px;color:white;background:#071224;font:inherit;margin-bottom:16px}
+#empty{text-align:center;padding:80px 15px}#empty p{margin:10px auto 24px}
+@media(max-width:1100px){header{padding:7px 16px;justify-content:space-between}.tools button.menu{display:grid}nav{display:none}nav.open{display:grid;background:#07172c;border:1px solid var(--line);border-radius:18px;position:absolute;top:65px;left:0;right:0;padding:14px}.title{margin-top:32px}.art{background-position:66% center}}
+@media(max-width:620px){.title span{display:none}.filters button{padding:10px 8px;gap:4px;font-size:12px}.filters{gap:0;margin-bottom:16px}.filters b{font-size:10px;width:15px;line-height:15px}.art{height:225px;background-position:76% center}.word{font-size:8.6vw;left:4%;bottom:3px}.word em{-webkit-text-stroke:1px #ddfaff}.info,.banner,.panel{padding:16px}.info p{font-size:12px}.numbers strong{font-size:16px}.numbers small{font-size:11px}.banner{align-items:flex-start;flex-direction:column;gap:13px}.badge{top:13px;left:13px;font-size:11px}.tools{gap:7px}.tools .btn{font-size:12px;padding:9px 11px}header{gap:6px;min-height:52px}h2{font-size:21px}.tabbar button{font-size:12px;padding:9px}.row{font-size:14px}.row small{font-size:12px}#route{display:grid}#route span{display:none}footer{margin-top:32px}.arrow{width:30px;height:30px;font-size:18px}.card{border-radius:18px}}
+@media(max-width:365px){.filters b{display:none}.tools .btn{padding:7px}.filters button{padding:9px 7px}}
 </style>
-<header class="wrap"><a class="brand" href="#"><strong>BEL</strong><small>BALTIC ESPORTS<br>LEAGUE</small></a><nav><a href="#season">Турнир</a><a href="#calendar">Расписание</a><a href="#grid">Сетка</a><a href="#docs">Регламент</a></nav><button class="outline" onclick="join.showModal()">Как участвовать <span>↗︎</span></button><button aria-label="Меню" class="menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button></header>
-<section class="hero" id="season"><div class="wrap copy"><div class="emblem" aria-hidden="true"><i></i><strong>BEL</strong><i></i></div><div class="tag">BEL OPEN　 /　 SEASON 1　 •　 21–25 ДЕКАБРЯ 2026</div><h1>BALTIC ESPORTS LEAGUE<br><em>COUNTER-STRIKE 2</em></h1><p>Собери пятёрку, пройди групповой этап и выйди в MAIN.</p><div class="actions"><button class="btn" onclick="join.showModal()">Как участвовать <span>→</span></button><a class="outline" href="#docs">Регламент <span>↓</span></a></div></div></section>
-<div class="wrap"><dl class="stats"><div><dt>Призовой фонд</dt><dd>1 500 ₽</dd></div><div><dt>Участники</dt><dd>8 команд</dd></div><div><dt>Взнос за команду</dt><dd>250 ₽</dd></div><div><dt>Заявки до</dt><dd>19 дек · 23:59</dd></div></dl>
-<main><section id="calendar"><h2>Расписание</h2><div class="tabbar"><button aria-pressed="true">Все этапы</button><button aria-pressed="false">Группы</button><button aria-pressed="false">Плей-офф</button></div><div id="rows"></div><p class="note">Время московское. Капитаны согласуют начало каждого матча. Резервный день — 26 декабря.</p></section>
-<aside id="prizes"><h2>Призовые места</h2><div class="row"><span class="num medal">01</span><b>800 ₽</b><span class="prize">+ слот в MAIN</span></div><div class="row"><span class="num" style="color:#cad6e4">02</span><b>450 ₽</b><span class="prize">+ слот в MAIN</span></div><div class="row"><span class="num" style="color:#e79572">03</span><b>250 ₽</b></div><p>Оба финалиста выходят в ближайший сезон BEL MAIN без повторной квалификации.</p></aside></main>
-<section id="grid"><h2>Путь в MAIN</h2><p>Выбери место в группе, чтобы увидеть соперника в полуфинале. Обе команды, победившие в полуфиналах, получают слот в MAIN.</p><div id="seeds"></div><div id="route" aria-live="polite"></div></section>
-<section class="veto"><h2>Тренировка вето · BO1</h2><p>Пробный набор карт. На турнире капитаны проводят пики и баны в лобби CYBERSHOKE.</p><div id="maps"></div><div class="row"><b id="turn" aria-live="polite"></b><button onclick="reset()">Начать заново ↻</button></div></section>
-<section id="docs"><h2>Документы турнира</h2>
+<body>
+<svg class="glow" viewBox="0 0 1440 940" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="wave" x2="0.5" y2="1"><stop stop-color="#348bea" stop-opacity=".26"/><stop offset="1" stop-color="#1257be" stop-opacity="0"/></linearGradient></defs><g stroke="#479ffb" stroke-opacity=".19" stroke-width="4" fill="url(#wave)"><path d="M900 -60 Q490 20 270 87 T250 490 Q-90 330 -70 95Z"/><path d="M540 -80 Q80 100 180 260 T-60 430V-80Z"/><path d="M1500 350 Q1500 710 1170 728 T1020 1010H1510Z"/></g></svg>
+<header><a class="brand" href="#home" aria-label="Главная BEL">BEL</a>
+<nav><a href="#home">Турниры</a><a href="#calendar">Расписание</a><a href="#grid">Сетка</a><a href="#prizes">Призы</a><a href="#veto">Вето карт</a><a href="#docs">Регламент</a></nav>
+<div class="tools"><button aria-label="Поиск" onclick="searchBox.showModal()"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button><button class="btn" onclick="join.showModal()">Как участвовать</button><button class="menu" aria-label="Меню" onclick="document.querySelector('nav').classList.toggle('open')">☰</button></div></header>
+<div class="wrap"><div class="title"><h1>Турниры</h1><span>COUNTER-STRIKE 2　 /　 5×5</span></div>
+<main id="home"><div class="filters"><button>Предстоящие <b>1</b></button><button>Идут <b>0</b></button><button>Завершены <b>0</b></button></div>
+<a class="card" href="#open"><div class="art"><span class="badge">Предстоящий</span><div class="word">BEL OPEN <em>SEASON 1</em></div></div>
+<div class="info"><span class="arrow">→</span><h2>BEL Open Season 1</h2><p>21–25 декабря 2026　·　Онлайн　·　CYBERSHOKE</p>
+<div class="scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="numbers"><div><strong>8 команд</strong><small>Вместимость</small></div><div><strong>250 ₽</strong><small>Взнос за команду</small></div><div><strong>1 500 ₽</strong><small>Призовой фонд</small></div></div></div></a>
+<div class="panel" id="empty" hidden><h2></h2><p>Посмотри ближайший сезон BEL Open.</p><button class="btn" onclick="filters[0].click()">К турнирам</button></div>
+<div class="banner"><div><b>Из OPEN в MAIN</b><p>Оба финалиста проходят в основной дивизион без повторной квалификации.</p></div><a class="btn" href="#grid">Путь в MAIN　→</a></div></main>
+<section id="open" class="panel" hidden><h2>21–25 декабря 2026 · CS2 5×5</h2><p>Восемь команд, две группы по четыре состава. Внутри группы каждый играет с каждым в BO1. Две лучшие команды каждой группы проходят в полуфиналы BO3. Гранд-финал — BO5.</p><p>Плановый срок заявок — 19 декабря, 23:59 МСК. Взнос — 250 ₽ за команду. Если команд меньше восьми, организатор может продлить набор до 30 дней.</p><div class="tabbar"><button onclick="join.showModal()">Как участвовать</button><a class="btn" href="#calendar">Расписание</a><a class="btn" href="#prizes">Призы</a><a class="btn" href="#docs">Регламент</a></div></section>
+<dialog id="searchBox"><button class="close" aria-label="Закрыть" onclick="searchBox.close()">×</button><h2>Поиск по лиге</h2><input placeholder="Турнир, расписание, регламент…" aria-label="Поиск по лиге" id="query"><div id="results"></div></dialog>
+<section hidden class="panel" id="calendar"><h2>Расписание</h2><div class="tabbar"><button aria-pressed="true">Все этапы</button><button aria-pressed="false">Группы</button><button aria-pressed="false">Плей-офф</button></div><div id="rows"></div><p class="note">Время московское. Капитаны согласуют начало каждого матча. Резервный день — 26 декабря.</p></section>
+<aside hidden class="panel" id="prizes"><h2>Призовые места</h2><div class="row"><span class="num medal">01</span><b>800 ₽</b><span class="prize">+ слот в MAIN</span></div><div class="row"><span class="num" style="color:#cad6e4">02</span><b>450 ₽</b><span class="prize">+ слот в MAIN</span></div><div class="row"><span class="num" style="color:#e79572">03</span><b>250 ₽</b></div><p>Оба финалиста выходят в ближайший сезон BEL MAIN без повторной квалификации.</p></aside>
+<section hidden class="panel" id="grid"><h2>Путь в MAIN</h2><p>Выбери место в группе, чтобы увидеть соперника в полуфинале. Обе команды, победившие в полуфиналах, получают слот в MAIN.</p><div id="seeds"></div><div id="route" aria-live="polite"></div></section>
+<section hidden class="panel" id="veto"><h2>Тренировка вето · BO1</h2><p>Пробный набор карт. На турнире капитаны проводят пики и баны в лобби CYBERSHOKE.</p><div id="maps"></div><div class="row"><b id="turn" aria-live="polite"></b><button onclick="reset()">Начать заново ↻</button></div></section>
+<section hidden class="panel" id="docs"><h2>Документы турнира</h2>
 <a class="row" href="BEL_Open_Season_1.pdf" download><b>Регламент BEL Open Season 1</b><small>PDF ↓</small></a>
 <a class="row" href="BEL_Reglament.pdf" download><b>Общий регламент лиги</b><small>PDF ↓</small></a>
-</section><footer>© 2026 Baltic Esports League <span>balticesportsleague.online</span><a href="#season">Наверх ↑</a></footer></div>
-<dialog id="join"><button aria-label="Закрыть" onclick="join.close()">×</button><h2>Как участвовать</h2><p>Онлайн-регистрация пока закрыта.</p><p>1. Подготовьте состав из пяти игроков. Можно добавить двух запасных и тренера.</p><p>2. Согласуйте доступное время на 21–25 декабря по Москве и проверьте подключение к CYBERSHOKE.</p><p>3. После открытия набора капитан подаёт заявку по регламенту. Взнос — 250 ₽ с команды после подтверждения.</p><a class="btn" href="BEL_Open_Season_1.pdf" download>Скачать регламент ↓</a></dialog><script>
+</section><footer>© 2026 Baltic Esports League <span>balticesportsleague.online</span><a href="#home">Наверх ↑</a></footer></div>
+<dialog id="join"><button class="close" aria-label="Закрыть" onclick="join.close()">×</button><h2>Как участвовать</h2><p>Онлайн-регистрация пока закрыта.</p><p>1. Подготовьте состав из пяти игроков. Можно добавить двух запасных и тренера.</p><p>2. Согласуйте доступное время на 21–25 декабря по Москве и проверьте подключение к CYBERSHOKE.</p><p>3. После открытия набора капитан подаёт заявку по регламенту. Взнос — 250 ₽ с команды после подтверждения.</p><a class="btn" href="BEL_Open_Season_1.pdf" download>Скачать регламент ↓</a></dialog><script>
 const schedule=[['15–19 дек','Приём заявок','до 23:59',0],['20 дек','Подтверждение и взнос','до 16:00',0],['20 дек','Жеребьёвка','19:00',0],['20 дек','Публикация пар','20:00',0],['21 дек','Группы · тур 1','BO1',1],['22 дек','Группы · тур 2','BO1',1],['23 дек','Группы · тур 3','BO1',1],['24 дек','Полуфиналы','BO3',2],['25 дек','Матч за третье место','BO3',2],['25 дек','Гранд-финал','BO5',2]];
-const tabs=document.querySelectorAll('.tabbar button');
+const tabs=document.querySelectorAll('#calendar .tabbar button');
 tabs.forEach((b,i)=>b.onclick=()=>{tabs.forEach(t=>t.setAttribute('aria-pressed',String(t===b)));document.querySelector('#rows').innerHTML=schedule.filter(x=>!i||i===x[3]).map(([d,n,f])=>'<div class="row"><time>'+d+'</time><b>'+n+'</b><small>'+f+'</small></div>').join('')});tabs[0].click();
 document.querySelector('nav').onclick=e=>e.currentTarget.classList.remove('open');
 
@@ -60,4 +92,33 @@ function reset(){
  m.onclick=()=>{m.disabled=true;const left=el('maps').querySelectorAll('button:enabled');if(left.length===1){left[0].disabled=true;left[0].className='winner';el('turn').textContent='Играем '+left[0].textContent}else el('turn').textContent='Банит команда '+(left.length%2?'A':'B')+' · осталось банов '+(left.length-1)}
  }}
 reset()
+
+const pages={home:'Турниры',open:'BEL Open Season 1',calendar:'Расписание',prizes:'Призы',grid:'Турнирная сетка',veto:'Вето карт',docs:'Регламент'};
+const filters=[...document.querySelectorAll('.filters button')];
+filters.forEach((b,i)=>b.onclick=()=>{
+ filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+ document.querySelector('.card').hidden=!!i;
+ el('empty').hidden=!i;
+ el('empty').querySelector('h2').textContent=i===1?'Сейчас турниры не идут':'Завершённых турниров пока нет';
+});
+filters[0].click();
+function showPage(){
+ const id=Object.keys(pages).find(k=>location.hash==='#'+k)||'home';
+ for(const key in pages)el(key).hidden=key!==id;
+ document.querySelector('h1').textContent=pages[id];
+ document.title=pages[id]+' — Baltic Esports League';
+ document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+(id==='open'?'home':id)));
+ if(id==='home')filters[0].click();
+ window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',showPage);showPage();
+el('query').oninput=()=>{
+ const list=el('results');list.replaceChildren();
+ for(const [key,name] of Object.entries(pages)){
+ if(!name.toLowerCase().includes(el('query').value.toLowerCase().trim()))continue;
+ const link=document.createElement('a');link.className='row';link.href='#'+key;link.textContent=name+' →';link.onclick=()=>el('searchBox').close();list.append(link);
+ }
+ if(!list.children.length)list.textContent='Ничего не найдено';
+};
+el('query').oninput();
 </script></html>
