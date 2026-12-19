@@ -1,0 +1,264 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BEL • Fantasy CS2</title>
+<style>
+*{box-sizing:border-box}body{background:#091322;color:#edf7ff;font:15px/1.5 system-ui;margin:0 auto;padding:3vw;max-width:1530px}b,h3,a{color:#52e5dc}h1{font-size:clamp(28px,4vw,48px);margin:8px 0;letter-spacing:-.04em}p,summary{color:#a7bfd6}button,input,select{font:inherit;color:inherit;background:#182b43;border:1px solid #33506a;padding:8px 12px;border-radius:7px;margin:3px}button,th,summary{cursor:pointer}button:hover,.on{background:#52e5dc;color:#091322}section{overflow:auto;max-height:62vh;border-radius:9px;margin:14px 0}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}td,th{padding:10px 12px;text-align:right}th{position:sticky;top:0;background:#243957;color:#def2ff}th:hover{color:#52e5dc}td{border-bottom:1px solid #253853}tbody{background:#101f33}tr:hover{background:#1b3652}#p td:nth-child(-n+4),#p th:nth-child(-n+4),#t td:nth-child(2),#t th:nth-child(2),#t td:last-child,#t th:last-child{text-align:left}#p td:first-child,#p td:nth-child(5),#t td:nth-child(2){font-weight:700;color:#61ede4}#p tbody tr{cursor:pointer}.chosen{background:#194346}aside{padding:12px;background:#10293b;margin:14px 0;border-left:3px solid #52e5dc}#msg{color:#ffd17e}small{color:#b1ccdf}details{margin-top:16px}
+
+body{background:radial-gradient(ellipse at 90% 0,#103755,transparent 45%),#060e1b;max-width:1390px;padding:20px 4vw}nav,.bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap}nav{border-bottom:1px solid #26405a;padding-bottom:12px;letter-spacing:1px}nav a{text-decoration:none;font:italic 1000 27px Arial;letter-spacing:-2px}nav small,#share{margin-left:auto}aside{border-radius:14px;background:#102239;padding:16px;border:1px solid #284965}#picks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:12px 0}.slot{min-width:0;background:#0a182a;border:1px dashed #385574;min-height:84px;border-radius:10px;padding:10px;color:#7295b9;display:grid;align-content:center}.slot.filled{border:1px solid #387282;color:white}.slot button{margin:0;padding:0;background:none;color:white;text-align:left;border:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:700}.slot button:hover{color:#52e5dc}.slot small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.slot label{font-size:13px;color:#52e5dc}#msg{display:block}button:disabled{opacity:.5;cursor:default}#p td:first-child:before{content:'＋ ';color:#52e5dc}#p .chosen td:first-child:before{content:'✓ '}#p td:first-child,#p th:first-child{position:sticky;left:0;background:#132a40}#p th:first-child{z-index:2}#p tr:focus{outline:2px solid #52e5dc;outline-offset:-2px}section{border:1px solid #273952}td:last-child{max-width:440px;white-space:normal}summary{color:#52e5dc}input,select{max-width:100%}#share{font-weight:650}#budget{font-size:18px}h1{font-weight:850;letter-spacing:-.04em}#p tr.chosen td:first-child{background:#145057}
+@media(max-width:720px){body{padding:14px}#picks{grid-template-columns:repeat(2,minmax(0,1fr))}.slot{min-height:58px}.slot:last-child{grid-column:span 2}#share{margin-left:0}nav small{display:none}.bar{gap:5px}#q{width:100%;margin:7px 0}#p tr{display:grid;grid-template-columns:1.6fr 1fr 1fr}#p tbody,#p thead,#p{display:block}#p[hidden],#p tr[hidden]{display:none}#p th,#p td{display:none}#p tr :is(td,th):is(:nth-child(1),:nth-child(5),:nth-child(7)){display:block;padding:11px 6px;overflow:hidden;text-overflow:ellipsis}#p tr td:nth-child(2){display:block;grid-row:2;grid-column:1/4;padding:2px 6px;color:#abbfd4;font-size:12px}#p thead{position:sticky;top:0;z-index:3}#p td:nth-child(1){background:inherit}#p th:nth-child(1){background:#243957}#p td:nth-child(2)::after{content:attr(data-info)}}
+</style>
+<nav><a href="../" aria-label="На главную BEL">BEL</a><b>FANTASY / CS2</b><small>ALTV　·　19.12.2026</small></nav>
+<h1>Собери свою пятёрку</h1>
+<p>114 игроков · 65 команд · Бюджет 1 000 $. Выбери до двух игроков из одной команды и назначь капитана.</p>
+<aside><div class="bar"><strong id="budget"></strong><button id="share" class="on">Скопировать ссылку</button><button id="clear">Сбросить</button></div>
+<div id="picks"></div><small>Нажми на ник, чтобы добавить или убрать игрока. Состав хранится в браузере. Это черновик без отправки заявки.</small><span role="status" id="msg"></span></aside>
+<button id="bp" class="on">Игроки</button><button id="bt">Команды</button> <input type="search" placeholder="Ник или команда" id="q" aria-label="Ник или команда"><select id="role" aria-label="Роль"><option value="">Все роли</option><option>Капитан</option><option>Снайпер</option><option>Рифлер</option><option>Поддержка</option><option value="—">Без роли</option></select><label><input id="limit" type="checkbox">20+ матчей</label>　<small id="count"></small>
+<section><table id="p"><thead><tr><th>Игрок</th><th>Команда</th><th>Роль ALTV</th><th>Fantasy</th><th>Цена $</th><th>Матчи</th><th>K/D ALTV</th><th>K/D CS</th><th>Победы %</th><th>Firepower</th><th>Очки команды</th></tr>
+</thead><tbody><tr><td>anto</td><td>ARX</td><td>Капитан</td><td>Звезда</td><td>260</td><td>45</td><td>1.50</td><td>1.29</td><td>55.6</td><td>100</td><td>91</td></tr>
+<tr><td>w1ld</td><td>CDK Ac Black</td><td>—</td><td>Звезда</td><td>260</td><td>52</td><td>1.50</td><td>1.51</td><td>71.2</td><td>99</td><td>10</td></tr>
+<tr><td>saretedd</td><td>Nordunit</td><td>Рифлер</td><td>Звезда</td><td>260</td><td>25</td><td>1.42</td><td>1.42</td><td>72</td><td>92</td><td>30</td></tr>
+<tr><td>seaw1ng</td><td>VEIL</td><td>Рифлер</td><td>Звезда</td><td>240</td><td>85</td><td>1.38</td><td>1.38</td><td>69.4</td><td>90</td><td>108</td></tr>
+<tr><td>h1eal</td><td>Color Academy</td><td>—</td><td>Звезда</td><td>240</td><td>86</td><td>1.37</td><td>1.37</td><td>75.6</td><td>90</td><td>35</td></tr>
+<tr><td>Kiroy23</td><td>CDK</td><td>Рифлер</td><td>Звезда</td><td>240</td><td>23</td><td>1.31</td><td>1.31</td><td>52.2</td><td>89</td><td>90</td></tr>
+<tr><td>Khiromen</td><td>WQ team</td><td>Поддержка</td><td>Основа</td><td>220</td><td>73</td><td>1.29</td><td>1.29</td><td>63</td><td>87</td><td>121</td></tr>
+<tr><td>-devabs</td><td>m9co stack</td><td>—</td><td>Основа</td><td>220</td><td>33</td><td>1.24</td><td>1.24</td><td>66.7</td><td>82</td><td>11</td></tr>
+<tr><td>r1n</td><td>DdoS eSports</td><td>Рифлер</td><td>Основа</td><td>220</td><td>76</td><td>1.22</td><td>1.22</td><td>80.3</td><td>80</td><td>81</td></tr>
+<tr><td>FR1ZYY</td><td>Asteria Black</td><td>—</td><td>Основа</td><td>220</td><td>107</td><td>1.21</td><td>1.21</td><td>53.3</td><td>80</td><td>91</td></tr>
+<tr><td>-hzZh</td><td>Nonsensed Esports</td><td>Рифлер</td><td>Основа</td><td>220</td><td>99</td><td>1.21</td><td>1.21</td><td>65.7</td><td>80</td><td>11</td></tr>
+<tr><td>spire</td><td>Team Paragon</td><td>—</td><td>Основа</td><td>200</td><td>25</td><td>1.19</td><td>1.19</td><td>40</td><td>79</td><td>12</td></tr>
+<tr><td>hama</td><td>AXORA GAMING x MOKYO</td><td>—</td><td>Основа</td><td>200</td><td>66</td><td>1.16</td><td>1.16</td><td>48.5</td><td>76</td><td>10</td></tr>
+<tr><td>Onkew</td><td>Nonsensed Esports</td><td>Снайпер</td><td>Основа</td><td>200</td><td>91</td><td>1.15</td><td>1.15</td><td>62.6</td><td>75</td><td>11</td></tr>
+<tr><td>Ma1xZ</td><td>VEIL</td><td>Капитан</td><td>Основа</td><td>200</td><td>78</td><td>1.15</td><td>1.15</td><td>71.8</td><td>75</td><td>108</td></tr>
+<tr><td>Kitagawa</td><td>Color Academy</td><td>—</td><td>Основа</td><td>200</td><td>58</td><td>1.15</td><td>1.15</td><td>69</td><td>75</td><td>35</td></tr>
+<tr><td>Limpy</td><td>Color Academy</td><td>—</td><td>Основа</td><td>200</td><td>90</td><td>1.14</td><td>1.14</td><td>66.7</td><td>74</td><td>35</td></tr>
+<tr><td>A3rS2</td><td>VEIL</td><td>—</td><td>Основа</td><td>200</td><td>69</td><td>1.13</td><td>1.13</td><td>73.9</td><td>73</td><td>108</td></tr>
+<tr><td>amf</td><td>RazdoreTeam</td><td>Рифлер</td><td>Основа</td><td>200</td><td>23</td><td>1.13</td><td>1.13</td><td>56.5</td><td>73</td><td>40</td></tr>
+<tr><td>fan7iks</td><td>Asteria Black</td><td>Поддержка</td><td>Баланс</td><td>180</td><td>62</td><td>1.09</td><td>1.09</td><td>50</td><td>69</td><td>91</td></tr>
+<tr><td>Ezzmalol</td><td>RazdoreTeam</td><td>Рифлер</td><td>Баланс</td><td>180</td><td>28</td><td>1.09</td><td>1.09</td><td>60.7</td><td>69</td><td>40</td></tr>
+<tr><td>sorrell</td><td>AXORA GAMING x MOKYO</td><td>—</td><td>Баланс</td><td>180</td><td>60</td><td>1.08</td><td>1.08</td><td>51.7</td><td>68</td><td>10</td></tr>
+<tr><td>qusha</td><td>RazdoreTeam</td><td>Снайпер</td><td>Баланс</td><td>180</td><td>45</td><td>1.08</td><td>1.08</td><td>48.9</td><td>68</td><td>40</td></tr>
+<tr><td>Parlento</td><td>DdoS eSports</td><td>Рифлер</td><td>Баланс</td><td>180</td><td>40</td><td>1.07</td><td>1.07</td><td>65</td><td>65</td><td>81</td></tr>
+<tr><td>foleventy</td><td>VEIL</td><td>Поддержка</td><td>Баланс</td><td>180</td><td>65</td><td>1.06</td><td>1.06</td><td>70.8</td><td>63</td><td>108</td></tr>
+<tr><td>frostb1te</td><td>W1N</td><td>—</td><td>Баланс</td><td>180</td><td>127</td><td>1.04</td><td>1.04</td><td>66.1</td><td>61</td><td>23</td></tr>
+<tr><td>melw1x</td><td>ARX WHITE</td><td>—</td><td>Баланс</td><td>180</td><td>76</td><td>1.04</td><td>1.04</td><td>40.8</td><td>61</td><td>109</td></tr>
+<tr><td>Miracle</td><td>WQ team</td><td>Снайпер</td><td>Баланс</td><td>180</td><td>118</td><td>1.03</td><td>1.03</td><td>62.7</td><td>61</td><td>121</td></tr>
+<tr><td>K0lz1-</td><td>VEIL</td><td>Снайпер</td><td>Баланс</td><td>180</td><td>94</td><td>1.02</td><td>1.02</td><td>55.3</td><td>60</td><td>108</td></tr>
+<tr><td>jotsu</td><td>AXORA GAMING x MOKYO</td><td>—</td><td>Баланс</td><td>180</td><td>64</td><td>1.00</td><td>1.00</td><td>51.6</td><td>60</td><td>10</td></tr>
+<tr><td>f1lka</td><td>CDK</td><td>Капитан</td><td>Баланс</td><td>180</td><td>57</td><td>1.00</td><td>1.00</td><td>50.9</td><td>60</td><td>90</td></tr>
+<tr><td>XAKEPBPEKAX</td><td>AXORA GAMING x MOKYO</td><td>—</td><td>Бюджет</td><td>160</td><td>60</td><td>0.99</td><td>0.99</td><td>46.7</td><td>59</td><td>10</td></tr>
+<tr><td>Dexi1Z</td><td>DdoS eSports</td><td>Снайпер</td><td>Бюджет</td><td>160</td><td>37</td><td>0.99</td><td>0.99</td><td>70.3</td><td>59</td><td>81</td></tr>
+<tr><td>Kuba</td><td>WQ team</td><td>Капитан</td><td>Бюджет</td><td>160</td><td>70</td><td>0.98</td><td>0.98</td><td>64.3</td><td>57</td><td>121</td></tr>
+<tr><td>clerks666</td><td>Team Paragon</td><td>—</td><td>Бюджет</td><td>160</td><td>20</td><td>0.98</td><td>0.98</td><td>40</td><td>57</td><td>12</td></tr>
+<tr><td>fr1o</td><td>Color Academy</td><td>—</td><td>Бюджет</td><td>160</td><td>143</td><td>0.95</td><td>0.95</td><td>62.9</td><td>55</td><td>35</td></tr>
+<tr><td>koshmarne</td><td>RazdoreTeam</td><td>Капитан</td><td>Бюджет</td><td>160</td><td>75</td><td>0.93</td><td>0.93</td><td>48</td><td>55</td><td>40</td></tr>
+<tr><td>UGLYFACEKID</td><td>Totem eSports</td><td>—</td><td>Бюджет</td><td>160</td><td>44</td><td>0.93</td><td>0.93</td><td>47.7</td><td>55</td><td>90</td></tr>
+<tr><td>0verl0ve</td><td>ARX WHITE</td><td>—</td><td>Бюджет</td><td>160</td><td>129</td><td>0.92</td><td>0.92</td><td>48.8</td><td>55</td><td>109</td></tr>
+<tr><td>Ayasoa</td><td>Nonsensed Esports</td><td>Капитан</td><td>Бюджет</td><td>160</td><td>39</td><td>0.92</td><td>0.92</td><td>66.7</td><td>55</td><td>11</td></tr>
+<tr><td>babon</td><td>Nonsensed Esports</td><td>Поддержка</td><td>Бюджет</td><td>160</td><td>46</td><td>0.91</td><td>0.91</td><td>69.6</td><td>55</td><td>11</td></tr>
+<tr><td>kojinshi</td><td>DdoS eSports</td><td>Поддержка</td><td>Бюджет</td><td>160</td><td>74</td><td>0.90</td><td>0.90</td><td>75.7</td><td>55</td><td>81</td></tr>
+<tr><td>quix1ez</td><td>DDOS RISING</td><td>Поддержка</td><td>Бюджет</td><td>160</td><td>32</td><td>0.90</td><td>0.90</td><td>50</td><td>55</td><td>63</td></tr>
+<tr><td>yoshi</td><td>ARX WHITE</td><td>—</td><td>Бюджет</td><td>140</td><td>94</td><td>0.89</td><td>0.89</td><td>52.1</td><td>55</td><td>109</td></tr>
+<tr><td>d0n_</td><td>FLC TEAM</td><td>—</td><td>Бюджет</td><td>140</td><td>118</td><td>0.87</td><td>0.87</td><td>52.5</td><td>52</td><td>38</td></tr>
+<tr><td>no1ren</td><td>DDOS RISING</td><td>Капитан</td><td>Бюджет</td><td>140</td><td>35</td><td>0.86</td><td>0.86</td><td>40</td><td>51</td><td>63</td></tr>
+<tr><td>vLesseR</td><td>CDK</td><td>Рифлер</td><td>Бюджет</td><td>140</td><td>55</td><td>0.85</td><td>0.85</td><td>41.8</td><td>&lt;50</td><td>90</td></tr>
+<tr><td>toro019</td><td>m9co stack</td><td>—</td><td>Бюджет</td><td>140</td><td>21</td><td>0.85</td><td>0.85</td><td>47.6</td><td>&lt;50</td><td>11</td></tr>
+<tr><td>hola</td><td>Asteria Blue</td><td>Снайпер</td><td>Бюджет</td><td>140</td><td>111</td><td>0.84</td><td>0.84</td><td>39.6</td><td>&lt;50</td><td>10</td></tr>
+<tr><td>D1rEs</td><td>FLC TEAM</td><td>—</td><td>Бюджет</td><td>140</td><td>159</td><td>0.83</td><td>0.83</td><td>42.8</td><td>&lt;50</td><td>38</td></tr>
+<tr><td>bleach</td><td>AXORA GAMING x MOKYO</td><td>—</td><td>Бюджет</td><td>140</td><td>64</td><td>0.82</td><td>0.82</td><td>50</td><td>&lt;50</td><td>10</td></tr>
+<tr><td>ch33zy</td><td>Asteria Blue</td><td>—</td><td>Бюджет</td><td>140</td><td>48</td><td>0.79</td><td>0.79</td><td>52.1</td><td>&lt;50</td><td>10</td></tr>
+<tr><td>strky</td><td>WQ team</td><td>Поддержка</td><td>Бюджет</td><td>140</td><td>37</td><td>0.78</td><td>0.78</td><td>67.6</td><td>&lt;50</td><td>121</td></tr>
+<tr><td>sqweezo</td><td>FLC TEAM</td><td>—</td><td>Бюджет</td><td>140</td><td>174</td><td>0.76</td><td>0.76</td><td>50</td><td>&lt;50</td><td>38</td></tr>
+<tr><td>fonchuuk</td><td>RazdoreTeam</td><td>Поддержка</td><td>Бюджет</td><td>140</td><td>24</td><td>0.75</td><td>0.75</td><td>62.5</td><td>&lt;50</td><td>40</td></tr>
+<tr><td>yalo</td><td>Totem eSports</td><td>Поддержка</td><td>Бюджет</td><td>140</td><td>54</td><td>0.74</td><td>0.74</td><td>40.7</td><td>&lt;50</td><td>90</td></tr>
+<tr><td>salydol</td><td>NCR</td><td>—</td><td>Бюджет</td><td>140</td><td>39</td><td>0.73</td><td>0.73</td><td>38.5</td><td>&lt;50</td><td>10</td></tr>
+<tr><td>miruuuk666</td><td>DDOS RISING</td><td>Рифлер</td><td>Бюджет</td><td>140</td><td>30</td><td>0.68</td><td>0.68</td><td>46.7</td><td>&lt;50</td><td>63</td></tr>
+<tr><td>MateSh</td><td>Elysium Team</td><td>—</td><td>Без оценки</td><td>190</td><td>11</td><td>1.50</td><td>1.50</td><td>81.8</td><td>99</td><td>10</td></tr>
+<tr><td>sky</td><td>ARX WHITE</td><td>—</td><td>Без оценки</td><td>190</td><td>2</td><td>1.50</td><td>4.33</td><td>100</td><td>99</td><td>109</td></tr>
+<tr><td>cJIe3bl_em0</td><td>Nordunit</td><td>—</td><td>Без оценки</td><td>190</td><td>17</td><td>1.44</td><td>1.44</td><td>94.1</td><td>94</td><td>30</td></tr>
+<tr><td>tryhard</td><td>WQ team</td><td>Поддержка</td><td>Без оценки</td><td>190</td><td>14</td><td>1.42</td><td>1.42</td><td>71.4</td><td>92</td><td>121</td></tr>
+<tr><td>bezdar-1</td><td>Nordunit</td><td>Рифлер</td><td>Без оценки</td><td>190</td><td>17</td><td>1.40</td><td>1.40</td><td>94.1</td><td>90</td><td>30</td></tr>
+<tr><td>ironnh</td><td>Team Paragon</td><td>—</td><td>Без оценки</td><td>190</td><td>16</td><td>1.30</td><td>1.30</td><td>37.5</td><td>88</td><td>12</td></tr>
+<tr><td>FlaterY</td><td>Nordunit</td><td>Капитан</td><td>Без оценки</td><td>190</td><td>9</td><td>1.19</td><td>1.19</td><td>88.9</td><td>79</td><td>30</td></tr>
+<tr><td>Царь</td><td>Elysium Team</td><td>—</td><td>Без оценки</td><td>190</td><td>10</td><td>1.18</td><td>1.18</td><td>70</td><td>78</td><td>10</td></tr>
+<tr><td>deboyass</td><td>Gateway</td><td>—</td><td>Без оценки</td><td>190</td><td>16</td><td>1.04</td><td>1.04</td><td>37.5</td><td>61</td><td>26</td></tr>
+<tr><td>Gh0ste1337</td><td>Elysium Team</td><td>—</td><td>Без оценки</td><td>190</td><td>10</td><td>0.97</td><td>0.97</td><td>50</td><td>56</td><td>10</td></tr>
+<tr><td>SERGO_MAKEEV</td><td>Gateway</td><td>—</td><td>Без оценки</td><td>190</td><td>15</td><td>0.88</td><td>0.88</td><td>26.7</td><td>53</td><td>26</td></tr>
+<tr><td>whpe1ek</td><td>FLC TEAM</td><td>—</td><td>Без оценки</td><td>190</td><td>19</td><td>0.78</td><td>0.78</td><td>68.4</td><td>&lt;50</td><td>38</td></tr>
+<tr><td>faDICK</td><td>Elysium Team</td><td>—</td><td>Без оценки</td><td>190</td><td>9</td><td>0.59</td><td>0.59</td><td>55.6</td><td>&lt;50</td><td>10</td></tr>
+<tr><td>killinwater</td><td>Gateway</td><td>—</td><td>Без оценки</td><td>190</td><td>9</td><td>0.55</td><td>0.55</td><td>33.3</td><td>&lt;50</td><td>26</td></tr>
+<tr><td>NEKKI4</td><td>Elysium Team</td><td>—</td><td>Без оценки</td><td>190</td><td>4</td><td>0.55</td><td>0.55</td><td>0</td><td>&lt;50</td><td>10</td></tr>
+<tr><td>iceman</td><td>Gateway</td><td>—</td><td>Без оценки</td><td>190</td><td>6</td><td>0.54</td><td>0.54</td><td>16.7</td><td>&lt;50</td><td>26</td></tr>
+<tr><td>HOTL</td><td>Elysium Team</td><td>—</td><td>Без оценки</td><td>190</td><td>4</td><td>0.32</td><td>0.32</td><td>0</td><td>&lt;50</td><td>10</td></tr>
+<tr><td>k1zo</td><td>NCR</td><td>—</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>10</td></tr>
+<tr><td>kogs1e</td><td>Asteria Black</td><td>Капитан</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>91</td></tr>
+<tr><td>kablanovvv</td><td>NCR</td><td>—</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>10</td></tr>
+<tr><td>sos1ska</td><td>Asteria Blue</td><td>—</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>10</td></tr>
+<tr><td>autumn</td><td>Asteria Blue</td><td>Капитан</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>10</td></tr>
+<tr><td>Dion</td><td>DdoS eSports</td><td>Рифлер</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>81</td></tr>
+<tr><td>APEND1Xx</td><td>Asteria Blue</td><td>—</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>10</td></tr>
+<tr><td>Limeofspace</td><td>m9co stack</td><td>—</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>11</td></tr>
+<tr><td>dekosuk</td><td>DDOS RISING</td><td>Снайпер</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>63</td></tr>
+<tr><td>tobiyache</td><td>W1N</td><td>—</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>23</td></tr>
+<tr><td>DeLAPTE</td><td>Gateway</td><td>—</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>26</td></tr>
+<tr><td>KOrm9i</td><td>Asteria Black</td><td>Поддержка</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>91</td></tr>
+<tr><td>angelo3ve</td><td>Nordunit</td><td>Снайпер</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>30</td></tr>
+<tr><td>PoRRvalTuz</td><td>Totem eSports</td><td>Снайпер</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>90</td></tr>
+<tr><td>tezert77</td><td>Totem eSports</td><td>Рифлер</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>90</td></tr>
+<tr><td>138tq</td><td>DDOS RISING</td><td>Рифлер</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>63</td></tr>
+<tr><td>bismilah</td><td>SaS Esports</td><td>—</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>20</td></tr>
+<tr><td>MesunekO</td><td>Team Paragon</td><td>—</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>12</td></tr>
+<tr><td>haruu</td><td>CDK</td><td>Рифлер</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>90</td></tr>
+<tr><td>Meloy</td><td>Elysium Team</td><td>—</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>10</td></tr>
+<tr><td>Ak1</td><td>Color Academy</td><td>—</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>35</td></tr>
+<tr><td>t1red001</td><td>Team Paragon</td><td>—</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>12</td></tr>
+<tr><td>Sav4ik_zxc</td><td>m9co stack</td><td>—</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>11</td></tr>
+<tr><td>kont1k</td><td>m9co stack</td><td>—</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>11</td></tr>
+<tr><td>Coachfukuda</td><td>Без команды</td><td>—</td><td>Звезда</td><td>260</td><td>82</td><td>1.50</td><td>1.76</td><td>80.5</td><td>99</td><td>—</td></tr>
+<tr><td>sareted</td><td>Без команды</td><td>—</td><td>Звезда</td><td>260</td><td>25</td><td>1.42</td><td>1.42</td><td>72</td><td>92</td><td>—</td></tr>
+<tr><td>clercks</td><td>Без команды</td><td>—</td><td>Бюджет</td><td>160</td><td>20</td><td>0.98</td><td>0.98</td><td>40</td><td>57</td><td>—</td></tr>
+<tr><td>Asuna</td><td>Без команды</td><td>—</td><td>Бюджет</td><td>160</td><td>72</td><td>0.93</td><td>0.93</td><td>58.3</td><td>55</td><td>—</td></tr>
+<tr><td>t1red</td><td>Без команды</td><td>—</td><td>Бюджет</td><td>140</td><td>27</td><td>0.74</td><td>0.74</td><td>33.3</td><td>&lt;50</td><td>—</td></tr>
+<tr><td>t1red000</td><td>Без команды</td><td>—</td><td>Бюджет</td><td>140</td><td>27</td><td>0.74</td><td>0.74</td><td>33.3</td><td>&lt;50</td><td>—</td></tr>
+<tr><td>cJIe3bl_emo</td><td>Без команды</td><td>—</td><td>Без оценки</td><td>190</td><td>17</td><td>1.44</td><td>1.44</td><td>94.1</td><td>94</td><td>—</td></tr>
+<tr><td>bezdar</td><td>Без команды</td><td>—</td><td>Без оценки</td><td>190</td><td>17</td><td>1.40</td><td>1.40</td><td>94.1</td><td>90</td><td>—</td></tr>
+<tr><td>tomkingkng</td><td>Без команды</td><td>—</td><td>Без оценки</td><td>190</td><td>9</td><td>1.05</td><td>1.05</td><td>55.6</td><td>62</td><td>—</td></tr>
+<tr><td>redxcell</td><td>Без команды</td><td>—</td><td>Без оценки</td><td>190</td><td>12</td><td>0.98</td><td>0.98</td><td>58.3</td><td>57</td><td>—</td></tr>
+<tr><td>ma1rotass</td><td>Без команды</td><td>—</td><td>Без оценки</td><td>190</td><td>8</td><td>0.80</td><td>0.80</td><td>37.5</td><td>&lt;50</td><td>—</td></tr>
+<tr><td>Mesunek0</td><td>Без команды</td><td>—</td><td>Без оценки</td><td>190</td><td>16</td><td>0.75</td><td>0.75</td><td>31.3</td><td>&lt;50</td><td>—</td></tr>
+<tr><td>mistake666</td><td>Без команды</td><td>—</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>tomkingkng13</td><td>Без команды</td><td>—</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>MAIROTASS</td><td>Без команды</td><td>—</td><td>Без оценки</td><td>190</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+</tbody></table><table id="t" hidden><thead><tr><th>№</th><th>Команда</th><th>Очки ALTV</th><th>Профили</th><th>20+ игр</th><th>Ср. K/D</th><th>5 игроков $</th><th>Игроки ALTV</th></tr>
+</thead><tbody><tr><td>1</td><td>AURA TEAM</td><td>205</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>2</td><td>WQ team</td><td>121</td><td>5</td><td>4</td><td>1.02</td><td>890</td><td>Khiromen, Miracle, Kuba, strky, tryhard</td></tr>
+<tr><td>3</td><td>Team Muncia</td><td>114</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>4</td><td>ARX WHITE</td><td>109</td><td>4</td><td>3</td><td>0.95</td><td>—</td><td>melw1x, 0verl0ve, yoshi, sky</td></tr>
+<tr><td>5</td><td>VEIL</td><td>108</td><td>5</td><td>5</td><td>1.15</td><td>1000</td><td>seaw1ng, Ma1xZ, A3rS2, foleventy, K0lz1-</td></tr>
+<tr><td>6</td><td>ARX</td><td>91</td><td>1</td><td>1</td><td>1.50</td><td>—</td><td>anto</td></tr>
+<tr><td>7</td><td>Asteria Black</td><td>91</td><td>4</td><td>2</td><td>1.15</td><td>—</td><td>FR1ZYY, fan7iks, kogs1e, KOrm9i</td></tr>
+<tr><td>8</td><td>Totem eSports</td><td>90</td><td>4</td><td>2</td><td>0.83</td><td>—</td><td>UGLYFACEKID, yalo, PoRRvalTuz, tezert77</td></tr>
+<tr><td>9</td><td>CDK</td><td>90</td><td>4</td><td>3</td><td>1.05</td><td>—</td><td>Kiroy23, f1lka, vLesseR, haruu</td></tr>
+<tr><td>10</td><td>DdoS eSports</td><td>81</td><td>5</td><td>4</td><td>1.04</td><td>910</td><td>r1n, Parlento, Dexi1Z, kojinshi, Dion</td></tr>
+<tr><td>11</td><td>DDOS RISING</td><td>63</td><td>5</td><td>3</td><td>0.81</td><td>820</td><td>quix1ez, no1ren, miruuuk666, dekosuk, 138tq</td></tr>
+<tr><td>12</td><td>LeTx Academy</td><td>49</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>13</td><td>MBM Prospect</td><td>45</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>14</td><td>RedWolf</td><td>42</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>15</td><td>RazdoreTeam</td><td>40</td><td>5</td><td>5</td><td>1.00</td><td>860</td><td>amf, Ezzmalol, qusha, koshmarne, fonchuuk</td></tr>
+<tr><td>16</td><td>EtlineTeam</td><td>39</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>17</td><td>FLC TEAM</td><td>38</td><td>4</td><td>3</td><td>0.82</td><td>—</td><td>d0n_, D1rEs, sqweezo, whpe1ek</td></tr>
+<tr><td>18</td><td>Team Cognitum</td><td>36</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>19</td><td>Color Academy</td><td>35</td><td>5</td><td>4</td><td>1.15</td><td>990</td><td>h1eal, Kitagawa, Limpy, fr1o, Ak1</td></tr>
+<tr><td>20</td><td>Remast</td><td>35</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>21</td><td>ARX BLACK</td><td>31</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>22</td><td>SYreX</td><td>30</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>23</td><td>Nordunit</td><td>30</td><td>5</td><td>1</td><td>1.42</td><td>1020</td><td>saretedd, cJIe3bl_em0, bezdar-1, FlaterY, angelo3ve</td></tr>
+<tr><td>24</td><td>Gateway</td><td>26</td><td>5</td><td>0</td><td>—</td><td>950</td><td>deboyass, SERGO_MAKEEV, killinwater, iceman, DeLAPTE</td></tr>
+<tr><td>25</td><td>NeX.Team</td><td>25</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>26</td><td>ex-exhauster</td><td>25</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>27</td><td>TNT Club</td><td>25</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>28</td><td>Lycoris</td><td>23</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>29</td><td>W1N</td><td>23</td><td>2</td><td>1</td><td>1.04</td><td>—</td><td>frostb1te, tobiyache</td></tr>
+<tr><td>30</td><td>Team Zalcon</td><td>21</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>31</td><td>SaS Esports</td><td>20</td><td>1</td><td>0</td><td>—</td><td>—</td><td>bismilah</td></tr>
+<tr><td>32</td><td>BcMage</td><td>18</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>33</td><td>RedLine</td><td>15</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>34</td><td>GrazzEsports</td><td>13</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>35</td><td>KOSOI</td><td>12</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>36</td><td>Nexora</td><td>12</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>37</td><td>Team Paragon</td><td>12</td><td>5</td><td>2</td><td>1.08</td><td>930</td><td>spire, clerks666, ironnh, MesunekO, t1red001</td></tr>
+<tr><td>38</td><td>KosoI project</td><td>12</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>39</td><td>WS</td><td>11</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>40</td><td>Laccer NXT</td><td>11</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>41</td><td>Aerix</td><td>11</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>42</td><td>whylight esports</td><td>11</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>43</td><td>EVO</td><td>11</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>44</td><td>m9co stack</td><td>11</td><td>5</td><td>2</td><td>1.04</td><td>930</td><td>-devabs, toro019, Limeofspace, Sav4ik_zxc, kont1k</td></tr>
+<tr><td>45</td><td>Zercon</td><td>11</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>46</td><td>Nonsensed Esports</td><td>11</td><td>4</td><td>4</td><td>1.05</td><td>—</td><td>-hzZh, Onkew, Ayasoa, babon</td></tr>
+<tr><td>47</td><td>LULUMBA</td><td>11</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>48</td><td>Akuro Team</td><td>10</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>49</td><td>Anubis Voids</td><td>10</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>50</td><td>Elysium Team</td><td>10</td><td>7</td><td>0</td><td>—</td><td>—</td><td>MateSh, Царь, Gh0ste1337, faDICK, NEKKI4, HOTL, Meloy</td></tr>
+<tr><td>51</td><td>Paragon Team</td><td>10</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>52</td><td>SanevY</td><td>10</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>53</td><td>SENDESS TEAM</td><td>10</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>54</td><td>SiRS Team</td><td>10</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>55</td><td>Team Psiblades</td><td>10</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>56</td><td>FrashDaze</td><td>10</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>57</td><td>m3rsy</td><td>10</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>58</td><td>Asteria Blue</td><td>10</td><td>5</td><td>2</td><td>0.81</td><td>850</td><td>hola, ch33zy, sos1ska, autumn, APEND1Xx</td></tr>
+<tr><td>59</td><td>Team Asorty</td><td>10</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>60</td><td>NCR</td><td>10</td><td>3</td><td>1</td><td>0.73</td><td>—</td><td>salydol, k1zo, kablanovvv</td></tr>
+<tr><td>61</td><td>Impetus</td><td>10</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>62</td><td>TK</td><td>10</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>63</td><td>AXORA GAMING x MOKYO</td><td>10</td><td>5</td><td>5</td><td>1.01</td><td>860</td><td>hama, sorrell, jotsu, XAKEPBPEKAX, bleach</td></tr>
+<tr><td>64</td><td>Moonstar</td><td>10</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>65</td><td>CDK Ac Black</td><td>10</td><td>1</td><td>1</td><td>1.50</td><td>—</td><td>w1ld</td></tr>
+</tbody></table></section>
+<small>Нажми на заголовок столбца для сортировки. У игроков без команды просмотр доступен без добавления в состав.</small>
+<details><summary>Как читать таблицы и откуда взялись цены</summary>
+<p>Источник — <a href="https://arxhltv.ru/">ALTV</a>, данные <a href="https://arxhltv.ru/api.php?action=state">команд и профилей</a> и <a href="https://arxhltv.ru/api.php?action=stats">статистики CYBERSHOKE</a> на 19 декабря 2026 года. Матчи и процент побед относятся к Custom Matches игрока. K/D CS — исходный показатель, K/D ALTV — отображаемый с потолком 1,50 и поправками ALTV. У anto сайт показывает 1,50 при исходном 1,29. Firepower рассчитан по шкале сайта. Прочерк означает отсутствие данных.</p>
+<p>Роль ALTV взята из профиля. Fantasy — предложенная категория стоимости. За 20 и более матчей цена зависит от K/D ALTV. До 0,90 — 140 $, от 0,90 — 160 $, от 1,00 — 180 $, от 1,10 — 200 $, от 1,20 — 220 $, от 1,30 — 240 $, от 1,40 — 260 $. Если матчей меньше 20 или данные отсутствуют, действует предварительная цена 190 $.</p>
+<p>Команды расположены по очкам ALTV. Средний K/D рассчитан только по профилям с 20+ матчами. Сумма за пятёрку указана только для команд с пятью профилями. Профили не гарантируют полный или действующий состав. Участие в турнире BEL требует отдельного подтверждения.</p></details>
+<script>
+const el=id=>document.getElementById(id),p=el('p'),t=el('t'),q=el('q'),role=el('role'),limit=el('limit'),rows=g=>Array.from(g.tBodies[0].rows),v=(r,i)=>r.cells[i].textContent;
+let g=p,team=[];
+function filter(){let n=0;for(let r of rows(g)){r.hidden=!(r.textContent.toLowerCase().includes(q.value.toLowerCase())&&(g===t||(!role.value||role.value===v(r,2)))&&(!limit.checked||Number(v(r,g===p?5:4))>=(g===p?20:1)));if(!r.hidden)n++}el('count').textContent='Показано '+n}
+for(let a of [p,t]){el('b'+a.id).onclick=()=>{g=a;p.hidden=g!==p;t.hidden=g!==t;role.disabled=g===t;el('bp').className=g===p?'on':'';el('bt').className=g===t?'on':'';filter()};for(let h of a.tHead.rows[0].cells){let i=h.cellIndex,d=1;h.onclick=()=>{d*=-1;let data=rows(a).sort((r,s)=>{let x=v(r,i),y=v(s,i);if(x==='—'||y==='—')return (x==='—')-(y==='—');return !isNaN(x)&&!isNaN(y)?d*(x-y):d*x.localeCompare(y,'ru',{numeric:true})});a.tBodies[0].append(...data)}}}
+for(let x of [q,role,limit])x.oninput=filter;
+const cost=()=>team.reduce((s,r)=>s+Number(v(r,4)),0);
+
+const msg=el('msg'),pool=rows(p),key='bel-fantasy-20261219';
+let captain=null;
+function problem(r){
+ if(!r||team.includes(r))return 'Игрок не найден или уже выбран';
+ if(v(r,1)==='Без команды')return 'Нет команды в ALTV';
+ if(team.length>=5)return 'Уже выбрано пять игроков';
+ if(team.filter(x=>v(x,1)===v(r,1)).length>=2)return 'Уже два игрока из этой команды';
+ if(cost()+Number(v(r,4))>1000)return 'Недостаточно бюджета';
+}
+function data(){return JSON.stringify([team.map(r=>v(r,0)),captain?v(captain,0):null])}
+function render(save=true){
+ msg.textContent='';
+ if(save){try{localStorage.setItem(key,data())}catch{msg.textContent='Не удалось сохранить состав в браузере.'}
+ if(location.hash)history.replaceState(null,'',location.pathname)}
+ el('budget').textContent=team.length+' / 5　·　Осталось '+(1000-cost())+' $';
+ el('share').disabled=!team.length;
+ el('picks').replaceChildren();
+ for(const r of pool)r.classList.toggle('chosen',team.includes(r));
+ for(let i=0;i<5;i++){
+ const r=team[i],box=document.createElement('div');box.className='slot';
+ el('picks').append(box);
+ if(!r){box.textContent='＋ Игрок '+(i+1);continue}
+ box.classList.add('filled');
+ const b=document.createElement('button'),sub=document.createElement('small'),label=document.createElement('label'),radio=document.createElement('input');
+ b.textContent=v(r,0)+' ×';b.onclick=()=>choose(r);
+ sub.textContent=v(r,1)+' · '+v(r,4)+' $';
+ radio.type='radio';radio.name='captain';radio.checked=captain===r;radio.onchange=()=>{captain=r;render()};
+ label.append(radio,' Капитан ×1,5');box.append(b,sub,label)
+ }}
+function choose(r){
+ if(team.includes(r)){team=team.filter(x=>x!==r);if(captain===r)captain=null}
+ else{let error=problem(r);if(error){msg.textContent=error;return}team.push(r)}
+ render()
+}
+for(const r of pool){
+ r.cells[1].dataset.info=' · '+v(r,2)+' · '+v(r,5)+' матч.';
+ r.tabIndex=0;r.onclick=()=>choose(r);r.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(r)}}
+}
+el('clear').onclick=()=>{team=[];captain=null;render()};
+el('share').onclick=async()=>{
+ const url=location.href.split('#')[0]+'#team='+encodeURIComponent(data());
+ try{await navigator.clipboard.writeText(url);msg.textContent='Ссылка скопирована'}catch{prompt('Скопируй ссылку на состав',url)}
+};
+function init(){
+ team=[];captain=null;
+ const share=location.hash.startsWith('#team=');
+ try{
+ const raw=share?decodeURIComponent(location.hash.slice(6)):localStorage.getItem(key);
+ if(raw){let [names,c]=JSON.parse(raw);if(!Array.isArray(names)||names.length>5)throw Error();
+ for(const name of names){const r=pool.find(x=>v(x,0)===name);if(problem(r))throw Error();team.push(r)}
+ captain=team.find(x=>v(x,0)===c)||null}
+ render(false);if(share)msg.textContent='Состав по ссылке. Изменения заменят твой локальный черновик.'
+ }catch{team=[];captain=null;render(false);msg.textContent='Не удалось загрузить состав.'}
+}
+window.addEventListener('hashchange',init);filter();init();
+</script></html>
