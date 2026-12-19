@@ -29,6 +29,31 @@ jobs:
           t=get("tournaments/"+slug)
           if t["slug"]!=slug or t["visibility"]!="PUBLIC": raise ValueError("Tournament unavailable")
           result={k:t[k] for k in ("name","slug","status","region","prizePool","startDate","endDate","registrationStart","registrationEnd","maxTeams","mapPool")}
+          file=Path("winter.json")
+          old=json.loads(file.read_text()) if file.exists() else {}
+          saved={(t["slug"],p["nick"]):p for t in old.get("teams",[]) for p in t["players"]}
+          from urllib.parse import quote
+          places=get("ranking/places")
+          def price(p,tag,rank):
+              previous=saved.get((tag,p["nick"]),{})
+              if previous.get("price") and previous.get("role")==p["role"]:
+                  return previous
+              time.sleep(.3)
+              info=get("players/"+quote(p["nick"],safe="")+"/stats")
+              c=info["career"] or {}
+              n=c.get("maps",0)
+              a=info.get("attributes") or {}
+              role="Без роли"
+              if n:
+                  role="Рифлер"
+                  if (c.get("awpKillsPerRound") or 0)>=.12:role="Снайпер"
+                  elif a.get("entrying",0)>=52 and a.get("entrying",0)>=a.get("firepower",0):role="Энтри"
+                  elif a.get("utility",0)>=50 and a.get("utility",0)>a.get("firepower",0):role="Поддержка"
+              adj={"Снайпер":6,"Энтри":4,"Поддержка":2}.get(role,0)
+              value=190+(10*(1-(rank-1)/max(1,len(places)-1)) if rank else 0)+adj
+              if n:value+=(70*(c["rating"]-1)+.32*(c["adr"]-75)+.2*(c["kast"]-70))*n/(n+3)
+              if p["role"] in ("SUBSTITUTE","STANDIN"):value-=20
+              return dict(p,price=max(145,min(240,5*round(value/5))),maps=n,rating=c.get("rating") if n else None,position=role,rank=rank)
           result["teams"]=[]
           for team in t["teams"]:
               item=team["team"]
@@ -38,11 +63,11 @@ jobs:
               squad=get("teams/"+tag)
               if squad["id"]!=item["id"]: raise ValueError("Team changed")
               roster=[dict(nick=m["user"]["nickname"],role=m["role"]) for m in squad["members"] if m["role"] in ("OWNER","CAPTAIN","PLAYER","SUBSTITUTE","STANDIN") and m["user"]["nickname"]]
-              result["teams"].append(dict(name=team.get("lockedName") or item["name"],slug=tag,players=roster))
+              rank=places.get(item["id"],{}).get("rank")
+              roster=[price(p,tag,rank) for p in roster]
+              result["teams"].append(dict(rank=rank,name=team.get("lockedName") or item["name"],slug=tag,players=roster))
           result["teams"].sort(key=lambda x:x["slug"])
           result["matches"]=len(t["matches"])
-          file=Path("winter.json")
-          old=json.loads(file.read_text()) if file.exists() else {}
           old.pop("updated",None)
           if old!=result:
               result["updated"]=datetime.now(timezone.utc).isoformat()
