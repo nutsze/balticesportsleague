@@ -20,66 +20,128 @@
   ],
   "teams": [
     {
+      "rank": 25,
       "name": "AETHER",
       "slug": "aether",
       "players": [
         {
           "nick": "nutze",
-          "role": "OWNER"
+          "role": "OWNER",
+          "price": 195,
+          "maps": 3,
+          "rating": 0.96,
+          "position": "Снайпер",
+          "rank": 25
         },
         {
           "nick": "Korobaka",
-          "role": "PLAYER"
+          "role": "PLAYER",
+          "price": 190,
+          "maps": 3,
+          "rating": 1,
+          "position": "Рифлер",
+          "rank": 25
         },
         {
           "nick": "DanipeR",
-          "role": "PLAYER"
+          "role": "PLAYER",
+          "price": 180,
+          "maps": 3,
+          "rating": 0.7,
+          "position": "Рифлер",
+          "rank": 25
         },
         {
           "nick": "XOMJIK",
-          "role": "PLAYER"
+          "role": "PLAYER",
+          "price": 175,
+          "maps": 2,
+          "rating": 0.51,
+          "position": "Рифлер",
+          "rank": 25
         },
         {
           "nick": "Artoria",
-          "role": "PLAYER"
+          "role": "PLAYER",
+          "price": 190,
+          "maps": 1,
+          "rating": 0.75,
+          "position": "Рифлер",
+          "rank": 25
         },
         {
           "nick": "acc_tut",
-          "role": "SUBSTITUTE"
+          "role": "SUBSTITUTE",
+          "price": 185,
+          "maps": 1,
+          "rating": 1.41,
+          "position": "Рифлер",
+          "rank": 25
         },
         {
           "nick": "LadyHood",
-          "role": "SUBSTITUTE"
+          "role": "SUBSTITUTE",
+          "price": 145,
+          "maps": 2,
+          "rating": 0.31,
+          "position": "Рифлер",
+          "rank": 25
         }
       ]
     },
     {
+      "rank": null,
       "name": "Vixen Academy Main",
       "slug": "vixen-academy-main",
       "players": [
         {
           "nick": "Suptikai",
-          "role": "OWNER"
+          "role": "OWNER",
+          "price": 205,
+          "maps": 4,
+          "rating": 1.31,
+          "position": "Рифлер",
+          "rank": null
         },
         {
           "nick": "Cip1ndr0s",
-          "role": "PLAYER"
+          "role": "PLAYER",
+          "price": 205,
+          "maps": 3,
+          "rating": 1.34,
+          "position": "Рифлер",
+          "rank": null
         },
         {
           "nick": "av1s0n",
-          "role": "PLAYER"
+          "role": "PLAYER",
+          "price": 200,
+          "maps": 3,
+          "rating": 1.21,
+          "position": "Рифлер",
+          "rank": null
         },
         {
           "nick": "Manna",
-          "role": "PLAYER"
+          "role": "PLAYER",
+          "price": 190,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": null
         },
         {
           "nick": "cashlov",
-          "role": "PLAYER"
+          "role": "PLAYER",
+          "price": 190,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": null
         }
       ]
     }
   ],
   "matches": 0,
-  "updated": "2026-12-19T12:18:38.982554+00:00"
+  "updated": "2026-12-19T12:21:40.539522+00:00"
 }
