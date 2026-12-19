@@ -42,8 +42,10 @@ svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;vertical
 th[aria-sort=ascending]::after{content:' ↑'}th[aria-sort=descending]::after{content:' ↓'}
 #menu{display:none}
 @media(max-width:720px){nav{flex-wrap:wrap}nav a:not(.brand):not([aria-current]){display:none}nav.expanded a:not(.brand):not([aria-current]){display:flex;order:5;width:50%;border-top:1px solid var(--line)}#menu{display:flex;margin-left:0}#find{margin-left:auto}}
+@media(min-width:721px) and (max-width:1080px){nav a,nav button{padding:0 6px;font-size:12px}}@media(min-width:721px) and (max-width:885px){nav{flex-wrap:wrap}}
+nav{overflow:hidden}nav a.brand{background:#386d96}nav a[aria-current]{background:#202b36}
 </style>
-<header><nav aria-label="Разделы BEL"><a class="brand" href="../">BEL</a><a href="#fantasy" aria-current="page">Fantasy</a><a href="../#home">Турниры</a><a href="../#matches">Матчи</a><a href="../#rating">Рейтинг</a><a href="../#grid">Сетка</a><a href="../#prizes">Призы</a><a href="../#docs">Регламент</a><button id="find"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>Поиск</button><button id="menu" aria-expanded="false">☰　Меню</button></nav></header>
+<header><nav aria-label="Разделы BEL"><a class="brand" href="../">BEL</a><a href="../#home">Главная</a><a href="../#matches">Матчи</a><a href="../#resultsPage">Результаты</a><a href="../#open">Турниры</a><a href="#fantasy" aria-current="page">Fantasy</a><a href="../#teams">Команды</a><a href="../#rating">Рейтинг</a><a href="../#docs">Регламент</a><button id="find"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>Поиск</button><button id="menu" aria-expanded="false">☰　Меню</button></nav></header>
 <b id="fantasy">BEL FANTASY　 /　 CS2　 ·　 ALTV　19.12.2026</b>
 <h1>Собери свою пятёрку</h1>
 <p>114 игроков · 65 команд · Бюджет 1 000 $. Выбери до двух игроков из одной команды и назначь капитана.</p>
@@ -289,7 +291,7 @@ for(const r of pool){
 }
 el('clear').onclick=()=>{team=[];captain=null;render()};
 el('share').onclick=async()=>{
- const url=location.href.split('#')[0]+'#team='+encodeURIComponent(data());
+ const url=location.origin+location.pathname+'#team='+encodeURIComponent(data());
  try{await navigator.clipboard.writeText(url);msg.textContent='Ссылка скопирована'}catch{prompt('Скопируй ссылку на состав',url)}
 };
 function init(){
@@ -306,5 +308,7 @@ function init(){
 el('menu').onclick=()=>el('menu').setAttribute('aria-expanded',document.querySelector('nav').classList.toggle('expanded'));
 el('find').onclick=()=>{q.scrollIntoView({block:'center'});q.focus()};
 document.querySelector('[aria-current]').onclick=e=>{e.preventDefault();window.scrollTo(0,0)};
-window.addEventListener('hashchange',init);filter();init();
+window.addEventListener('hashchange',init);filter();init();const params=new URLSearchParams(location.search);
+if(location.hash==='#teams'||params.has('club'))el('bt').click();
+q.value=params.get('club')||params.get('player')||'';filter();
 </script></html>
