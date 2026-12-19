@@ -4,13 +4,52 @@
 
 body{background:radial-gradient(ellipse at 90% 0,#103755,transparent 45%),#060e1b;max-width:1390px;padding:20px 4vw}nav,.bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap}nav{border-bottom:1px solid #26405a;padding-bottom:12px;letter-spacing:1px}nav a{text-decoration:none;font:italic 1000 27px Arial;letter-spacing:-2px}nav small,#share{margin-left:auto}aside{border-radius:14px;background:#102239;padding:16px;border:1px solid #284965}#picks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:12px 0}.slot{min-width:0;background:#0a182a;border:1px dashed #385574;min-height:84px;border-radius:10px;padding:10px;color:#7295b9;display:grid;align-content:center}.slot.filled{border:1px solid #387282;color:white}.slot button{margin:0;padding:0;background:none;color:white;text-align:left;border:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:700}.slot button:hover{color:#52e5dc}.slot small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.slot label{font-size:13px;color:#52e5dc}#msg{display:block}button:disabled{opacity:.5;cursor:default}#p td:first-child:before{content:'＋ ';color:#52e5dc}#p .chosen td:first-child:before{content:'✓ '}#p td:first-child,#p th:first-child{position:sticky;left:0;background:#132a40}#p th:first-child{z-index:2}#p tr:focus{outline:2px solid #52e5dc;outline-offset:-2px}section{border:1px solid #273952}td:last-child{max-width:440px;white-space:normal}summary{color:#52e5dc}input,select{max-width:100%}#share{font-weight:650}#budget{font-size:18px}h1{font-weight:850;letter-spacing:-.04em}#p tr.chosen td:first-child{background:#145057}
 @media(max-width:720px){body{padding:14px}#picks{grid-template-columns:repeat(2,minmax(0,1fr))}.slot{min-height:58px}.slot:last-child{grid-column:span 2}#share{margin-left:0}nav small{display:none}.bar{gap:5px}#q{width:100%;margin:7px 0}#p tr{display:grid;grid-template-columns:1.6fr 1fr 1fr}#p tbody,#p thead,#p{display:block}#p[hidden],#p tr[hidden]{display:none}#p th,#p td{display:none}#p tr :is(td,th):is(:nth-child(1),:nth-child(5),:nth-child(7)){display:block;padding:11px 6px;overflow:hidden;text-overflow:ellipsis}#p tr td:nth-child(2){display:block;grid-row:2;grid-column:1/4;padding:2px 6px;color:#abbfd4;font-size:12px}#p thead{position:sticky;top:0;z-index:3}#p td:nth-child(1){background:inherit}#p th:nth-child(1){background:#243957}#p td:nth-child(2)::after{content:attr(data-info)}}
+
+/* BEL compact tournament controls */
+:root{color-scheme:dark;--base:#1b1f23;--panel:#2d3844;--row:#252e38;--line:#3c4957;--lift:#394858;--blue:#4780ac;--hover:#5795c6;--ink:#eef3f8;--sub:#adc0d1;--link:#91bfdf}
+body{background:var(--base);font:14px/1.5 Arial,sans-serif;color:var(--ink);max-width:1220px;padding:0 20px 36px}
+header{background:var(--panel);box-shadow:0 2px 6px #0005;margin-bottom:26px}
+nav{display:flex;flex-wrap:nowrap;gap:0;letter-spacing:0;padding:0;border-bottom:1px solid var(--line);overflow-x:auto}
+nav a,nav button{display:inline-flex;align-items:center;justify-content:center;flex:none;font:700 14px Arial;letter-spacing:0;text-decoration:none;padding:0 17px;height:50px;border:0;border-right:1px solid var(--line);background:transparent;color:var(--ink);margin:0}
+nav .brand{font:italic 1000 26px Arial;letter-spacing:-2px;color:white;background:#386d96}
+nav [aria-current],nav a:hover,nav button:hover{background:#202b36;box-shadow:inset 0 -3px #68abe0;color:white}
+nav button{margin-left:auto;border-left:1px solid var(--line)}
+button,input,select{border-radius:1px;font:700 13px Arial;color:var(--ink);border:1px solid #46576a;background:var(--lift);margin:0;min-height:34px;padding:0 13px}
+button:enabled:hover,.filters label:hover,summary:hover{background:#475c70;color:white}
+button.on,button.on:enabled:hover{background:var(--blue);color:white;border-color:#6295bd}
+button.on:enabled:hover{background:var(--hover)}button:disabled,select:disabled{opacity:.55}
+:focus-visible{outline:2px solid #92ceff!important;outline-offset:-2px}
+h1{font-size:clamp(25px,4vw,36px);letter-spacing:-1px;margin:6px 0}
+p,small,summary,.slot small{color:var(--sub)}a,b{color:var(--link)}
+aside,section,details{background:var(--panel);border:1px solid var(--line);border-radius:1px;box-shadow:0 2px 4px #0003}
+.bar{gap:7px}#budget{font-size:17px}.slot,.slot.filled{border-radius:1px;background:var(--row);border-color:#506376}.slot.filled{border-top:3px solid #72abd7}
+.slot button{min-height:27px;font-size:15px}.slot button:hover{color:#ffb4b1;background:transparent}.slot label{color:var(--link);display:flex;align-items:center;gap:6px}
+input[type=radio],input[type=checkbox]{accent-color:#69ace0;min-height:0;width:15px;height:15px;padding:0}
+.filters,.filters label,.tabs{display:flex;align-items:center}.filters{gap:8px;flex-wrap:wrap;margin-top:22px}.tabs button{min-width:100px}.tabs button+button{border-left:0}
+.filters label{gap:6px;min-height:34px;background:var(--panel);padding:0 10px;cursor:pointer;border:1px solid var(--line)}
+input[type=search],select{background:#202935;font-weight:400}#q{flex:1;min-width:165px}
+section{margin:8px 0}th,#p th:first-child{background:#384757;color:#e3edf6}
+th:hover,th[aria-sort]{color:#a7d7ff;background:#405668}
+td,th{padding:9px 10px;border-color:var(--line);font-size:13px}
+tbody{background:var(--row)}tr:nth-child(even){background:var(--panel)}tr:hover{background:var(--lift)}
+#p tr td:first-child{background:inherit}#p tr{background:var(--row)}#p tr:nth-child(even){background:var(--panel)}
+#p tr:hover{background:var(--lift)}#p tr.chosen,#p tr.chosen td:first-child{background:#284e6b}
+#p td:first-child,#p td:nth-child(5),#t td:nth-child(2),#p td:first-child:before,#p .chosen td:first-child:before{color:var(--link)}
+#p td:first-child:before{content:'+';display:inline-block;background:var(--blue);width:19px;text-align:center;margin-right:8px;color:white}#p .chosen td:first-child:before{content:'✓';color:white;background:#377a63}
+summary{background:var(--lift);padding:10px;font-weight:bold}details p{padding:0 12px}
+svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;vertical-align:middle;margin-right:6px}
+@media(max-width:720px){body{padding:0 10px 24px}header{margin:0 -10px 18px}nav a,nav button{font-size:13px;padding:0 11px;height:45px}aside{padding:10px}.bar strong{width:100%;margin-bottom:4px}button,input,select,.filters label{min-height:40px}.tabs{width:100%}.tabs button{flex:1}#q{margin:0;flex-basis:100%}.filters{margin-top:14px}#p tr{grid-template-columns:1.75fr 1fr 1fr}#p tr td:nth-child(2){padding:0 6px 7px}#share{margin-left:0}.slot{padding:8px}#p td:first-child:before{margin-right:4px}}
+th[aria-sort=ascending]::after{content:' ↑'}th[aria-sort=descending]::after{content:' ↓'}
+#menu{display:none}
+@media(max-width:720px){nav{flex-wrap:wrap}nav a:not(.brand):not([aria-current]){display:none}nav.expanded a:not(.brand):not([aria-current]){display:flex;order:5;width:50%;border-top:1px solid var(--line)}#menu{display:flex;margin-left:0}#find{margin-left:auto}}
 </style>
-<nav><a href="../" aria-label="На главную BEL">BEL</a><b>FANTASY / CS2</b><small>ALTV　·　19.12.2026</small></nav>
+<header><nav aria-label="Разделы BEL"><a class="brand" href="../">BEL</a><a href="#fantasy" aria-current="page">Fantasy</a><a href="../#home">Турниры</a><a href="../#matches">Матчи</a><a href="../#rating">Рейтинг</a><a href="../#grid">Сетка</a><a href="../#prizes">Призы</a><a href="../#docs">Регламент</a><button id="find"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>Поиск</button><button id="menu" aria-expanded="false">☰　Меню</button></nav></header>
+<b id="fantasy">BEL FANTASY　 /　 CS2　 ·　 ALTV　19.12.2026</b>
 <h1>Собери свою пятёрку</h1>
 <p>114 игроков · 65 команд · Бюджет 1 000 $. Выбери до двух игроков из одной команды и назначь капитана.</p>
-<aside><div class="bar"><strong id="budget"></strong><button id="share" class="on">Скопировать ссылку</button><button id="clear">Сбросить</button></div>
+<aside><div class="bar"><strong id="budget"></strong><button id="share" class="on"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="1"/><path d="M15 5V3H3v12h2"/></svg>Скопировать ссылку</button><button id="clear"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 3v7h7"/></svg>Сбросить</button></div>
 <div id="picks"></div><small>Нажми на ник, чтобы добавить или убрать игрока. Состав хранится в браузере. Это черновик без отправки заявки.</small><span role="status" id="msg"></span></aside>
-<button id="bp" class="on">Игроки</button><button id="bt">Команды</button> <input type="search" placeholder="Ник или команда" id="q" aria-label="Ник или команда"><select id="role" aria-label="Роль"><option value="">Все роли</option><option>Капитан</option><option>Снайпер</option><option>Рифлер</option><option>Поддержка</option><option value="—">Без роли</option></select><label><input id="limit" type="checkbox">20+ матчей</label>　<small id="count"></small>
+<div class="filters"><div class="tabs"><button id="bp" aria-pressed="true" class="on">Игроки</button><button id="bt" aria-pressed="false">Команды</button></div><input type="search" placeholder="Ник или команда" id="q" aria-label="Ник или команда"><select id="role" aria-label="Роль"><option value="">Все роли</option><option>Капитан</option><option>Снайпер</option><option>Рифлер</option><option>Поддержка</option><option value="—">Без роли</option></select><label><input id="limit" type="checkbox">20+ матчей</label><small id="count"></small></div>
 <section><table id="p"><thead><tr><th>Игрок</th><th>Команда</th><th>Роль ALTV</th><th>Fantasy</th><th>Цена $</th><th>Матчи</th><th>K/D ALTV</th><th>K/D CS</th><th>Победы %</th><th>Firepower</th><th>Очки команды</th></tr>
 </thead><tbody><tr><td>anto</td><td>ARX</td><td>Капитан</td><td>Звезда</td><td>260</td><td>45</td><td>1.50</td><td>1.29</td><td>55.6</td><td>100</td><td>91</td></tr>
 <tr><td>w1ld</td><td>CDK Ac Black</td><td>—</td><td>Звезда</td><td>260</td><td>52</td><td>1.50</td><td>1.51</td><td>71.2</td><td>99</td><td>10</td></tr>
@@ -202,7 +241,11 @@ body{background:radial-gradient(ellipse at 90% 0,#103755,transparent 45%),#060e1
 const el=id=>document.getElementById(id),p=el('p'),t=el('t'),q=el('q'),role=el('role'),limit=el('limit'),rows=g=>Array.from(g.tBodies[0].rows),v=(r,i)=>r.cells[i].textContent;
 let g=p,team=[];
 function filter(){let n=0;for(let r of rows(g)){r.hidden=!(r.textContent.toLowerCase().includes(q.value.toLowerCase())&&(g===t||(!role.value||role.value===v(r,2)))&&(!limit.checked||Number(v(r,g===p?5:4))>=(g===p?20:1)));if(!r.hidden)n++}el('count').textContent='Показано '+n}
-for(let a of [p,t]){el('b'+a.id).onclick=()=>{g=a;p.hidden=g!==p;t.hidden=g!==t;role.disabled=g===t;el('bp').className=g===p?'on':'';el('bt').className=g===t?'on':'';filter()};for(let h of a.tHead.rows[0].cells){let i=h.cellIndex,d=1;h.onclick=()=>{d*=-1;let data=rows(a).sort((r,s)=>{let x=v(r,i),y=v(s,i);if(x==='—'||y==='—')return (x==='—')-(y==='—');return !isNaN(x)&&!isNaN(y)?d*(x-y):d*x.localeCompare(y,'ru',{numeric:true})});a.tBodies[0].append(...data)}}}
+for(let a of [p,t]){el('b'+a.id).onclick=()=>{g=a;el('bp').setAttribute('aria-pressed',g===p);el('bt').setAttribute('aria-pressed',g===t);p.hidden=g!==p;t.hidden=g!==t;role.disabled=g===t;el('bp').className=g===p?'on':'';el('bt').className=g===t?'on':'';filter()};for(let h of a.tHead.rows[0].cells){let i=h.cellIndex,d=1;h.tabIndex=0;
+h.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();h.click()}};
+h.onclick=()=>{d*=-1;
+for(const c of a.tHead.rows[0].cells)c.removeAttribute('aria-sort');
+h.setAttribute('aria-sort',d===1?'ascending':'descending');let data=rows(a).sort((r,s)=>{let x=v(r,i),y=v(s,i);if(x==='—'||y==='—')return (x==='—')-(y==='—');return !isNaN(x)&&!isNaN(y)?d*(x-y):d*x.localeCompare(y,'ru',{numeric:true})});a.tBodies[0].append(...data)}}}
 for(let x of [q,role,limit])x.oninput=filter;
 const cost=()=>team.reduce((s,r)=>s+Number(v(r,4)),0);
 
@@ -260,5 +303,8 @@ function init(){
  render(false);if(share)msg.textContent='Состав по ссылке. Изменения заменят твой локальный черновик.'
  }catch{team=[];captain=null;render(false);msg.textContent='Не удалось загрузить состав.'}
 }
+el('menu').onclick=()=>el('menu').setAttribute('aria-expanded',document.querySelector('nav').classList.toggle('expanded'));
+el('find').onclick=()=>{q.scrollIntoView({block:'center'});q.focus()};
+document.querySelector('[aria-current]').onclick=e=>{e.preventDefault();window.scrollTo(0,0)};
 window.addEventListener('hashchange',init);filter();init();
 </script></html>
