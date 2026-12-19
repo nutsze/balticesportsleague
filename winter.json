@@ -1,0 +1,85 @@
+{
+  "name": "BEL Winter Qualifier 2027",
+  "slug": "bel-winter-qualifier-2027",
+  "status": "REGISTRATION",
+  "region": "Europe",
+  "prizePool": "₽1,000",
+  "startDate": "2027-01-16T10:00:00.000Z",
+  "endDate": "2027-01-24T21:59:00.000Z",
+  "registrationStart": "2026-12-16T22:00:00.000Z",
+  "registrationEnd": "2027-01-15T21:59:00.000Z",
+  "maxTeams": 16,
+  "mapPool": [
+    "de_ancient",
+    "de_anubis",
+    "de_cache",
+    "de_dust2",
+    "de_inferno",
+    "de_mirage",
+    "de_nuke"
+  ],
+  "teams": [
+    {
+      "name": "AETHER",
+      "slug": "aether",
+      "players": [
+        {
+          "nick": "nutze",
+          "role": "OWNER"
+        },
+        {
+          "nick": "Korobaka",
+          "role": "PLAYER"
+        },
+        {
+          "nick": "DanipeR",
+          "role": "PLAYER"
+        },
+        {
+          "nick": "XOMJIK",
+          "role": "PLAYER"
+        },
+        {
+          "nick": "Artoria",
+          "role": "PLAYER"
+        },
+        {
+          "nick": "acc_tut",
+          "role": "SUBSTITUTE"
+        },
+        {
+          "nick": "LadyHood",
+          "role": "SUBSTITUTE"
+        }
+      ]
+    },
+    {
+      "name": "Vixen Academy Main",
+      "slug": "vixen-academy-main",
+      "players": [
+        {
+          "nick": "Suptikai",
+          "role": "OWNER"
+        },
+        {
+          "nick": "Cip1ndr0s",
+          "role": "PLAYER"
+        },
+        {
+          "nick": "av1s0n",
+          "role": "PLAYER"
+        },
+        {
+          "nick": "Manna",
+          "role": "PLAYER"
+        },
+        {
+          "nick": "cashlov",
+          "role": "PLAYER"
+        }
+      ]
+    }
+  ],
+  "matches": 0,
+  "updated": "2026-12-19T12:18:38.982554+00:00"
+}
