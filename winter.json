@@ -20,7 +20,7 @@
   ],
   "teams": [
     {
-      "rank": 25,
+      "rank": 24,
       "name": "AETHER",
       "slug": "aether",
       "players": [
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "m9co stack",
       "slug": "m9co-stack",
       "players": [
@@ -189,5 +189,5 @@
     }
   ],
   "matches": 0,
-  "updated": "2026-12-19T20:29:41.753121+00:00"
+  "updated": "2026-12-19T23:28:16.799829+00:00"
 }
