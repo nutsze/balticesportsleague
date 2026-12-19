@@ -1,0 +1,57 @@
+name: BEL Winter roster
+on:
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/yoru.yml']
+permissions:
+  contents: write
+concurrency: bel-yoru
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read public tournament and roster data
+        shell: python
+        run: |
+          import json, re, time
+          from urllib.request import urlopen, Request
+          from datetime import datetime, timezone
+          from pathlib import Path
+          def get(path):
+              req=Request("https://yoruesports.com/api/"+path,headers={"User-Agent":"BEL-Winter-Qualifier/1.0"})
+              with urlopen(req,timeout=25) as r:
+                  return json.load(r)
+          slug="bel-winter-qualifier-2027"
+          t=get("tournaments/"+slug)
+          if t["slug"]!=slug or t["visibility"]!="PUBLIC": raise ValueError("Tournament unavailable")
+          result={k:t[k] for k in ("name","slug","status","region","prizePool","startDate","endDate","registrationStart","registrationEnd","maxTeams","mapPool")}
+          result["teams"]=[]
+          for team in t["teams"]:
+              item=team["team"]
+              tag=item["slug"]
+              if not re.fullmatch(r"[a-zA-Z0-9_-]+",tag):raise ValueError("Invalid team slug")
+              time.sleep(.4)
+              squad=get("teams/"+tag)
+              if squad["id"]!=item["id"]: raise ValueError("Team changed")
+              roster=[dict(nick=m["user"]["nickname"],role=m["role"]) for m in squad["members"] if m["role"] in ("OWNER","CAPTAIN","PLAYER","SUBSTITUTE","STANDIN") and m["user"]["nickname"]]
+              result["teams"].append(dict(name=team.get("lockedName") or item["name"],slug=tag,players=roster))
+          result["teams"].sort(key=lambda x:x["slug"])
+          result["matches"]=len(t["matches"])
+          file=Path("winter.json")
+          old=json.loads(file.read_text()) if file.exists() else {}
+          old.pop("updated",None)
+          if old!=result:
+              result["updated"]=datetime.now(timezone.utc).isoformat()
+              file.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n")
+      - name: Update public snapshot if changed
+        run: |
+          git add winter.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync Winter Qualifier rosters from YORU"
+          git push
