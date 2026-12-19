@@ -80,6 +80,62 @@
       ]
     },
     {
+      "rank": 22,
+      "name": "m9co stack",
+      "slug": "m9co-stack",
+      "players": [
+        {
+          "nick": "kont1k",
+          "role": "OWNER",
+          "price": 200,
+          "maps": 3,
+          "rating": 1.1,
+          "position": "Энтри",
+          "rank": 22
+        },
+        {
+          "nick": "Limeofspace",
+          "role": "PLAYER",
+          "price": 195,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": 22
+        },
+        {
+          "nick": "Sav4ik_zxc",
+          "role": "SUBSTITUTE"
+        },
+        {
+          "nick": "-devabs",
+          "role": "PLAYER",
+          "price": 195,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": 22
+        },
+        {
+          "nick": "toro019",
+          "role": "PLAYER",
+          "price": 195,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": 22
+        },
+        {
+          "nick": "4en777",
+          "role": "PLAYER",
+          "price": 200,
+          "maps": 30,
+          "rating": 1.04,
+          "position": "Рифлер",
+          "rank": 22
+        }
+      ]
+    },
+    {
       "rank": null,
       "name": "Vixen Academy Main",
       "slug": "vixen-academy-main",
@@ -133,5 +189,5 @@
     }
   ],
   "matches": 0,
-  "updated": "2026-12-19T16:54:30.133093+00:00"
+  "updated": "2026-12-19T17:15:51.162698+00:00"
 }
