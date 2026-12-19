@@ -71,21 +71,11 @@
         },
         {
           "nick": "acc_tut",
-          "role": "SUBSTITUTE",
-          "price": 185,
-          "maps": 1,
-          "rating": 1.41,
-          "position": "Рифлер",
-          "rank": 25
+          "role": "SUBSTITUTE"
         },
         {
           "nick": "LadyHood",
-          "role": "SUBSTITUTE",
-          "price": 145,
-          "maps": 2,
-          "rating": 0.31,
-          "position": "Рифлер",
-          "rank": 25
+          "role": "SUBSTITUTE"
         }
       ]
     },
@@ -143,5 +133,5 @@
     }
   ],
   "matches": 0,
-  "updated": "2026-12-19T12:21:40.539522+00:00"
+  "updated": "2026-12-19T16:54:30.133093+00:00"
 }
