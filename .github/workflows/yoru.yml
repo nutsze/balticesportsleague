@@ -52,10 +52,10 @@ jobs:
               adj={"Снайпер":6,"Энтри":4,"Поддержка":2}.get(role,0)
               value=190+(10*(1-(rank-1)/max(1,len(places)-1)) if rank else 0)+adj
               if n:value+=(70*(c["rating"]-1)+.32*(c["adr"]-75)+.2*(c["kast"]-70))*n/(n+3)
-              if p["role"] in ("SUBSTITUTE","STANDIN"):value-=20
               return dict(p,price=max(145,min(240,5*round(value/5))),maps=n,rating=c.get("rating") if n else None,position=role,rank=rank)
           result["teams"]=[]
           for team in t["teams"]:
+              if team.get("disqualifiedAt"):continue
               item=team["team"]
               tag=item["slug"]
               if not re.fullmatch(r"[a-zA-Z0-9_-]+",tag):raise ValueError("Invalid team slug")
@@ -64,7 +64,7 @@ jobs:
               if squad["id"]!=item["id"]: raise ValueError("Team changed")
               roster=[dict(nick=m["user"]["nickname"],role=m["role"]) for m in squad["members"] if m["role"] in ("OWNER","CAPTAIN","PLAYER","SUBSTITUTE","STANDIN") and m["user"]["nickname"]]
               rank=places.get(item["id"],{}).get("rank")
-              roster=[price(p,tag,rank) for p in roster]
+              roster=[price(p,tag,rank) if p["role"] in ("OWNER","CAPTAIN","PLAYER") else p for p in roster]
               result["teams"].append(dict(rank=rank,name=team.get("lockedName") or item["name"],slug=tag,players=roster))
           result["teams"].sort(key=lambda x:x["slug"])
           result["matches"]=len(t["matches"])
@@ -80,3 +80,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Sync Winter Qualifier rosters from YORU"
           git push
+
