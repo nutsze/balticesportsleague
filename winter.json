@@ -31,7 +31,19 @@
           "maps": 3,
           "rating": 0.96,
           "position": "Снайпер",
-          "rank": 25
+          "rank": 25,
+          "stats": {
+            "maps": 3,
+            "rating": 0.96,
+            "kd": 0.87,
+            "adr": 77.7,
+            "kast": 60,
+            "hs": 51.5,
+            "kills": 33,
+            "deaths": 38,
+            "assists": 7,
+            "rounds": 50
+          }
         },
         {
           "nick": "Korobaka",
@@ -40,7 +52,19 @@
           "maps": 3,
           "rating": 1,
           "position": "Рифлер",
-          "rank": 25
+          "rank": 25,
+          "stats": {
+            "maps": 3,
+            "rating": 1,
+            "kd": 0.86,
+            "adr": 68.9,
+            "kast": 72,
+            "hs": 43.8,
+            "kills": 32,
+            "deaths": 37,
+            "assists": 10,
+            "rounds": 50
+          }
         },
         {
           "nick": "DanipeR",
@@ -49,7 +73,19 @@
           "maps": 3,
           "rating": 0.7,
           "position": "Рифлер",
-          "rank": 25
+          "rank": 25,
+          "stats": {
+            "maps": 3,
+            "rating": 0.7,
+            "kd": 0.63,
+            "adr": 60.6,
+            "kast": 56,
+            "hs": 72,
+            "kills": 25,
+            "deaths": 40,
+            "assists": 11,
+            "rounds": 50
+          }
         },
         {
           "nick": "XOMJIK",
@@ -58,7 +94,19 @@
           "maps": 2,
           "rating": 0.51,
           "position": "Рифлер",
-          "rank": 25
+          "rank": 25,
+          "stats": {
+            "maps": 2,
+            "rating": 0.51,
+            "kd": 0.42,
+            "adr": 54.6,
+            "kast": 53.6,
+            "hs": 36.4,
+            "kills": 11,
+            "deaths": 26,
+            "assists": 6,
+            "rounds": 28
+          }
         },
         {
           "nick": "Artoria",
@@ -67,17 +115,65 @@
           "maps": 1,
           "rating": 0.75,
           "position": "Рифлер",
-          "rank": 25
+          "rank": 25,
+          "stats": {
+            "maps": 1,
+            "rating": 0.75,
+            "kd": 0.76,
+            "adr": 69.9,
+            "kast": 63.6,
+            "hs": 53.8,
+            "kills": 13,
+            "deaths": 17,
+            "assists": 7,
+            "rounds": 22
+          }
         },
         {
           "nick": "acc_tut",
-          "role": "SUBSTITUTE"
+          "role": "SUBSTITUTE",
+          "stats": {
+            "maps": 1,
+            "rating": 1.41,
+            "kd": 1.18,
+            "adr": 108.1,
+            "kast": 81.8,
+            "hs": 35,
+            "kills": 20,
+            "deaths": 17,
+            "assists": 7,
+            "rounds": 22
+          }
         },
         {
           "nick": "LadyHood",
-          "role": "SUBSTITUTE"
+          "role": "SUBSTITUTE",
+          "stats": {
+            "maps": 2,
+            "rating": 0.31,
+            "kd": 0.2,
+            "adr": 25.7,
+            "kast": 35.7,
+            "hs": 40,
+            "kills": 5,
+            "deaths": 25,
+            "assists": 3,
+            "rounds": 28
+          }
         }
-      ]
+      ],
+      "stats": {
+        "maps": 3,
+        "mapWins": 1,
+        "mapWinrate": 33.3,
+        "kd": 0.7,
+        "ct": 36.4,
+        "t": 20,
+        "pistol": 60,
+        "roundsWon": 13,
+        "roundsLost": 34,
+        "clutches": 2
+      }
     },
     {
       "rank": 13,
@@ -91,7 +187,19 @@
           "maps": 3,
           "rating": 0.44,
           "position": "Рифлер",
-          "rank": 13
+          "rank": 13,
+          "stats": {
+            "maps": 3,
+            "rating": 0.44,
+            "kd": 0.37,
+            "adr": 34.9,
+            "kast": 57.1,
+            "hs": 42.1,
+            "kills": 19,
+            "deaths": 52,
+            "assists": 14,
+            "rounds": 63
+          }
         },
         {
           "nick": "Nort",
@@ -100,7 +208,19 @@
           "maps": 5,
           "rating": 1.18,
           "position": "Рифлер",
-          "rank": 13
+          "rank": 13,
+          "stats": {
+            "maps": 5,
+            "rating": 1.18,
+            "kd": 1.03,
+            "adr": 72.3,
+            "kast": 69.2,
+            "hs": 45.8,
+            "kills": 72,
+            "deaths": 70,
+            "assists": 18,
+            "rounds": 104
+          }
         },
         {
           "nick": "f0RTUNA",
@@ -109,7 +229,19 @@
           "maps": 3,
           "rating": 1.65,
           "position": "Рифлер",
-          "rank": 13
+          "rank": 13,
+          "stats": {
+            "maps": 3,
+            "rating": 1.65,
+            "kd": 1.34,
+            "adr": 112.1,
+            "kast": 74.6,
+            "hs": 57.7,
+            "kills": 71,
+            "deaths": 53,
+            "assists": 25,
+            "rounds": 71
+          }
         },
         {
           "nick": "Main32",
@@ -118,7 +250,19 @@
           "maps": 5,
           "rating": 0.97,
           "position": "Рифлер",
-          "rank": 13
+          "rank": 13,
+          "stats": {
+            "maps": 5,
+            "rating": 0.97,
+            "kd": 0.92,
+            "adr": 82.8,
+            "kast": 72.1,
+            "hs": 55.6,
+            "kills": 72,
+            "deaths": 78,
+            "assists": 24,
+            "rounds": 104
+          }
         },
         {
           "nick": "speNder",
@@ -127,7 +271,19 @@
           "maps": 2,
           "rating": 0.67,
           "position": "Поддержка",
-          "rank": 13
+          "rank": 13,
+          "stats": {
+            "maps": 2,
+            "rating": 0.67,
+            "kd": 0.65,
+            "adr": 52.2,
+            "kast": 58.5,
+            "hs": 65,
+            "kills": 20,
+            "deaths": 31,
+            "assists": 6,
+            "rounds": 41
+          }
         },
         {
           "nick": "hytexx",
@@ -136,9 +292,33 @@
           "maps": 2,
           "rating": 1.88,
           "position": "Снайпер",
-          "rank": 13
+          "rank": 13,
+          "stats": {
+            "maps": 2,
+            "rating": 1.88,
+            "kd": 2.2,
+            "adr": 109.3,
+            "kast": 80.5,
+            "hs": 54.5,
+            "kills": 44,
+            "deaths": 20,
+            "assists": 10,
+            "rounds": 41
+          }
         }
-      ]
+      ],
+      "stats": {
+        "maps": 5,
+        "mapWins": 3,
+        "mapWinrate": 60,
+        "kd": 0.9,
+        "ct": 54.5,
+        "t": 36.4,
+        "pistol": 50,
+        "roundsWon": 46,
+        "roundsLost": 53,
+        "clutches": 4
+      }
     },
     {
       "rank": 22,
@@ -152,7 +332,19 @@
           "maps": 0,
           "rating": null,
           "position": "Без роли",
-          "rank": 22
+          "rank": 22,
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
         },
         {
           "nick": "kont1k",
@@ -161,7 +353,19 @@
           "maps": 3,
           "rating": 1.1,
           "position": "Энтри",
-          "rank": 22
+          "rank": 22,
+          "stats": {
+            "maps": 3,
+            "rating": 1.1,
+            "kd": 1.05,
+            "adr": 68.8,
+            "kast": 79.4,
+            "hs": 53.7,
+            "kills": 41,
+            "deaths": 39,
+            "assists": 12,
+            "rounds": 63
+          }
         },
         {
           "nick": "Sav4ik_zxc",
@@ -170,7 +374,19 @@
           "maps": 0,
           "rating": null,
           "position": "Без роли",
-          "rank": 22
+          "rank": 22,
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
         },
         {
           "nick": "-devabs",
@@ -179,11 +395,35 @@
           "maps": 0,
           "rating": null,
           "position": "Без роли",
-          "rank": 22
+          "rank": 22,
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
         },
         {
           "nick": "toro019",
-          "role": "SUBSTITUTE"
+          "role": "SUBSTITUTE",
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
         },
         {
           "nick": "4en777",
@@ -192,9 +432,33 @@
           "maps": 30,
           "rating": 1.04,
           "position": "Рифлер",
-          "rank": 22
+          "rank": 22,
+          "stats": {
+            "maps": 30,
+            "rating": 1.04,
+            "kd": 1.02,
+            "adr": 81.6,
+            "kast": 73,
+            "hs": 54,
+            "kills": 478,
+            "deaths": 470,
+            "assists": 165,
+            "rounds": 649
+          }
         }
-      ]
+      ],
+      "stats": {
+        "maps": 0,
+        "mapWins": 0,
+        "mapWinrate": null,
+        "kd": null,
+        "ct": null,
+        "t": null,
+        "pistol": null,
+        "roundsWon": 0,
+        "roundsLost": 0,
+        "clutches": 0
+      }
     },
     {
       "rank": 28,
@@ -208,7 +472,19 @@
           "maps": 4,
           "rating": 0.71,
           "position": "Рифлер",
-          "rank": 26
+          "rank": 26,
+          "stats": {
+            "maps": 4,
+            "rating": 0.71,
+            "kd": 0.58,
+            "adr": 46.6,
+            "kast": 60.6,
+            "hs": 40,
+            "kills": 30,
+            "deaths": 52,
+            "assists": 12,
+            "rounds": 71
+          }
         },
         {
           "nick": "Tanot",
@@ -217,7 +493,19 @@
           "maps": 4,
           "rating": 0.6,
           "position": "Рифлер",
-          "rank": 26
+          "rank": 26,
+          "stats": {
+            "maps": 4,
+            "rating": 0.6,
+            "kd": 0.55,
+            "adr": 51.2,
+            "kast": 62,
+            "hs": 56.7,
+            "kills": 30,
+            "deaths": 55,
+            "assists": 17,
+            "rounds": 71
+          }
         },
         {
           "nick": "Vast0k",
@@ -226,11 +514,35 @@
           "maps": 4,
           "rating": 1.61,
           "position": "Снайпер",
-          "rank": 26
+          "rank": 26,
+          "stats": {
+            "maps": 4,
+            "rating": 1.61,
+            "kd": 1.55,
+            "adr": 101.1,
+            "kast": 76.1,
+            "hs": 35.6,
+            "kills": 73,
+            "deaths": 47,
+            "assists": 12,
+            "rounds": 71
+          }
         },
         {
           "nick": "kurosio-_-101",
-          "role": "SUBSTITUTE"
+          "role": "SUBSTITUTE",
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
         },
         {
           "nick": "absolut",
@@ -239,7 +551,19 @@
           "maps": 4,
           "rating": 1.2,
           "position": "Рифлер",
-          "rank": 26
+          "rank": 26,
+          "stats": {
+            "maps": 4,
+            "rating": 1.2,
+            "kd": 1.13,
+            "adr": 96.4,
+            "kast": 74.6,
+            "hs": 43.5,
+            "kills": 62,
+            "deaths": 55,
+            "assists": 16,
+            "rounds": 71
+          }
         },
         {
           "nick": "incredible",
@@ -248,9 +572,33 @@
           "maps": 0,
           "rating": null,
           "position": "Без роли",
-          "rank": 26
+          "rank": 26,
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
         }
-      ]
+      ],
+      "stats": {
+        "maps": 4,
+        "mapWins": 2,
+        "mapWinrate": 50,
+        "kd": 1.01,
+        "ct": 59.5,
+        "t": 56.7,
+        "pistol": 57.1,
+        "roundsWon": 39,
+        "roundsLost": 28,
+        "clutches": 2
+      }
     },
     {
       "rank": 32,
@@ -264,7 +612,19 @@
           "maps": 4,
           "rating": 1.31,
           "position": "Рифлер",
-          "rank": null
+          "rank": null,
+          "stats": {
+            "maps": 6,
+            "rating": 1.25,
+            "kd": 1.17,
+            "adr": 91.5,
+            "kast": 73.7,
+            "hs": 38.7,
+            "kills": 111,
+            "deaths": 95,
+            "assists": 30,
+            "rounds": 133
+          }
         },
         {
           "nick": "Cip1ndr0s",
@@ -273,7 +633,19 @@
           "maps": 3,
           "rating": 1.34,
           "position": "Рифлер",
-          "rank": null
+          "rank": null,
+          "stats": {
+            "maps": 5,
+            "rating": 1.19,
+            "kd": 1.12,
+            "adr": 91.8,
+            "kast": 67.5,
+            "hs": 36.6,
+            "kills": 93,
+            "deaths": 83,
+            "assists": 24,
+            "rounds": 114
+          }
         },
         {
           "nick": "av1s0n",
@@ -282,7 +654,19 @@
           "maps": 3,
           "rating": 1.21,
           "position": "Рифлер",
-          "rank": null
+          "rank": null,
+          "stats": {
+            "maps": 5,
+            "rating": 0.93,
+            "kd": 0.84,
+            "adr": 68.7,
+            "kast": 67.5,
+            "hs": 50.7,
+            "kills": 69,
+            "deaths": 82,
+            "assists": 27,
+            "rounds": 114
+          }
         },
         {
           "nick": "Manna",
@@ -291,7 +675,19 @@
           "maps": 2,
           "rating": 1.11,
           "position": "Рифлер",
-          "rank": 32
+          "rank": 32,
+          "stats": {
+            "maps": 2,
+            "rating": 1.11,
+            "kd": 1.13,
+            "adr": 89.9,
+            "kast": 66,
+            "hs": 65.7,
+            "kills": 35,
+            "deaths": 31,
+            "assists": 12,
+            "rounds": 47
+          }
         },
         {
           "nick": "cashlov",
@@ -300,11 +696,50 @@
           "maps": 0,
           "rating": null,
           "position": "Без роли",
-          "rank": null
+          "rank": null,
+          "stats": {
+            "maps": 2,
+            "rating": 1.12,
+            "kd": 1.11,
+            "adr": 72.4,
+            "kast": 63.8,
+            "hs": 35.5,
+            "kills": 31,
+            "deaths": 28,
+            "assists": 3,
+            "rounds": 47
+          }
         }
-      ]
+      ],
+      "stats": {
+        "maps": 2,
+        "mapWins": 1,
+        "mapWinrate": 50,
+        "kd": 0.92,
+        "ct": 56.5,
+        "t": 45.5,
+        "pistol": 50,
+        "roundsWon": 23,
+        "roundsLost": 22,
+        "clutches": 0
+      }
     }
   ],
+  "league": {
+    "start": "2027-01-16T00:00:00+03:00",
+    "roundDays": 2,
+    "time": "19:00"
+  },
+  "fixtures": [],
   "matches": 0,
-  "updated": "2026-12-20T19:17:00.006008+00:00"
+  "leaders": [],
+  "news": [
+    {
+      "title": "Команды Winter Qualifier и статистика игроков теперь на сайте BEL",
+      "page": "teams",
+      "kind": "Участники",
+      "date": "2026-12-20T19:33:29.280570+00:00"
+    }
+  ],
+  "updated": "2026-12-20T19:33:29.280634+00:00"
 }
