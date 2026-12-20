@@ -87,6 +87,33 @@ dialog .close{float:right;padding:0 9px;margin:-7px -7px 4px 5px;font-size:20px}
 .eventline time{color:#8ce4ff;font-size:14px;font-weight:bold}.eventline strong{font-size:15px;overflow-wrap:anywhere}.eventline b{font-size:12px;color:#a8e7ff;padding:5px 8px;border-radius:6px;background:#1a354c}.eventline small,.metrics small{display:block;color:#a7bbcf;font-size:12px;line-height:1.55;margin-top:4px}.hint,.guide{font-size:13px;color:#acc3d7;line-height:1.5}.guide{color:#8fe5ff;margin:20px 0 0}.metrics{margin:18px 0;min-width:0}.metrics>div:first-child{display:flex;gap:8px;flex-wrap:wrap}.metrics input,.metrics select{min-width:0;max-width:100%;margin:0;border:1px solid #31465b;color:#e3eef8;background:#111f30;padding:10px;border-radius:8px;font-size:14px}.metrics input{flex:1 1 155px}.scrollstats{overflow:auto;max-height:600px;margin-top:10px;border:1px solid #293b50;border-radius:9px}.scrollstats table{border-spacing:0;width:100%;font-size:13px;color:#deedf8;white-space:nowrap;font-variant-numeric:tabular-nums}.scrollstats td,.scrollstats th{text-align:right;padding:10px 9px;border-bottom:1px solid #23374c;background:#112033}.scrollstats tr:nth-child(even) td{background:#14263b}.scrollstats th{position:sticky;top:0;z-index:2;background:#20354b;padding:0}.scrollstats th:first-child,.scrollstats td:first-child{position:sticky;left:0;text-align:left;max-width:150px;white-space:normal;overflow-wrap:anywhere;box-shadow:1px 0 #294159}.scrollstats th:first-child{z-index:3}.scrollstats td:nth-child(2){font-weight:bold;color:#84e2ff}.scrollstats th button{font:600 12px Arial;color:#c3d6e8;padding:12px 9px;border:none;background:none;margin:0}.scrollstats th button:hover{color:#72dbff}.scrollstats td a{color:white;font-weight:bold}.scrollstats .hint{padding:10px}.stories strong,.rail strong{overflow-wrap:anywhere}#autonews:empty{display:none}.metrics select{width:auto}#fixtures{background:#111e30;border-radius:10px;padding:1px 12px}.eventline div{min-width:0}
 @media(max-width:600px){#calendar .eventline,#fixtures .eventline{grid-template-columns:1fr auto;gap:6px;padding:12px 0}.eventline time{grid-column:1}.eventline div{grid-column:1}.eventline b{grid-column:2;grid-row:1/3}.scrollstats td:first-child{max-width:107px}.scrollstats td{padding:9px 7px}.metrics select{width:100%}#calendar .tabbar button{font-size:12px;padding:8px}#calendar .tabbar{gap:4px}}
 .scrollstats td:first-child,.scrollstats th:first-child{min-width:132px;width:132px}.scrollstats th:first-child{white-space:nowrap}.scrollstats td:first-child small{max-width:118px}@media(max-width:600px){.scrollstats td:first-child,.scrollstats th:first-child{min-width:116px;width:116px}.scrollstats td:first-child small{max-width:100px}}
+#matches .bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+#matches .tabbar,#calendar .tabbar{display:flex;gap:6px;margin:0}
+#matches .bar button,#matches .bar select,#calendar .tabbar button{font-size:13px;font-weight:600;min-height:36px;margin:0;padding:8px 13px}
+#matches .sourceLink,#calendar #yinfo{display:block;color:#a6bad1;font-size:14px;font-weight:600;margin:0 0 12px}
+#calendar{padding:0;background:none;border:0;box-shadow:none}
+#calendar .tabbar{margin-bottom:14px}
+#rows,#fixtures{padding:0;border:1px solid #273c53;background:#101d2e;border-radius:12px;overflow:hidden}
+.band,.regdates{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 18px;font-size:13px;background:#1a2e45;color:#d9ebff}
+.band strong{font-size:14px;letter-spacing:.1px}.band span{color:#a7bfd6;font-size:12px}
+.regdates{color:#addfea;background:#11263b}
+#calendar .eventline,#fixtures .eventline{padding:13px 18px}
+#calendar .slotline,#fixtures .slotline{display:grid;grid-template-columns:104px 78px 1fr auto;gap:8px;min-height:52px;padding:10px 18px;align-items:center}
+.slotline time,.slotline span{font-variant-numeric:tabular-nums}
+.slotline span{font-size:13px;color:#90aac4}.slotline strong{font-size:14px}.slotline time{color:#d5e6f9}
+#calendar .slotline b,#fixtures .slotline b{grid-area:auto;border:1px solid #2c4761;background:#192e44;color:#b8d7f0;line-height:1}
+#calendar .grand,#fixtures .grand{background:linear-gradient(100deg,#12344a,#102336);box-shadow:inset 3px 0 #62dfff}
+#calendar .grand b,#fixtures .grand b{background:#75dfff;color:#082339;border-color:#75dfff}.grand strong,.grand time{color:#80e6ff}
+#fixtures .hint,#rows .hint{padding:13px 18px;margin:0;color:#9daec2;font-size:12px}
+@media(max-width:600px){
+#matches .bar button,#matches .bar select,#calendar .tabbar button{font-size:12px;padding:7px 8px}
+#matches .bar select{width:auto;max-width:100%}
+#calendar .slotline,#fixtures .slotline{grid-template-columns:80px minmax(0,1fr) auto;gap:3px 8px;padding:11px 12px}
+.slotline time{font-size:13px;grid-area:1/1}.slotline span{grid-area:2/1;font-size:11px}
+.slotline strong{grid-area:1/2/3/3;font-size:13px}
+#calendar .slotline b,#fixtures .slotline b{grid-area:1/3/3/4;padding:5px}
+.band,.regdates{padding:12px;font-size:12px}.band span{font-size:11px}
+}
 </style><body><script>function mark(id){for(const a of document.querySelectorAll('[data-tab]'))a.classList.toggle('on',a.dataset.tab===id)}</script><div class="top"><header><a class="brand" href="#home" aria-label="Главная BEL">BEL</a><nav id="links" aria-label="Навигация"><a href="#home" data-tab="home">News</a><a href="#matches" data-tab="matches">Matches</a><a href="#resultsPage" data-tab="resultsPage">Results</a><details><summary>Events</summary><div><a href="#open" data-tab="open">Турниры</a><a href="#calendar" data-tab="calendar">Календарь</a><a href="#grid" data-tab="grid">Сетка</a><a href="#prizes" data-tab="prizes">Призы</a><a href="#docs" data-tab="docs">Регламент</a></div></details><details><summary>Players</summary><div><a href="#players" data-tab="players">Игроки</a><a href="#teams" data-tab="teams">Команды</a></div></details><details><summary>Stats</summary><div><a href="#rating" data-tab="rating">Статистика команд</a><a href="#players" data-tab="players">Статистика игроков</a></div></details><a href="fantasy/" data-tab="fantasy">Fantasy</a><a href="#forum" data-tab="forum">Forum</a><details><summary>Media</summary><div><a href="#home" data-tab="home">Новости лиги</a><a href="#media" data-tab="media">Моменты матчей</a></div></details><a href="#live" data-tab="live">Live</a><details><summary>Awards</summary><div><a href="#awards" data-tab="awards">Чемпионы</a><a href="#mvp" data-tab="mvp">MVP сезона</a></div></details></nav><div class="tools"><button id="lookup" aria-label="Поиск"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button><button id="profile">Профиль</button><button id="menu" aria-label="Меню" aria-expanded="false">☰</button></div></header></div><div class="wrap"><div class="crumb"><a href="#home">Baltic Esports League</a>　 /　 Counter-Strike 2 <span>5 × 5　 ·　 Европа</span></div><div class="columns"><aside class="left rail"><h3>Команды YORU</h3><div class="board"><div id="bestTeams"></div><a class="more" href="#rating">Статистика команд →</a></div>
 <h3>Лучшие игроки</h3><div class="board"><div id="bestPlayers"></div><a class="more" href="#players">Рейтинг игроков →</a></div></aside><div class="middle"><h1></h1><main id="home"><a class="cover" href="#open"><span class="tag">CS2　 /　 ОНЛАЙН</span><div><small>16–25 ЯНВАРЯ 2027</small><h2>Winter <em>Qualifier 2027</em></h2><strong>Бесплатно　·　1 000 ₽　·　YORU</strong></div></a>
 <h2 class="heading">Новости лиги</h2><div class="board stories" id="autonews"></div><div class="board stories">
@@ -98,14 +125,14 @@ dialog .close{float:right;padding:0 9px;margin:-7px -7px 4px 5px;font-size:20px}
 <div class="filters"><button>Предстоящие <b>1</b></button><button>Идут <b>0</b></button><button>Завершены <b>0</b></button></div>
 <a class="card" href="#open"><strong class="crest">BEL</strong><span><b>BEL Winter Qualifier 2027</b><small>16–25 января · до 16 команд</small></span><span><b>Бесплатно</b><small>Участие</small></span><span><b>1 000 ₽</b><small>Призовые</small></span></a><div class="panel" id="empty" hidden><h2></h2><p>Посмотри Winter Qualifier.</p><button class="btn" onclick="filters[0].click()">К турнирам</button></div>
 </main>
-<section id="open" class="panel" hidden><div class="cover mini"><div><small>YORU　 /　 ЕВРОПА</small><h2>Winter <em>Qualifier 2027</em></h2></div></div><h2>16–25 января 2027 · CS2 5×5</h2><a class="row" href="#teams"><b class="ysum"></b> →</a><p>Первый из четырёх отборочных турниров BEL. Обе команды, вышедшие в финал, получают места на BEL Championship 2027 с бесплатным участием.</p><p>До 16 команд любого рейтинга. Участие бесплатное. Регистрация с 17 декабря 2026 года по 15 января 2027 года включительно.</p><p>Гарантированный призовой фонд — 1 000 ₽ независимо от количества команд.</p><a class="row" href="#calendar">Расписание →</a><a class="row" href="#grid">Группы и плей-офф →</a><a class="row" href="#prizes">Призовой фонд · 1 000 ₽ →</a><a class="more" href="https://yoruesports.com/tournaments/bel-winter-qualifier-2027">Турнир на YORU ↗</a></section>
+<section id="open" class="panel" hidden><div class="cover mini"><div><small>YORU　 /　 ЕВРОПА</small><h2>Winter <em>Qualifier 2027</em></h2></div></div><h2>16–25 января 2027 · CS2 5×5</h2><a class="row" href="#teams"><b class="ysum"></b> →</a><p>Первый из четырёх отборочных турниров BEL. Обе команды, вышедшие в финал, получают места на BEL Championship 2027 с бесплатным участием.</p><p>До 16 команд любого рейтинга. Участие бесплатное. Регистрация с 17 декабря 2026 года по 15 января 2027 года включительно.</p><p>Гарантированный призовой фонд — 1 000 ₽ независимо от количества команд.</p><a class="row" href="#calendar">Расписание →</a><a class="row" href="#grid">Группы и плей-офф →</a><a class="row" href="#prizes">Призовой фонд · 1 000 ₽ →</a><a class="more" href="https://yoruesports.com/tournaments/bel-winter-qualifier-2027">Турнир на YORU →</a></section>
 <dialog id="searchBox"><button class="close" aria-label="Закрыть" onclick="searchBox.close()">×</button><h2>Поиск по лиге</h2><input placeholder="Турнир, расписание, регламент…" aria-label="Поиск по лиге" id="query"><div id="results"></div></dialog>
-<section hidden class="panel" id="calendar"><h2>Расписание</h2><p id="yinfo"></p><div class="tabbar"><button aria-pressed="true">Все этапы</button><button aria-pressed="false">Группы</button><button aria-pressed="false">Плей-офф</button></div><div id="rows"></div><a class="more" href="https://yoruesports.com/tournaments/bel-winter-qualifier-2027">Турнир на YORU ↗</a></section>
+<section hidden class="panel" id="calendar"><p id="yinfo"></p><div class="tabbar"><button aria-pressed="true">Все этапы</button><button aria-pressed="false">Группы</button><button aria-pressed="false">Плей-офф</button></div><div id="rows"></div><a class="more" href="https://yoruesports.com/tournaments/bel-winter-qualifier-2027">Турнир на YORU →</a></section>
 <aside hidden class="panel" id="prizes"><h2>Призовой фонд · 1 000 ₽</h2><div class="row"><b>1-е место</b><strong>750 ₽</strong></div><div class="row"><b>2-е место</b><strong>250 ₽</strong></div><p>Оба финалиста получают приглашения на BEL Championship 2027 с бесплатным участием. Призовой фонд гарантирован при любом количестве команд.</p></aside>
-<section hidden class="panel" id="grid"><h2>Группы → Плей-офф</h2><p>При полной сетке в каждой из четырёх групп по четыре команды. Каждая пара играет один раз. На тур отводится два дня. По две лучшие команды проходят в четвертьфинал.</p><div class="row"><b>Группы A–D</b><span>BO3</span></div><div class="row"><b>Четвертьфиналы</b><span>BO3</span></div><div class="row"><b>Полуфиналы</b><span>BO3</span></div><div class="row"><b>Финал</b><span>BO5</span></div><p>В плей-офф одно поражение означает вылет. Пары ещё не объявлены.</p><a class="more" href="https://yoruesports.com/tournaments/bel-winter-qualifier-2027">Турнир на YORU ↗</a></section>
+<section hidden class="panel" id="grid"><h2>Группы → Плей-офф</h2><p>При полной сетке в каждой из четырёх групп по четыре команды. Каждая пара играет один раз. На тур отводится два дня. По две лучшие команды проходят в четвертьфинал.</p><div class="row"><b>Группы A–D</b><span>BO3</span></div><div class="row"><b>Четвертьфиналы</b><span>BO3</span></div><div class="row"><b>Полуфиналы</b><span>BO3</span></div><div class="row"><b>Финал</b><span>BO5</span></div><p>В плей-офф одно поражение означает вылет. Пары ещё не объявлены.</p><a class="more" href="https://yoruesports.com/tournaments/bel-winter-qualifier-2027">Турнир на YORU →</a></section>
 <section hidden class="panel" id="docs"><h2>Документы турнира</h2>
-<a class="row" href="https://yoruesports.com/tournaments/bel-winter-qualifier-2027">Регламент Winter Qualifier 2027 · вкладка Rules ↗</a></section><section hidden id="matches"><div class="bar"><div class="tabbar"><button id="planned">Расписание</button><button id="played">Результаты</button></div><select id="stage" aria-label="Этап"><option>Все этапы</option><option>Группы</option><option>Плей-офф</option></select><a class="btn" href="#calendar">Календарь сезона ↗</a></div>
-<a class="row" href="https://yoruesports.com/tournaments/bel-winter-qualifier-2027"><span id="matchnotice">Матчи на YORU</span> ↗</a><div id="fixtures"></div></section>
+<a class="row" href="https://yoruesports.com/tournaments/bel-winter-qualifier-2027">Регламент Winter Qualifier 2027 · вкладка Rules ↗</a></section><section hidden id="matches"><div class="bar"><div class="tabbar"><button id="planned">Расписание</button><button id="played">Результаты</button></div><select id="stage" aria-label="Этап"><option>Все этапы</option><option>Группы</option><option>Плей-офф</option></select></div>
+<a class="sourceLink" href="https://yoruesports.com/tournaments/bel-winter-qualifier-2027"><span id="matchnotice">Матчи на YORU</span></a><div id="fixtures"></div></section>
 <section hidden class="panel" id="teams"><h2>Команды лиги</h2><div class="metrics" id="ts"><div><select aria-label="Период"><option>Вся карьера YORU</option><option>Winter Qualifier 2027</option></select><input aria-label="Поиск по статистике" type="search" placeholder="Поиск по статистике"></div><small></small><div class="scrollstats"></div></div><p>BEL Winter Qualifier 2027</p><div class="ylist"><h3>Участники турнира</h3><b class="ysum"></b><small>Составы со страниц команд могут измениться до старта турнира.</small><input type="search" aria-label="Поиск по составам" placeholder="Никнейм или команда"><div class="ydata"></div><small class="ysource"></small></div><a href="#open">Турниры →</a></section>
 <section hidden class="panel" id="rating"><div class="tabbar"><button aria-pressed="true">Команды</button><a class="btn" href="#players">Игроки</a></div><div class="metrics" id="rs"><div><select aria-label="Период"><option>Вся карьера YORU</option><option>Winter Qualifier 2027</option></select><input aria-label="Поиск по статистике" type="search" placeholder="Поиск по статистике"></div><small></small><div class="scrollstats"></div></div><p class="hint">BEL Rating появится после первых матчей лиги.</p></section>
 <section hidden class="panel" id="players"><div class="tabbar"><a class="btn" href="#rating">Команды</a><button aria-pressed="true">Игроки</button></div><div class="metrics" id="ps"><div><select aria-label="Период"><option>Вся карьера YORU</option><option>Winter Qualifier 2027</option></select><input aria-label="Поиск по статистике" type="search" placeholder="Поиск по статистике"></div><small></small><div class="scrollstats"></div></div><div class="ylist"><h3>Игроки турнира</h3><b class="ysum"></b><small>Составы со страниц команд могут измениться до старта турнира.</small><input type="search" aria-label="Поиск по составам" placeholder="Никнейм или команда"><div class="ydata"></div><small class="ysource"></small></div></section>
@@ -330,12 +357,25 @@ function event(dest,date,title,tag,detail){
 }
 function renderGames(dest,stage,results=false,calendar=false){
  dest.replaceChildren();
- if(calendar&&!stage)event(dest,'17 дек – 15 янв','Регистрация команд','YORU','Участие бесплатное');
+ if(calendar&&!stage)dest.append(node('div','Регистрация открыта с 17 декабря по 15 января','regdates'));
  const series=games.filter(m=>(!stage||stage===m.stage)&&(calendar||done(m)===results));
  if(!games.length&&!results){
- dest.append(node('p','Предварительный план · январь 2027','guide'));
- for(const [s,date,title,bo] of plan)if(!stage||s===stage)event(dest,date,title,bo,s===1?'Одна серия на команду за два дня':'На выбывание');
- dest.append(node('p','Даты плей-офф предложены BEL. Пары и время по Москве появятся после публикации на YORU.','hint'));
+ let section=0;
+ for(const [part,date,title,bo] of plan){
+ if(stage&&stage!==part)continue;
+ if(section!==part){
+ section=part;
+ const band=node('div','','band');
+ band.append(node('strong',part===1?'Группы A–D':'Плей-офф'),node('span',part===1?'Круговая система':'На выбывание'));
+ dest.append(band)
+ }
+ const compact=date.replace(' янв – ','–');
+ const wd=compact.split(' ')[0].split('–').map(n=>fmt('2027-01-'+n+'T12:00:00Z',{weekday:'short'})).join('–');
+ const row=node('div','','eventline slotline'+(bo==='BO5'?' grand':''));
+ row.append(node('time',compact),node('span',wd),node('strong',part===1?'Тур '+title.slice(-1):title),node('b',bo));
+ dest.append(row)
+ }
+ dest.append(node('p','Предварительное расписание на январь 2027. Пары и время матчей появятся после публикации на YORU.','hint'));
  return
  }
  if(!series.length)dest.append(node('p',results?'Результатов пока нет.':'Встречи ещё не назначены.','hint'));
@@ -453,8 +493,8 @@ function paint(d){
  }
  query.oninput=filter;filter()
  });
- if(by('matchnotice'))by('matchnotice').textContent=d.matches?'Матчи на YORU · '+d.matches:'На YORU ещё нет назначенных матчей.';
- if(by('yinfo'))by('yinfo').textContent=d.name+' · '+d.region+' · '+d.prizePool;
+ if(by('matchnotice'))by('matchnotice').textContent=d.matches?'Матчи на YORU · '+d.matches:'BEL Winter Qualifier 2027 · YORU';
+ if(by('yinfo'))by('yinfo').textContent=d.name+' · Январь 2027';
 }
 paint(latest);
 async function sync(){
