@@ -11,7 +11,7 @@ concurrency: bel-yoru
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - name: Read public tournament and roster data
@@ -23,7 +23,7 @@ jobs:
           from pathlib import Path
           def get(path):
               req=Request("https://yoruesports.com/api/"+path,headers={"User-Agent":"BEL-Winter-Qualifier/1.0"})
-              with urlopen(req,timeout=25) as r:
+              with urlopen(req,timeout=12) as r:
                   return json.load(r)
           slug="bel-winter-qualifier-2027"
           t=get("tournaments/"+slug)
@@ -37,7 +37,7 @@ jobs:
           def price(p,tag,rank):
               previous=saved.get((tag,p["nick"]),{})
               if previous.get("price") and previous.get("role")==p["role"]:
-                  return previous
+                  return dict(p,**{k:previous.get(k) for k in ("price","maps","rating","position","rank")})
               time.sleep(.3)
               info=get("players/"+quote(p["nick"],safe="")+"/stats")
               c=info["career"] or {}
@@ -67,7 +67,75 @@ jobs:
               roster=[price(p,tag,rank) if p["role"] in ("OWNER","CAPTAIN","PLAYER") else p for p in roster]
               result["teams"].append(dict(rank=rank,name=team.get("lockedName") or item["name"],slug=tag,players=roster))
           result["teams"].sort(key=lambda x:x["slug"])
-          result["matches"]=len(t["matches"])
+          def subset(d,fields):
+              return {k:d.get(k) for k in fields.split()}
+          def optional(endpoint):
+              try:return get(endpoint)
+              except Exception:
+                  print("Stats temporarily unavailable")
+                  return None
+          def enrich():
+              from concurrent.futures import ThreadPoolExecutor
+              prev={x["slug"]:x for x in old.get("teams",[])}
+              jobs=[]
+              for club in result["teams"]:
+                  tag=club["slug"]
+                  jobs.append((club,"teams/"+tag+"/stats","total","maps mapWins mapWinrate kd ct t pistol roundsWon roundsLost clutches",prev.get(tag,{})))
+                  for p in club["players"]:
+                      jobs.append((p,"players/"+quote(p["nick"],safe="")+"/stats","career","maps rating kd adr kast hs kills deaths assists rounds",saved.get((tag,p["nick"]),{})))
+              def enrich_one(job):
+                  obj,path,part,fields,prior=job
+                  time.sleep(.65)
+                  info=optional(path)
+                  if info is None or part not in info:
+                      obj["stats"]=prior.get("stats")
+                      obj["delayed"]=True
+                  else:
+                      obj["stats"]=subset(info[part] or {},fields)
+                      obj.pop("delayed",None)
+              with ThreadPoolExecutor(max_workers=3) as pool:list(pool.map(enrich_one,jobs))
+          enrich()
+          result["league"]=next((subset(s["settings"]["league"],"start roundDays time") for s in t["stages"] if s.get("settings",{}).get("league")),{})
+          names={x["teamId"]:x.get("lockedName") or x["team"]["name"] for x in t["teams"]}
+          stages={x["id"]:x["order"] for x in t["stages"]}
+          fixtures=[]
+          for m in t["matches"]:
+              if m.get("hidden") or m["status"] in ("CANCELED","CANCELLED"):continue
+              if not t.get("schedulePublishedAt") and not m.get("startedAt") and not m.get("finishedAt"):continue
+              row=subset(m,"id status roundNumber scheduledAt bestOf scoreTeam1 scoreTeam2 finishedAt")
+              row.update(stage=stages.get(m["stageId"],1),a=names.get(m.get("team1Id")),b=names.get(m.get("team2Id")))
+              row["maps"]=[subset(v,"map score1 score2") for v in m.get("maps") or [] if v.get("endedAt")]
+              fixtures.append(row)
+          result["fixtures"]=sorted(fixtures,key=lambda x:x["scheduledAt"] or "Z")
+          result["matches"]=len(fixtures)
+          result["leaders"]=[]
+          if any(m["status"]=="FINISHED" for m in fixtures):
+              data=optional("tournaments/"+slug+"/results")
+              if data is None:result["leaders"]=old.get("leaders",[])
+              else:
+                  for p in data.get("players",[]):
+                      result["leaders"].append(dict(subset(p,"maps rating kd adr kast hs kills deaths rounds"),nick=p["nickname"],club=(p.get("team") or {}).get("name","—")))
+          now=datetime.now(timezone.utc).isoformat()
+          news=old.get("news",[])
+          def post(title,page,kind):
+              news.insert(0,dict(title=title,page=page,kind=kind,date=now))
+          prev={x["slug"]:x for x in old.get("teams",[])}
+          current={x["slug"]:x for x in result["teams"]}
+          if "news" not in old:post("Команды Winter Qualifier и статистика игроков теперь на сайте BEL","teams","Участники")
+          for k,club in current.items():
+              if k not in prev:post(club["name"]+" присоединяется к Winter Qualifier","teams","Участники")
+              elif sorted((p["nick"],p["role"]) for p in club["players"])!=sorted((p["nick"],p["role"]) for p in prev[k]["players"]):
+                  post(club["name"]+" обновляет состав","teams","Составы")
+          if current.keys()<prev.keys():post("Обновлён список участников Winter Qualifier","teams","Участники")
+          if old.get("status")!=t["status"]:post("Статус турнира изменился · "+{"COMPLETED":"турнир завершён","ONGOING":"турнир начался","REGISTRATION":"регистрация открыта"}.get(t["status"],t["status"]),"open","Турнир")
+          past={x["id"]:x for x in old.get("fixtures",[])}
+          if any(m["id"] not in past or m["scheduledAt"]!=past[m["id"]]["scheduledAt"] or (m["a"],m["b"])!=(past[m["id"]]["a"],past[m["id"]]["b"]) for m in fixtures):post("Обновлены пары и расписание матчей","calendar","Календарь")
+          for m in fixtures:
+              if m["status"] not in ("FINISHED","FORFEIT") or not (m["a"] and m["b"]):continue
+              if any(m[k]!=past.get(m["id"],{}).get(k) for k in ("status","scoreTeam1","scoreTeam2")):
+                  post(f"{m['a']} {m['scoreTeam1']} : {m['scoreTeam2']} {m['b']}"+(" · технический результат" if m["status"]=="FORFEIT" else ""),"resultsPage","Результат")
+          result["news"]=news[:25]
+
           old.pop("updated",None)
           if old!=result:
               result["updated"]=datetime.now(timezone.utc).isoformat()
@@ -80,4 +148,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Sync Winter Qualifier rosters from YORU"
           git push
+
 
