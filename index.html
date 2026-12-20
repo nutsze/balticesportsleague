@@ -83,9 +83,13 @@ dialog .close{float:right;padding:0 9px;margin:-7px -7px 4px 5px;font-size:20px}
 #links details{display:block;padding:0}#links details>div{position:static;min-width:0;border:0;border-radius:8px;box-shadow:none;background:#0d1928}#links details div a{font-size:13px;padding:9px}
 .columns{grid-template-columns:minmax(0,1fr) 205px}.middle{grid-area:1/1/3/2}.right{grid-area:1/2}.left{grid-area:2/2}}
 @media(max-width:720px){.wrap,header,.fbody{padding:0 12px}.fbody{padding-top:22px}.columns{display:flex;flex-direction:column;gap:22px}.middle,.rail{width:100%}.middle{order:-2}.right{order:-1}.cover{min-height:192px;padding:16px}.cover h2{letter-spacing:-1px}.crumb{margin:15px 0}.stories a{padding:11px 9px}.stories strong{font-size:13px}.stories small{width:61px}.card{padding:10px 8px}.panel{padding:12px}.filters button{font-size:12px;padding:10px 3px}.row{padding:8px}.tools{gap:3px}footer{gap:2px}footer span{width:100%}dialog{padding:18px}}
-</style><body><script>function mark(id){for(const a of document.querySelectorAll('[data-tab]'))a.classList.toggle('on',a.dataset.tab===id)}</script><div class="top"><header><a class="brand" href="#home" aria-label="Главная BEL">BEL</a><nav id="links" aria-label="Навигация"><a href="#home" data-tab="home">News</a><a href="#matches" data-tab="matches">Matches</a><a href="#resultsPage" data-tab="resultsPage">Results</a><details><summary>Events</summary><div><a href="#open" data-tab="open">Турниры</a><a href="#calendar" data-tab="calendar">Календарь</a><a href="#grid" data-tab="grid">Сетка</a><a href="#prizes" data-tab="prizes">Призы</a><a href="#docs" data-tab="docs">Регламент</a></div></details><details><summary>Players</summary><div><a href="#players" data-tab="players">Игроки</a><a href="#teams" data-tab="teams">Команды</a></div></details><details><summary>Stats</summary><div><a href="#rating" data-tab="rating">BEL Rating</a><a href="#players" data-tab="players">BEL Rating игроков</a></div></details><a href="fantasy/" data-tab="fantasy">Fantasy</a><a href="#forum" data-tab="forum">Forum</a><details><summary>Media</summary><div><a href="#home" data-tab="home">Новости лиги</a><a href="#media" data-tab="media">Моменты матчей</a></div></details><a href="#live" data-tab="live">Live</a><details><summary>Awards</summary><div><a href="#awards" data-tab="awards">Чемпионы</a><a href="#mvp" data-tab="mvp">MVP сезона</a></div></details></nav><div class="tools"><button id="lookup" aria-label="Поиск"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button><button id="profile">Профиль</button><button id="menu" aria-label="Меню" aria-expanded="false">☰</button></div></header></div><div class="wrap"><div class="crumb"><a href="#home">Baltic Esports League</a>　 /　 Counter-Strike 2 <span>5 × 5　 ·　 Европа</span></div><div class="columns"><aside class="left rail"><h3>BEL Rating</h3><div class="board"><div class="caption">Команды <span>Сезон 1</span></div><div class="wait"><strong>Сезон на старте</strong><small>Первые позиции появятся после матчей BEL.</small></div><a class="more" href="#rating">Рейтинг команд →</a></div>
-<h3>Лучшие игроки</h3><div class="board"><div class="caption">Игроки <span>Сезон 1</span></div><div class="wait"><strong>Пока без лидеров</strong><small>Здесь появится пятёрка лучших игроков лиги.</small></div><a class="more" href="#players">Рейтинг игроков →</a></div></aside><div class="middle"><h1></h1><main id="home"><a class="cover" href="#open"><span class="tag">CS2　 /　 ОНЛАЙН</span><div><small>16–25 ЯНВАРЯ 2027</small><h2>Winter <em>Qualifier 2027</em></h2><strong>Бесплатно　·　1 000 ₽　·　YORU</strong></div></a>
-<h2 class="heading">Новости лиги</h2><div class="board stories">
+#calendar .eventline,#fixtures .eventline{display:grid;grid-template-columns:125px 1fr auto;align-items:center;gap:12px;padding:17px 6px;border-bottom:1px solid #293849;background:transparent}
+.eventline time{color:#8ce4ff;font-size:14px;font-weight:bold}.eventline strong{font-size:15px;overflow-wrap:anywhere}.eventline b{font-size:12px;color:#a8e7ff;padding:5px 8px;border-radius:6px;background:#1a354c}.eventline small,.metrics small{display:block;color:#a7bbcf;font-size:12px;line-height:1.55;margin-top:4px}.hint,.guide{font-size:13px;color:#acc3d7;line-height:1.5}.guide{color:#8fe5ff;margin:20px 0 0}.metrics{margin:18px 0;min-width:0}.metrics>div:first-child{display:flex;gap:8px;flex-wrap:wrap}.metrics input,.metrics select{min-width:0;max-width:100%;margin:0;border:1px solid #31465b;color:#e3eef8;background:#111f30;padding:10px;border-radius:8px;font-size:14px}.metrics input{flex:1 1 155px}.scrollstats{overflow:auto;max-height:600px;margin-top:10px;border:1px solid #293b50;border-radius:9px}.scrollstats table{border-spacing:0;width:100%;font-size:13px;color:#deedf8;white-space:nowrap;font-variant-numeric:tabular-nums}.scrollstats td,.scrollstats th{text-align:right;padding:10px 9px;border-bottom:1px solid #23374c;background:#112033}.scrollstats tr:nth-child(even) td{background:#14263b}.scrollstats th{position:sticky;top:0;z-index:2;background:#20354b;padding:0}.scrollstats th:first-child,.scrollstats td:first-child{position:sticky;left:0;text-align:left;max-width:150px;white-space:normal;overflow-wrap:anywhere;box-shadow:1px 0 #294159}.scrollstats th:first-child{z-index:3}.scrollstats td:nth-child(2){font-weight:bold;color:#84e2ff}.scrollstats th button{font:600 12px Arial;color:#c3d6e8;padding:12px 9px;border:none;background:none;margin:0}.scrollstats th button:hover{color:#72dbff}.scrollstats td a{color:white;font-weight:bold}.scrollstats .hint{padding:10px}.stories strong,.rail strong{overflow-wrap:anywhere}#autonews:empty{display:none}.metrics select{width:auto}#fixtures{background:#111e30;border-radius:10px;padding:1px 12px}.eventline div{min-width:0}
+@media(max-width:600px){#calendar .eventline,#fixtures .eventline{grid-template-columns:1fr auto;gap:6px;padding:12px 0}.eventline time{grid-column:1}.eventline div{grid-column:1}.eventline b{grid-column:2;grid-row:1/3}.scrollstats td:first-child{max-width:107px}.scrollstats td{padding:9px 7px}.metrics select{width:100%}#calendar .tabbar button{font-size:12px;padding:8px}#calendar .tabbar{gap:4px}}
+.scrollstats td:first-child,.scrollstats th:first-child{min-width:132px;width:132px}.scrollstats th:first-child{white-space:nowrap}.scrollstats td:first-child small{max-width:118px}@media(max-width:600px){.scrollstats td:first-child,.scrollstats th:first-child{min-width:116px;width:116px}.scrollstats td:first-child small{max-width:100px}}
+</style><body><script>function mark(id){for(const a of document.querySelectorAll('[data-tab]'))a.classList.toggle('on',a.dataset.tab===id)}</script><div class="top"><header><a class="brand" href="#home" aria-label="Главная BEL">BEL</a><nav id="links" aria-label="Навигация"><a href="#home" data-tab="home">News</a><a href="#matches" data-tab="matches">Matches</a><a href="#resultsPage" data-tab="resultsPage">Results</a><details><summary>Events</summary><div><a href="#open" data-tab="open">Турниры</a><a href="#calendar" data-tab="calendar">Календарь</a><a href="#grid" data-tab="grid">Сетка</a><a href="#prizes" data-tab="prizes">Призы</a><a href="#docs" data-tab="docs">Регламент</a></div></details><details><summary>Players</summary><div><a href="#players" data-tab="players">Игроки</a><a href="#teams" data-tab="teams">Команды</a></div></details><details><summary>Stats</summary><div><a href="#rating" data-tab="rating">Статистика команд</a><a href="#players" data-tab="players">Статистика игроков</a></div></details><a href="fantasy/" data-tab="fantasy">Fantasy</a><a href="#forum" data-tab="forum">Forum</a><details><summary>Media</summary><div><a href="#home" data-tab="home">Новости лиги</a><a href="#media" data-tab="media">Моменты матчей</a></div></details><a href="#live" data-tab="live">Live</a><details><summary>Awards</summary><div><a href="#awards" data-tab="awards">Чемпионы</a><a href="#mvp" data-tab="mvp">MVP сезона</a></div></details></nav><div class="tools"><button id="lookup" aria-label="Поиск"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button><button id="profile">Профиль</button><button id="menu" aria-label="Меню" aria-expanded="false">☰</button></div></header></div><div class="wrap"><div class="crumb"><a href="#home">Baltic Esports League</a>　 /　 Counter-Strike 2 <span>5 × 5　 ·　 Европа</span></div><div class="columns"><aside class="left rail"><h3>Команды YORU</h3><div class="board"><div id="bestTeams"></div><a class="more" href="#rating">Статистика команд →</a></div>
+<h3>Лучшие игроки</h3><div class="board"><div id="bestPlayers"></div><a class="more" href="#players">Рейтинг игроков →</a></div></aside><div class="middle"><h1></h1><main id="home"><a class="cover" href="#open"><span class="tag">CS2　 /　 ОНЛАЙН</span><div><small>16–25 ЯНВАРЯ 2027</small><h2>Winter <em>Qualifier 2027</em></h2><strong>Бесплатно　·　1 000 ₽　·　YORU</strong></div></a>
+<h2 class="heading">Новости лиги</h2><div class="board stories" id="autonews"></div><div class="board stories">
 <a href="fantasy/"><small>Fantasy</small><strong>Fantasy BEL — правила выбора пятёрки и капитана</strong><span>→</span></a>
 <a href="#calendar"><small>Календарь</small><strong>Бесплатная регистрация на Winter Qualifier открыта до 15 января</strong><span>→</span></a>
 <a href="#grid"><small>Формат</small><strong>Две лучшие команды выйдут на BEL Championship 2027</strong><span>→</span></a>
@@ -96,28 +100,25 @@ dialog .close{float:right;padding:0 9px;margin:-7px -7px 4px 5px;font-size:20px}
 </main>
 <section id="open" class="panel" hidden><div class="cover mini"><div><small>YORU　 /　 ЕВРОПА</small><h2>Winter <em>Qualifier 2027</em></h2></div></div><h2>16–25 января 2027 · CS2 5×5</h2><a class="row" href="#teams"><b class="ysum"></b> →</a><p>Первый из четырёх отборочных турниров BEL. Обе команды, вышедшие в финал, получают места на BEL Championship 2027 с бесплатным участием.</p><p>До 16 команд любого рейтинга. Участие бесплатное. Регистрация с 17 декабря 2026 года по 15 января 2027 года включительно.</p><p>Гарантированный призовой фонд — 1 000 ₽ независимо от количества команд.</p><a class="row" href="#calendar">Расписание →</a><a class="row" href="#grid">Группы и плей-офф →</a><a class="row" href="#prizes">Призовой фонд · 1 000 ₽ →</a><a class="more" href="https://yoruesports.com/tournaments/bel-winter-qualifier-2027">Турнир на YORU ↗</a></section>
 <dialog id="searchBox"><button class="close" aria-label="Закрыть" onclick="searchBox.close()">×</button><h2>Поиск по лиге</h2><input placeholder="Турнир, расписание, регламент…" aria-label="Поиск по лиге" id="query"><div id="results"></div></dialog>
-<section hidden class="panel" id="calendar"><h2>Расписание</h2><p id="yinfo"></p><div class="tabbar"><button aria-pressed="true">Все этапы</button><button aria-pressed="false">Группы</button><button aria-pressed="false">Плей-офф</button></div><div id="rows"></div><p class="note">Расписание BEL Winter Qualifier 2027. Время и пары появятся после назначения матчей.</p><a class="more" href="https://yoruesports.com/tournaments/bel-winter-qualifier-2027">Турнир на YORU ↗</a></section>
+<section hidden class="panel" id="calendar"><h2>Расписание</h2><p id="yinfo"></p><div class="tabbar"><button aria-pressed="true">Все этапы</button><button aria-pressed="false">Группы</button><button aria-pressed="false">Плей-офф</button></div><div id="rows"></div><a class="more" href="https://yoruesports.com/tournaments/bel-winter-qualifier-2027">Турнир на YORU ↗</a></section>
 <aside hidden class="panel" id="prizes"><h2>Призовой фонд · 1 000 ₽</h2><div class="row"><b>1-е место</b><strong>750 ₽</strong></div><div class="row"><b>2-е место</b><strong>250 ₽</strong></div><p>Оба финалиста получают приглашения на BEL Championship 2027 с бесплатным участием. Призовой фонд гарантирован при любом количестве команд.</p></aside>
 <section hidden class="panel" id="grid"><h2>Группы → Плей-офф</h2><p>При полной сетке в каждой из четырёх групп по четыре команды. Каждая пара играет один раз. На тур отводится два дня. По две лучшие команды проходят в четвертьфинал.</p><div class="row"><b>Группы A–D</b><span>BO3</span></div><div class="row"><b>Четвертьфиналы</b><span>BO3</span></div><div class="row"><b>Полуфиналы</b><span>BO3</span></div><div class="row"><b>Финал</b><span>BO5</span></div><p>В плей-офф одно поражение означает вылет. Пары ещё не объявлены.</p><a class="more" href="https://yoruesports.com/tournaments/bel-winter-qualifier-2027">Турнир на YORU ↗</a></section>
 <section hidden class="panel" id="docs"><h2>Документы турнира</h2>
 <a class="row" href="https://yoruesports.com/tournaments/bel-winter-qualifier-2027">Регламент Winter Qualifier 2027 · вкладка Rules ↗</a></section><section hidden id="matches"><div class="bar"><div class="tabbar"><button id="planned">Расписание</button><button id="played">Результаты</button></div><select id="stage" aria-label="Этап"><option>Все этапы</option><option>Группы</option><option>Плей-офф</option></select><a class="btn" href="#calendar">Календарь сезона ↗</a></div>
 <a class="row" href="https://yoruesports.com/tournaments/bel-winter-qualifier-2027"><span id="matchnotice">Матчи на YORU</span> ↗</a><div id="fixtures"></div></section>
-<section hidden class="panel" id="teams"><h2>Команды лиги</h2><p>BEL Winter Qualifier 2027</p><div class="ylist"><h3>Участники турнира</h3><b class="ysum"></b><small>Составы со страниц команд могут измениться до старта турнира.</small><input type="search" aria-label="Поиск по составам" placeholder="Никнейм или команда"><div class="ydata"></div><small class="ysource"></small></div><a href="#open">Турниры →</a></section>
-<section hidden class="panel" id="rating"><div class="tabbar"><button aria-pressed="true">Команды</button><a class="btn" href="#players">Игроки</a></div><div class="row"><b>Место　 /　 Команда</b><span>Матчи　 ·　 Очки BEL</span></div><p>В первом сезоне все команды начинают с нуля. Таблица откроется после публикации результатов.</p></section>
-<section hidden class="panel" id="players"><div class="tabbar"><a class="btn" href="#rating">Команды</a><button aria-pressed="true">Игроки</button></div><div class="row"><b>Игрок　 /　 Команда</b><span>BEL Rating</span></div><p>Рейтинг появится после первых матчей.</p><div class="ylist"><h3>Игроки турнира</h3><b class="ysum"></b><small>Составы со страниц команд могут измениться до старта турнира.</small><input type="search" aria-label="Поиск по составам" placeholder="Никнейм или команда"><div class="ydata"></div><small class="ysource"></small></div></section>
+<section hidden class="panel" id="teams"><h2>Команды лиги</h2><div class="metrics" id="ts"><div><select aria-label="Период"><option>Вся карьера YORU</option><option>Winter Qualifier 2027</option></select><input aria-label="Поиск по статистике" type="search" placeholder="Поиск по статистике"></div><small></small><div class="scrollstats"></div></div><p>BEL Winter Qualifier 2027</p><div class="ylist"><h3>Участники турнира</h3><b class="ysum"></b><small>Составы со страниц команд могут измениться до старта турнира.</small><input type="search" aria-label="Поиск по составам" placeholder="Никнейм или команда"><div class="ydata"></div><small class="ysource"></small></div><a href="#open">Турниры →</a></section>
+<section hidden class="panel" id="rating"><div class="tabbar"><button aria-pressed="true">Команды</button><a class="btn" href="#players">Игроки</a></div><div class="metrics" id="rs"><div><select aria-label="Период"><option>Вся карьера YORU</option><option>Winter Qualifier 2027</option></select><input aria-label="Поиск по статистике" type="search" placeholder="Поиск по статистике"></div><small></small><div class="scrollstats"></div></div><p class="hint">BEL Rating появится после первых матчей лиги.</p></section>
+<section hidden class="panel" id="players"><div class="tabbar"><a class="btn" href="#rating">Команды</a><button aria-pressed="true">Игроки</button></div><div class="metrics" id="ps"><div><select aria-label="Период"><option>Вся карьера YORU</option><option>Winter Qualifier 2027</option></select><input aria-label="Поиск по статистике" type="search" placeholder="Поиск по статистике"></div><small></small><div class="scrollstats"></div></div><div class="ylist"><h3>Игроки турнира</h3><b class="ysum"></b><small>Составы со страниц команд могут измениться до старта турнира.</small><input type="search" aria-label="Поиск по составам" placeholder="Никнейм или команда"><div class="ydata"></div><small class="ysource"></small></div></section>
 <section hidden class="panel" id="forum"><h2>Обсуждения BEL</h2><p>Для вопросов по сайту и предложений используем GitHub Issues. Обсуждения публичные. Не публикуй личные данные.</p><a href="https://github.com/nutsze/balticesportsleague/issues">Открыть GitHub Issues ↗</a></section>
 <section hidden class="panel" id="media"><h2>Моменты матчей</h2><p>Видеозаписей пока нет.</p><a href="#matches">Посмотреть расписание →</a></section>
 <section hidden class="panel" id="live"><h2>Матчи в прямом эфире</h2><p>Сейчас трансляций нет.</p><a href="#matches">Расписание →</a></section>
 <section hidden class="panel" id="awards"><h2>Чемпионы BEL</h2><p>Имя первой команды-победителя появится после финала.</p><a href="#prizes">Призовые места →</a></section>
 <section hidden class="panel" id="mvp"><h2>MVP сезона</h2><p>Лучший игрок сезона ещё не определён.</p><a href="#players">Статистика игроков →</a></section></div><aside class="right rail"><h3>Календарь BEL</h3><div class="board"><div class="caption">Winter Qualifier <span>2027</span></div><a href="#calendar" class="match"><span><strong>Регистрация</strong><small>17 дек — 15 янв</small></span></a><a href="#calendar" class="match"><span><strong>Старт турнира</strong><small>16 января</small></span></a><a href="#calendar" class="match"><span><strong>Завершение</strong><small>25 января</small></span></a><a class="more" href="#calendar">Весь календарь →</a></div><h3>Участники</h3><a class="board item" href="#teams"><strong class="ysum"></strong> →</a><h3>Сервисы BEL</h3><div class="board"><a class="item" href="fantasy/"><strong>Собрать пятёрку</strong><span>↗</span></a><a class="item" href="#grid"><strong>Турнирная сетка</strong><span>→</span></a><a class="item" href="#prizes"><strong>Призовые места</strong><span>→</span></a></div></aside></div><footer><span>© Baltic Esports League</span><button data-show="privacy">Конфиденциальность</button><button data-show="terms">Условия</button></footer></div>
 <script>
-const schedule=[['17.12.26','Начало регистрации','YORU',0],['15.01.27','Конец регистрации','YORU',0],['16.01.27','Старт турнира','CS2',0],['2 дня на тур','Группы A–D','BO3',1],['Дата уточняется','Четвертьфиналы','BO3',2],['Дата уточняется','Полуфиналы','BO3',2],['Дата уточняется','Финал','BO5',2],['25.01.27','Завершение турнира','YORU',0]];
-const tabs=document.querySelectorAll('#calendar .tabbar button');
-tabs.forEach((b,i)=>b.onclick=()=>{tabs.forEach(t=>t.setAttribute('aria-pressed',String(t===b)));document.querySelector('#rows').innerHTML=schedule.filter(x=>!i||i===x[3]).map(([d,n,f])=>'<div class="row"><time>'+d+'</time><b>'+n+'</b><small>'+f+'</small></div>').join('')});tabs[0].click();
 const el=id=>document.getElementById(id);
 
 
-const pages={home:'Новости',players:'Игроки BEL',media:'Медиа',forum:'Обсуждения',live:'Live',awards:'Награды',mvp:'MVP',matches:'Матчи',teams:'Команды',rating:'BEL Rating',open:'BEL Winter Qualifier 2027',calendar:'Расписание',prizes:'Призы',grid:'Турнирная сетка',docs:'Регламент'};
+const pages={home:'Новости',players:'Игроки BEL',media:'Медиа',forum:'Обсуждения',live:'Live',awards:'Награды',mvp:'MVP',matches:'Матчи',teams:'Команды',rating:'Статистика команд',open:'BEL Winter Qualifier 2027',calendar:'Расписание',prizes:'Призы',grid:'Турнирная сетка',docs:'Регламент'};
 const filters=[...document.querySelectorAll('.filters button')];
 filters.forEach((b,i)=>b.onclick=()=>{
  filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
@@ -146,20 +147,7 @@ el('query').oninput=()=>{
  if(!list.children.length)list.textContent='Ничего не найдено';
 };
 el('query').oninput();
-</script><script>
-(()=>{
-const $=id=>document.getElementById(id);
-function matches(done){
- $('planned').setAttribute('aria-pressed',!done);$('played').setAttribute('aria-pressed',done);
- const stage=$('stage').selectedIndex;
- $('fixtures').innerHTML=done?'<div class="panel">В этом этапе ещё нет результатов.</div>':schedule.filter(r=>r[3]&&(!stage||r[3]===stage)).map(([d,n,f])=>'<div class="fixture"><h3>'+n+' · '+f+'</h3><p>'+d+'</p></div>').join('');
-}
-$('planned').onclick=()=>matches(false);$('played').onclick=()=>matches(true);$('stage').onchange=()=>matches($('played').getAttribute('aria-pressed')==='true');matches(false);
-function syncMatches(){matches(location.hash==='#resultsPage')}
-window.addEventListener('hashchange',syncMatches);syncMatches();
-$('planned').onclick=()=>{location.hash='matches';matches(false)};
-$('played').onclick=()=>{location.hash='resultsPage';matches(true)};
-})();</script><dialog id="access" aria-labelledby="accessTitle">
+</script><dialog id="access" aria-labelledby="accessTitle">
 <button class="close" aria-label="Закрыть" type="button">×</button>
 <h2 id="accessTitle">Профиль BEL</h2>
 <p id="who"></p>
@@ -261,7 +249,7 @@ form.onsubmit=async e=>{
 </style>
 <script>
 (()=>{
-const backup={"name": "BEL Winter Qualifier 2027", "slug": "bel-winter-qualifier-2027", "status": "REGISTRATION", "region": "Europe", "prizePool": "₽1,000", "startDate": "2027-01-16T10:00:00.000Z", "endDate": "2027-01-24T21:59:00.000Z", "registrationStart": "2026-12-16T22:00:00.000Z", "registrationEnd": "2027-01-15T21:59:00.000Z", "maxTeams": 16, "mapPool": ["de_ancient", "de_anubis", "de_cache", "de_dust2", "de_inferno", "de_mirage", "de_nuke"], "teams": [{"rank": 25, "name": "AETHER", "slug": "aether", "players": [{"nick": "nutze", "role": "OWNER", "price": 195, "maps": 3, "rating": 0.96, "position": "Снайпер", "rank": 25}, {"nick": "Korobaka", "role": "PLAYER", "price": 190, "maps": 3, "rating": 1, "position": "Рифлер", "rank": 25}, {"nick": "DanipeR", "role": "PLAYER", "price": 180, "maps": 3, "rating": 0.7, "position": "Рифлер", "rank": 25}, {"nick": "XOMJIK", "role": "PLAYER", "price": 175, "maps": 2, "rating": 0.51, "position": "Рифлер", "rank": 25}, {"nick": "Artoria", "role": "PLAYER", "price": 190, "maps": 1, "rating": 0.75, "position": "Рифлер", "rank": 25}, {"nick": "acc_tut", "role": "SUBSTITUTE", "price": 185, "maps": 1, "rating": 1.41, "position": "Рифлер", "rank": 25}, {"nick": "LadyHood", "role": "SUBSTITUTE", "price": 145, "maps": 2, "rating": 0.31, "position": "Рифлер", "rank": 25}]}, {"rank": null, "name": "Vixen Academy Main", "slug": "vixen-academy-main", "players": [{"nick": "Suptikai", "role": "OWNER", "price": 205, "maps": 4, "rating": 1.31, "position": "Рифлер", "rank": null}, {"nick": "Cip1ndr0s", "role": "PLAYER", "price": 205, "maps": 3, "rating": 1.34, "position": "Рифлер", "rank": null}, {"nick": "av1s0n", "role": "PLAYER", "price": 200, "maps": 3, "rating": 1.21, "position": "Рифлер", "rank": null}, {"nick": "Manna", "role": "PLAYER", "price": 190, "maps": 0, "rating": null, "position": "Без роли", "rank": null}, {"nick": "cashlov", "role": "PLAYER", "price": 190, "maps": 0, "rating": null, "position": "Без роли", "rank": null}]}], "matches": 0, "updated": "2026-12-19T12:21:40.539522+00:00"};
+const backup={"name":"BEL Winter Qualifier 2027","slug":"bel-winter-qualifier-2027","status":"REGISTRATION","region":"Europe","prizePool":"₽1,000","startDate":"2027-01-16T10:00:00.000Z","endDate":"2027-01-24T21:59:00.000Z","registrationStart":"2026-12-16T22:00:00.000Z","registrationEnd":"2027-01-15T21:59:00.000Z","maxTeams":16,"mapPool":["de_ancient","de_anubis","de_cache","de_dust2","de_inferno","de_mirage","de_nuke"],"teams":[{"rank":27,"name":"AETHER","slug":"aether","players":[{"nick":"nutze","role":"OWNER","price":195,"maps":3,"rating":0.96,"position":"Снайпер","rank":25,"stats":{"maps":3,"rating":0.96,"kd":0.87,"adr":77.7,"kast":60,"hs":51.5,"kills":33,"deaths":38,"assists":7,"rounds":50}},{"nick":"Korobaka","role":"PLAYER","price":190,"maps":3,"rating":1,"position":"Рифлер","rank":25,"stats":{"maps":3,"rating":1,"kd":0.86,"adr":68.9,"kast":72,"hs":43.8,"kills":32,"deaths":37,"assists":10,"rounds":50}},{"nick":"DanipeR","role":"PLAYER","price":180,"maps":3,"rating":0.7,"position":"Рифлер","rank":25,"stats":{"maps":3,"rating":0.7,"kd":0.63,"adr":60.6,"kast":56,"hs":72,"kills":25,"deaths":40,"assists":11,"rounds":50}},{"nick":"XOMJIK","role":"PLAYER","price":175,"maps":2,"rating":0.51,"position":"Рифлер","rank":25,"stats":{"maps":2,"rating":0.51,"kd":0.42,"adr":54.6,"kast":53.6,"hs":36.4,"kills":11,"deaths":26,"assists":6,"rounds":28}},{"nick":"Artoria","role":"PLAYER","price":190,"maps":1,"rating":0.75,"position":"Рифлер","rank":25,"stats":{"maps":1,"rating":0.75,"kd":0.76,"adr":69.9,"kast":63.6,"hs":53.8,"kills":13,"deaths":17,"assists":7,"rounds":22}},{"nick":"acc_tut","role":"SUBSTITUTE","stats":{"maps":1,"rating":1.41,"kd":1.18,"adr":108.1,"kast":81.8,"hs":35,"kills":20,"deaths":17,"assists":7,"rounds":22}},{"nick":"LadyHood","role":"SUBSTITUTE","stats":{"maps":2,"rating":0.31,"kd":0.2,"adr":25.7,"kast":35.7,"hs":40,"kills":5,"deaths":25,"assists":3,"rounds":28}}],"stats":{"maps":3,"mapWins":1,"mapWinrate":33.3,"kd":0.7,"ct":36.4,"t":20,"pistol":60,"roundsWon":13,"roundsLost":34,"clutches":2}},{"rank":13,"name":"BlaZe Esports","slug":"blaze-esports","players":[{"nick":"DM1TRYYZZ","role":"OWNER","price":170,"maps":3,"rating":0.44,"position":"Рифлер","rank":13,"stats":{"maps":3,"rating":0.44,"kd":0.37,"adr":34.9,"kast":57.1,"hs":42.1,"kills":19,"deaths":52,"assists":14,"rounds":63}},{"nick":"Nort","role":"PLAYER","price":205,"maps":5,"rating":1.18,"position":"Рифлер","rank":13,"stats":{"maps":5,"rating":1.18,"kd":1.03,"adr":72.3,"kast":69.2,"hs":45.8,"kills":72,"deaths":70,"assists":18,"rounds":104}},{"nick":"f0RTUNA","role":"PLAYER","price":225,"maps":3,"rating":1.65,"position":"Рифлер","rank":13,"stats":{"maps":3,"rating":1.65,"kd":1.34,"adr":112.1,"kast":74.6,"hs":57.7,"kills":71,"deaths":53,"assists":25,"rounds":71}},{"nick":"Main32","role":"PLAYER","price":195,"maps":5,"rating":0.97,"position":"Рифлер","rank":13,"stats":{"maps":5,"rating":0.97,"kd":0.92,"adr":82.8,"kast":72.1,"hs":55.6,"kills":72,"deaths":78,"assists":24,"rounds":104}},{"nick":"speNder","role":"PLAYER","price":185,"maps":2,"rating":0.67,"position":"Поддержка","rank":13,"stats":{"maps":2,"rating":0.67,"kd":0.65,"adr":52.2,"kast":58.5,"hs":65,"kills":20,"deaths":31,"assists":6,"rounds":41}},{"nick":"hytexx","role":"PLAYER","price":235,"maps":2,"rating":1.88,"position":"Снайпер","rank":13,"stats":{"maps":2,"rating":1.88,"kd":2.2,"adr":109.3,"kast":80.5,"hs":54.5,"kills":44,"deaths":20,"assists":10,"rounds":41}}],"stats":{"maps":5,"mapWins":3,"mapWinrate":60,"kd":0.9,"ct":54.5,"t":36.4,"pistol":50,"roundsWon":46,"roundsLost":53,"clutches":4}},{"rank":22,"name":"m9co stack","slug":"m9co-stack","players":[{"nick":"Limeofspace","role":"CAPTAIN","price":195,"maps":0,"rating":null,"position":"Без роли","rank":22,"stats":{"maps":0,"rating":0,"kd":0,"adr":0,"kast":0,"hs":0,"kills":0,"deaths":0,"assists":0,"rounds":0}},{"nick":"kont1k","role":"OWNER","price":200,"maps":3,"rating":1.1,"position":"Энтри","rank":22,"stats":{"maps":3,"rating":1.1,"kd":1.05,"adr":68.8,"kast":79.4,"hs":53.7,"kills":41,"deaths":39,"assists":12,"rounds":63}},{"nick":"Sav4ik_zxc","role":"PLAYER","price":195,"maps":0,"rating":null,"position":"Без роли","rank":22,"stats":{"maps":0,"rating":0,"kd":0,"adr":0,"kast":0,"hs":0,"kills":0,"deaths":0,"assists":0,"rounds":0}},{"nick":"-devabs","role":"PLAYER","price":195,"maps":0,"rating":null,"position":"Без роли","rank":22,"stats":{"maps":0,"rating":0,"kd":0,"adr":0,"kast":0,"hs":0,"kills":0,"deaths":0,"assists":0,"rounds":0}},{"nick":"toro019","role":"SUBSTITUTE","stats":{"maps":0,"rating":0,"kd":0,"adr":0,"kast":0,"hs":0,"kills":0,"deaths":0,"assists":0,"rounds":0}},{"nick":"4en777","role":"PLAYER","price":200,"maps":30,"rating":1.04,"position":"Рифлер","rank":22,"stats":{"maps":30,"rating":1.04,"kd":1.02,"adr":81.6,"kast":73,"hs":54,"kills":478,"deaths":470,"assists":165,"rounds":649}}],"stats":{"maps":0,"mapWins":0,"mapWinrate":null,"kd":null,"ct":null,"t":null,"pistol":null,"roundsWon":0,"roundsLost":0,"clutches":0}},{"rank":28,"name":"Nevermore team","slug":"nevermore-team","players":[{"nick":"zeromoon","role":"OWNER","price":175,"maps":4,"rating":0.71,"position":"Рифлер","rank":26,"stats":{"maps":4,"rating":0.71,"kd":0.58,"adr":46.6,"kast":60.6,"hs":40,"kills":30,"deaths":52,"assists":12,"rounds":71}},{"nick":"Tanot","role":"PLAYER","price":170,"maps":4,"rating":0.6,"position":"Рифлер","rank":26,"stats":{"maps":4,"rating":0.6,"kd":0.55,"adr":51.2,"kast":62,"hs":56.7,"kills":30,"deaths":55,"assists":17,"rounds":71}},{"nick":"Vast0k","role":"PLAYER","price":230,"maps":4,"rating":1.61,"position":"Снайпер","rank":26,"stats":{"maps":4,"rating":1.61,"kd":1.55,"adr":101.1,"kast":76.1,"hs":35.6,"kills":73,"deaths":47,"assists":12,"rounds":71}},{"nick":"kurosio-_-101","role":"SUBSTITUTE","stats":{"maps":0,"rating":0,"kd":0,"adr":0,"kast":0,"hs":0,"kills":0,"deaths":0,"assists":0,"rounds":0}},{"nick":"absolut","role":"PLAYER","price":205,"maps":4,"rating":1.2,"position":"Рифлер","rank":26,"stats":{"maps":4,"rating":1.2,"kd":1.13,"adr":96.4,"kast":74.6,"hs":43.5,"kills":62,"deaths":55,"assists":16,"rounds":71}},{"nick":"incredible","role":"PLAYER","price":190,"maps":0,"rating":null,"position":"Без роли","rank":26,"stats":{"maps":0,"rating":0,"kd":0,"adr":0,"kast":0,"hs":0,"kills":0,"deaths":0,"assists":0,"rounds":0}}],"stats":{"maps":4,"mapWins":2,"mapWinrate":50,"kd":1.01,"ct":59.5,"t":56.7,"pistol":57.1,"roundsWon":39,"roundsLost":28,"clutches":2}},{"rank":32,"name":"Vixen Academy Main","slug":"vixen-academy-main","players":[{"nick":"Suptikai","role":"OWNER","price":205,"maps":4,"rating":1.31,"position":"Рифлер","rank":null,"stats":{"maps":6,"rating":1.25,"kd":1.17,"adr":91.5,"kast":73.7,"hs":38.7,"kills":111,"deaths":95,"assists":30,"rounds":133}},{"nick":"Cip1ndr0s","role":"PLAYER","price":205,"maps":3,"rating":1.34,"position":"Рифлер","rank":null,"stats":{"maps":5,"rating":1.19,"kd":1.12,"adr":91.8,"kast":67.5,"hs":36.6,"kills":93,"deaths":83,"assists":24,"rounds":114}},{"nick":"av1s0n","role":"PLAYER","price":200,"maps":3,"rating":1.21,"position":"Рифлер","rank":null,"stats":{"maps":5,"rating":0.93,"kd":0.84,"adr":68.7,"kast":67.5,"hs":50.7,"kills":69,"deaths":82,"assists":27,"rounds":114}},{"nick":"Manna","role":"PLAYER","price":195,"maps":2,"rating":1.11,"position":"Рифлер","rank":32,"stats":{"maps":2,"rating":1.11,"kd":1.13,"adr":89.9,"kast":66,"hs":65.7,"kills":35,"deaths":31,"assists":12,"rounds":47}},{"nick":"cashlov","role":"PLAYER","price":190,"maps":0,"rating":null,"position":"Без роли","rank":null,"stats":{"maps":2,"rating":1.12,"kd":1.11,"adr":72.4,"kast":63.8,"hs":35.5,"kills":31,"deaths":28,"assists":3,"rounds":47}}],"stats":{"maps":2,"mapWins":1,"mapWinrate":50,"kd":0.92,"ct":56.5,"t":45.5,"pistol":50,"roundsWon":23,"roundsLost":22,"clutches":0}}],"league":{"start":"2027-01-16T00:00:00+03:00","roundDays":2,"time":"19:00"},"fixtures":[],"matches":0,"leaders":[],"news":[{"title":"Команды Winter Qualifier и статистика игроков теперь на сайте BEL","page":"teams","kind":"Участники","date":"2026-12-20T19:33:29.280570+00:00"}],"updated":"2026-12-20T19:33:29.280634+00:00"};
 const by=id=>document.getElementById(id);
 function node(tag,txt,cls){const n=document.createElement(tag);n.textContent=txt;if(cls)n.className=cls;return n}
 const fan=!!document.querySelector('.fantgrid'),key='bel-winter-27-v2';
@@ -325,7 +313,106 @@ if(fan){
  by('clear').onclick=()=>{picks=[];captain='';msg('');save();draw()};
  window.addEventListener('hashchange',()=>{loaded=false;restore();draw()})
 }
+function dashboard(d){
+const fmt=(x,opt)=>new Date(x).toLocaleString('ru-RU',{timeZone:'Europe/Moscow',...opt});
+const day=x=>fmt(x,{day:'numeric',month:'short'}).replace('.','');
+const full=x=>fmt(x,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+const done=m=>['FINISHED','FORFEIT'].includes(m.status);
+const games=d.fixtures||[],teams=d.teams,finished=games.filter(done);
+const plan=[],league=d.league||{},start=Date.parse(league.start||d.startDate),step=league.roundDays||2;
+const when=i=>day(start+i*86400000);
+for(let i=0;i<3;i++)plan.push([1,when(i*step)+' – '+when((i+1)*step-1),'Группы A–D · тур '+(i+1),'BO3']);
+plan.push([2,'22–23 янв','Четвертьфиналы','BO3'],[2,'24 янв','Полуфиналы','BO3'],[2,'25 янв','Гранд-финал','BO5']);
+function event(dest,date,title,tag,detail){
+ const row=node('div','','eventline'),body=node('div','');
+ body.append(node('strong',title));if(detail)body.append(node('small',detail));
+ row.append(node('time',date),body,node('b',tag));dest.append(row)
+}
+function renderGames(dest,stage,results=false,calendar=false){
+ dest.replaceChildren();
+ if(calendar&&!stage)event(dest,'17 дек – 15 янв','Регистрация команд','YORU','Участие бесплатное');
+ const series=games.filter(m=>(!stage||stage===m.stage)&&(calendar||done(m)===results));
+ if(!games.length&&!results){
+ dest.append(node('p','Предварительный план · январь 2027','guide'));
+ for(const [s,date,title,bo] of plan)if(!stage||s===stage)event(dest,date,title,bo,s===1?'Одна серия на команду за два дня':'На выбывание');
+ dest.append(node('p','Даты плей-офф предложены BEL. Пары и время по Москве появятся после публикации на YORU.','hint'));
+ return
+ }
+ if(!series.length)dest.append(node('p',results?'Результатов пока нет.':'Встречи ещё не назначены.','hint'));
+ if(results)series.reverse();
+ for(const m of series){
+ const score=done(m)?'  '+m.scoreTeam1+' : '+m.scoreTeam2+'  ':'  —  ';
+ const detail=[m.stage===1?'Группы':'Плей-офф','Раунд '+m.roundNumber,m.status==='FORFEIT'?'Технический результат':'',...(m.maps||[]).map(x=>x.map.replace('de_','')+' '+x.score1+':'+x.score2)].filter(Boolean).join(' · ');
+ event(dest,m.scheduledAt?full(m.scheduledAt):'Без времени',(m.a||'Ожидается')+score+(m.b||'Ожидается'),'BO'+m.bestOf,detail)
+ }
+}
+const tabs=[...document.querySelectorAll('#calendar .tabbar button')];
+tabs.forEach((b,i)=>b.onclick=()=>{tabs.forEach(t=>t.setAttribute('aria-pressed',String(t===b)));renderGames(by('rows'),i,false,true)});
+tabs.find(b=>b.getAttribute('aria-pressed')==='true').click();
+function matches(){
+ const results=location.hash==='#resultsPage';
+ by('planned').setAttribute('aria-pressed',!results);by('played').setAttribute('aria-pressed',results);
+ renderGames(by('fixtures'),by('stage').selectedIndex,results)
+}
+by('stage').onchange=matches;by('planned').onclick=()=>location.hash='matches';by('played').onclick=()=>location.hash='resultsPage';
+window.onhashchange=matches;matches();
+const news=by('autonews');news.replaceChildren();
+for(const x of (d.news||[]).slice(0,7)){
+ const link=node('a','');link.href='#'+x.page;
+ link.append(node('small',day(x.date)),node('strong',x.title),node('span','→'));news.append(link)
+}
+const career=teams.flatMap(t=>t.players.map(p=>({...p.stats,club:t.name,nick:p.nick,delayed:p.delayed,role:p.role})));
+const teamRows=teams.map(t=>({...t.stats,club:t.name,rank:t.rank,delayed:t.delayed}));
+const teamCup=teams.map(t=>{
+ let played=finished.filter(m=>[m.a,m.b].includes(t.name)&&m.a&&m.b);
+ const wins=played.filter(m=>m.a===t.name?m.scoreTeam1>m.scoreTeam2:m.scoreTeam2>m.scoreTeam1).length;
+ return {club:t.name,played:played.length,wins,loss:played.length-wins,pct:played.length?100*wins/played.length:null}
+}).filter(x=>x.played);
+function table(id,player){
+ const root=by(id),select=root.querySelector('select'),search=root.querySelector('input'),area=root.querySelector('.scrollstats'),status=root.querySelector('small');
+ let field=player?'rating':'rank',order=player?-1:1;
+ function show(){
+ const cup=select.selectedIndex===1;
+ const columns=player?{nick:'Игрок',rating:'Rating',maps:'Карты',kd:'K/D',adr:'ADR',kast:'KAST %',hs:'HS %',kills:'K',deaths:'D'}:cup?{club:'Команда',played:'Матчи',wins:'В',loss:'П',pct:'Победы %'}:{club:'Команда',rank:'Место',maps:'Карты',mapWins:'Победы',mapWinrate:'Победы %',kd:'K/D',ct:'CT %',t:'T %',pistol:'Пист. %'};
+ const data=player?(cup?d.leaders||[]:career):(cup?teamCup:teamRows);
+ const rows=data.filter(x=>(x.club+' '+(x.nick||'')).toLowerCase().includes(search.value.trim().toLowerCase()));
+ rows.sort((a,b)=>a[field]==null||b[field]==null?(a[field]==null)-(b[field]==null):order*(typeof a[field]==='string'?a[field].localeCompare(b[field]):a[field]-b[field]));
+ area.replaceChildren();
+ status.textContent=(cup?'Winter Qualifier · '+(player?'Рейтинг YORU за турнир':'Результаты серий'):'YORU · За всё время')+' · '+rows.length+' из '+data.length+(data.some(x=>x.delayed)?' · * Часть данных ожидает обновления':'');
+ if(!rows.length){area.append(node('p',data.length?'Совпадений нет':'Статистика появится после первых игр.','hint'));return}
+ const tab=node('table',''),head=tab.createTHead().insertRow();
+ for(const [k,v] of Object.entries(columns)){
+ const th=node('th',''),btn=node('button',v+(field===k?(order>0?' ↑':' ↓'):''));
+ btn.onclick=()=>{order=field===k?-order:['rank','club','nick'].includes(k)?1:-1;field=k;show()};
+ th.append(btn);head.append(th)
+ }
+ const tbody=tab.createTBody();
+ for(const x of rows){
+ const r=tbody.insertRow();
+ for(const k of Object.keys(columns)){
+ const cell=r.insertCell(),v=x[k];
+ if(k==='nick'||k==='club'){
+ const a=node('a',v+(x.delayed?' *':''));a.href=player?'https://yoruesports.com/profile/'+encodeURIComponent(v):'#teams';cell.append(a);
+ if(player)cell.append(node('small',x.club))
+ }else cell.textContent=v==null||(!cup&&!x.maps&&!['rank','maps'].includes(k))?'—':['rating','kd'].includes(k)?Number(v).toFixed(2):k==='pct'?v.toFixed(1):v
+ }
+ }
+ area.append(tab)
+ }
+ select.onchange=()=>{field=player?'rating':select.selectedIndex?'wins':'rank';order=field==='rank'?1:-1;show()};search.oninput=show;show()
+}
+table('ts',false);table('ps',true);table('rs',false);
+for(const [id,arr,field,label] of [['bestTeams',teamRows.filter(x=>x.rank).sort((a,b)=>a.rank-b.rank),'rank','Место YORU'],['bestPlayers',(d.leaders?.length?[...d.leaders]:career.filter(x=>x.maps&&x.rating!=null)).sort((a,b)=>b.rating-a.rating),'rating',d.leaders?.length?'Winter Qualifier':'YORU · Карьера']]){
+ const box=by(id);box.replaceChildren(node('div',label,'caption'));
+ for(const x of arr.slice(0,5)){
+ const a=node('a','','item');a.href=field==='rank'?'#teams':'#players';
+ a.append(node('strong',x.nick||x.club),node('span',field==='rank'?'#'+x.rank:Number(x.rating).toFixed(2)));box.append(a)
+ }
+}
+}
+
 function paint(d){
+ dashboard(d);
  if(fan){
  d={...d,teams:d.teams.map(t=>({...t,players:t.players.filter(main)})).filter(t=>t.players.length===5&&t.players.every(p=>Number.isFinite(p.price)))};
  active.clear();
@@ -376,7 +463,7 @@ async function sync(){
  const res=await fetch(url,{cache:'no-cache',credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(10000)});
  if(!res.ok)continue;
  const d=await res.json();
- if(d.slug!==backup.slug||!Array.isArray(d.teams)||!(Date.parse(d.updated)>=Date.parse(latest.updated)))continue;
+ if(!d.fixtures||d.slug!==backup.slug||!Array.isArray(d.teams)||!(Date.parse(d.updated)>=Date.parse(latest.updated)))continue;
  if(d.updated!==latest.updated){paint(d);latest=d}
  return
  }catch{}
@@ -386,3 +473,4 @@ sync();setInterval(()=>{if(!document.hidden)sync()},900000)
 })();
 </script>
 </html>
+
