@@ -136,6 +136,62 @@
       ]
     },
     {
+      "rank": 26,
+      "name": "Nevermore team",
+      "slug": "nevermore-team",
+      "players": [
+        {
+          "nick": "zeromoon",
+          "role": "OWNER",
+          "price": 175,
+          "maps": 4,
+          "rating": 0.71,
+          "position": "Рифлер",
+          "rank": 26
+        },
+        {
+          "nick": "Tanot",
+          "role": "PLAYER",
+          "price": 170,
+          "maps": 4,
+          "rating": 0.6,
+          "position": "Рифлер",
+          "rank": 26
+        },
+        {
+          "nick": "Vast0k",
+          "role": "PLAYER",
+          "price": 230,
+          "maps": 4,
+          "rating": 1.61,
+          "position": "Снайпер",
+          "rank": 26
+        },
+        {
+          "nick": "kurosio-_-101",
+          "role": "SUBSTITUTE"
+        },
+        {
+          "nick": "absolut",
+          "role": "PLAYER",
+          "price": 205,
+          "maps": 4,
+          "rating": 1.2,
+          "position": "Рифлер",
+          "rank": 26
+        },
+        {
+          "nick": "incredible",
+          "role": "PLAYER",
+          "price": 190,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": 26
+        }
+      ]
+    },
+    {
       "rank": null,
       "name": "Vixen Academy Main",
       "slug": "vixen-academy-main",
@@ -169,12 +225,7 @@
         },
         {
           "nick": "Manna",
-          "role": "PLAYER",
-          "price": 190,
-          "maps": 0,
-          "rating": null,
-          "position": "Без роли",
-          "rank": null
+          "role": "SUBSTITUTE"
         },
         {
           "nick": "cashlov",
@@ -189,5 +240,5 @@
     }
   ],
   "matches": 0,
-  "updated": "2026-12-19T23:28:16.799829+00:00"
+  "updated": "2026-12-20T14:50:41.435762+00:00"
 }
