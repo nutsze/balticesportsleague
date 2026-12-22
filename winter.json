@@ -586,7 +586,7 @@
         },
         {
           "nick": "kont1k",
-          "role": "PLAYER",
+          "role": "OWNER",
           "price": 205,
           "maps": 3,
           "rating": 1.11,
@@ -649,12 +649,7 @@
         },
         {
           "nick": "toro019",
-          "role": "OWNER",
-          "price": 195,
-          "maps": 0,
-          "rating": null,
-          "position": "Без роли",
-          "rank": 18,
+          "role": "SUBSTITUTE",
           "stats": {
             "maps": 0,
             "rating": 0,
@@ -680,6 +675,141 @@
         "roundsWon": 0,
         "roundsLost": 0,
         "clutches": 0
+      }
+    },
+    {
+      "rank": 22,
+      "name": "Nevermore team",
+      "slug": "nevermore-team",
+      "players": [
+        {
+          "nick": "zeromoon",
+          "role": "OWNER",
+          "price": 175,
+          "maps": 4,
+          "rating": 0.71,
+          "position": "Рифлер",
+          "rank": 22,
+          "stats": {
+            "maps": 4,
+            "rating": 0.71,
+            "kd": 0.58,
+            "adr": 46.6,
+            "kast": 60.6,
+            "hs": 40,
+            "kills": 30,
+            "deaths": 52,
+            "assists": 12,
+            "rounds": 71
+          }
+        },
+        {
+          "nick": "Tanot",
+          "role": "PLAYER",
+          "price": 170,
+          "maps": 4,
+          "rating": 0.59,
+          "position": "Рифлер",
+          "rank": 22,
+          "stats": {
+            "maps": 4,
+            "rating": 0.59,
+            "kd": 0.55,
+            "adr": 51.2,
+            "kast": 62,
+            "hs": 56.7,
+            "kills": 30,
+            "deaths": 55,
+            "assists": 17,
+            "rounds": 71
+          }
+        },
+        {
+          "nick": "Vast0k",
+          "role": "SUBSTITUTE",
+          "stats": {
+            "maps": 4,
+            "rating": 1.53,
+            "kd": 1.55,
+            "adr": 101.1,
+            "kast": 76.1,
+            "hs": 35.6,
+            "kills": 73,
+            "deaths": 47,
+            "assists": 12,
+            "rounds": 71
+          }
+        },
+        {
+          "nick": "kurosio-_-101",
+          "role": "SUBSTITUTE",
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
+        },
+        {
+          "nick": "absolut",
+          "role": "PLAYER",
+          "price": 205,
+          "maps": 4,
+          "rating": 1.16,
+          "position": "Рифлер",
+          "rank": 22,
+          "stats": {
+            "maps": 4,
+            "rating": 1.16,
+            "kd": 1.13,
+            "adr": 96.4,
+            "kast": 74.6,
+            "hs": 43.5,
+            "kills": 62,
+            "deaths": 55,
+            "assists": 16,
+            "rounds": 71
+          }
+        },
+        {
+          "nick": "incredible",
+          "role": "PLAYER",
+          "price": 195,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": 22,
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
+        }
+      ],
+      "stats": {
+        "maps": 4,
+        "mapWins": 2,
+        "mapWinrate": 50,
+        "kd": 1.01,
+        "ct": 59.5,
+        "t": 56.7,
+        "pistol": 57.1,
+        "roundsWon": 39,
+        "roundsLost": 28,
+        "clutches": 2
       }
     },
     {
@@ -1388,6 +1518,130 @@
       }
     },
     {
+      "rank": null,
+      "name": "whtleaf",
+      "slug": "whtleaf",
+      "players": [
+        {
+          "nick": "crystt1y",
+          "role": "OWNER",
+          "price": 190,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": null,
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
+        },
+        {
+          "nick": "minami2007",
+          "role": "PLAYER",
+          "price": 190,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": null,
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
+        },
+        {
+          "nick": "son1x",
+          "role": "PLAYER",
+          "price": 190,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": null,
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
+        },
+        {
+          "nick": "h1tch337",
+          "role": "PLAYER",
+          "price": 190,
+          "maps": 3,
+          "rating": 1,
+          "position": "Рифлер",
+          "rank": null,
+          "stats": {
+            "maps": 3,
+            "rating": 1,
+            "kd": 1.02,
+            "adr": 71.7,
+            "kast": 68.3,
+            "hs": 59.1,
+            "kills": 44,
+            "deaths": 43,
+            "assists": 11,
+            "rounds": 63
+          }
+        },
+        {
+          "nick": "m0RES",
+          "role": "PLAYER",
+          "price": 190,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": null,
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
+        }
+      ],
+      "stats": {
+        "maps": 0,
+        "mapWins": 0,
+        "mapWinrate": null,
+        "kd": null,
+        "ct": null,
+        "t": null,
+        "pistol": null,
+        "roundsWon": 0,
+        "roundsLost": 0,
+        "clutches": 0
+      }
+    },
+    {
       "rank": 17,
       "name": "X-cyber esports",
       "slug": "x-cyber-esports",
@@ -1538,6 +1792,24 @@
   "leaders": [],
   "news": [
     {
+      "title": "whtleaf присоединяется к Winter Qualifier",
+      "page": "teams",
+      "kind": "Участники",
+      "date": "2026-12-22T21:25:50.127091+00:00"
+    },
+    {
+      "title": "Nevermore team присоединяется к Winter Qualifier",
+      "page": "teams",
+      "kind": "Участники",
+      "date": "2026-12-22T21:25:50.127091+00:00"
+    },
+    {
+      "title": "m9co обновляет состав",
+      "page": "teams",
+      "kind": "Составы",
+      "date": "2026-12-22T21:25:50.127091+00:00"
+    },
+    {
       "title": "Synapse Team обновляет состав",
       "page": "teams",
       "kind": "Составы",
@@ -1604,5 +1876,5 @@
       "date": "2026-12-20T19:33:29.280570+00:00"
     }
   ],
-  "updated": "2026-12-22T15:49:46.313469+00:00"
+  "updated": "2026-12-22T21:25:50.127205+00:00"
 }
