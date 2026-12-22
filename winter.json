@@ -699,6 +699,162 @@
       }
     },
     {
+      "rank": 35,
+      "name": "KRAIT TEAM",
+      "slug": "row-team",
+      "players": [
+        {
+          "nick": "nolovv_",
+          "role": "OWNER",
+          "price": 180,
+          "maps": 7,
+          "rating": 0.81,
+          "position": "Рифлер",
+          "rank": 35,
+          "stats": {
+            "maps": 7,
+            "rating": 0.81,
+            "kd": 0.73,
+            "adr": 70.9,
+            "kast": 60.2,
+            "hs": 41.1,
+            "kills": 73,
+            "deaths": 100,
+            "assists": 34,
+            "rounds": 123
+          }
+        },
+        {
+          "nick": "Pr1nce66",
+          "role": "PLAYER",
+          "price": 190,
+          "maps": 7,
+          "rating": 0.88,
+          "position": "Снайпер",
+          "rank": 35,
+          "stats": {
+            "maps": 7,
+            "rating": 0.88,
+            "kd": 0.83,
+            "adr": 73,
+            "kast": 65,
+            "hs": 32.5,
+            "kills": 77,
+            "deaths": 93,
+            "assists": 21,
+            "rounds": 123
+          }
+        },
+        {
+          "nick": "EGOR_SHUKA",
+          "role": "PLAYER",
+          "price": 185,
+          "maps": 4,
+          "rating": 0.86,
+          "position": "Рифлер",
+          "rank": 35,
+          "stats": {
+            "maps": 4,
+            "rating": 0.86,
+            "kd": 0.8,
+            "adr": 70,
+            "kast": 64.8,
+            "hs": 40.5,
+            "kills": 37,
+            "deaths": 46,
+            "assists": 13,
+            "rounds": 54
+          }
+        },
+        {
+          "nick": "olexxw",
+          "role": "SUBSTITUTE",
+          "stats": {
+            "maps": 5,
+            "rating": 0.73,
+            "kd": 0.67,
+            "adr": 54.3,
+            "kast": 58.8,
+            "hs": 54.7,
+            "kills": 53,
+            "deaths": 79,
+            "assists": 15,
+            "rounds": 102
+          }
+        },
+        {
+          "nick": "restless_",
+          "role": "PLAYER",
+          "price": 205,
+          "maps": 5,
+          "rating": 1.25,
+          "position": "Рифлер",
+          "rank": 35,
+          "stats": {
+            "maps": 5,
+            "rating": 1.25,
+            "kd": 1.35,
+            "adr": 99.3,
+            "kast": 74.4,
+            "hs": 46.9,
+            "kills": 81,
+            "deaths": 60,
+            "assists": 24,
+            "rounds": 90
+          }
+        },
+        {
+          "nick": "Petuhok067",
+          "role": "SUBSTITUTE",
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
+        },
+        {
+          "nick": "indifference",
+          "role": "PLAYER",
+          "price": 190,
+          "maps": 2,
+          "rating": 0.83,
+          "position": "Энтри",
+          "rank": 35,
+          "stats": {
+            "maps": 2,
+            "rating": 0.83,
+            "kd": 0.72,
+            "adr": 81.5,
+            "kast": 57.6,
+            "hs": 39.1,
+            "kills": 23,
+            "deaths": 32,
+            "assists": 5,
+            "rounds": 33
+          }
+        }
+      ],
+      "stats": {
+        "maps": 6,
+        "mapWins": 1,
+        "mapWinrate": 16.7,
+        "kd": 0.82,
+        "ct": 25,
+        "t": 22,
+        "pistol": 16.7,
+        "roundsWon": 26,
+        "roundsLost": 85,
+        "clutches": 3
+      }
+    },
+    {
       "rank": 14,
       "name": "Sigma United eSports",
       "slug": "sigma-united-esports",
@@ -1274,6 +1430,12 @@
   "leaders": [],
   "news": [
     {
+      "title": "KRAIT TEAM присоединяется к Winter Qualifier",
+      "page": "teams",
+      "kind": "Участники",
+      "date": "2026-12-22T01:20:35.790421+00:00"
+    },
+    {
       "title": "X-cyber esports присоединяется к Winter Qualifier",
       "page": "teams",
       "kind": "Участники",
@@ -1316,5 +1478,5 @@
       "date": "2026-12-20T19:33:29.280570+00:00"
     }
   ],
-  "updated": "2026-12-21T18:52:54.831880+00:00"
+  "updated": "2026-12-22T01:20:35.790514+00:00"
 }
