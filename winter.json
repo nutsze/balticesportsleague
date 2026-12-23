@@ -20,7 +20,7 @@
   ],
   "teams": [
     {
-      "rank": 19,
+      "rank": 20,
       "name": "AETHER",
       "slug": "aether",
       "players": [
@@ -176,7 +176,7 @@
       }
     },
     {
-      "rank": null,
+      "rank": 16,
       "name": "BlaZe Esports",
       "slug": "blaze-esports",
       "players": [
@@ -266,7 +266,12 @@
         },
         {
           "nick": "speNder",
-          "role": "SUBSTITUTE",
+          "role": "PLAYER",
+          "price": 185,
+          "maps": 2,
+          "rating": 0.66,
+          "position": "Поддержка",
+          "rank": 16,
           "stats": {
             "maps": 2,
             "rating": 0.66,
@@ -282,7 +287,12 @@
         },
         {
           "nick": "hytexx",
-          "role": "SUBSTITUTE",
+          "role": "PLAYER",
+          "price": 230,
+          "maps": 2,
+          "rating": 1.78,
+          "position": "Снайпер",
+          "rank": 16,
           "stats": {
             "maps": 2,
             "rating": 1.78,
@@ -311,7 +321,7 @@
       }
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "EXD Team",
       "slug": "exd-team",
       "players": [
@@ -559,7 +569,7 @@
       }
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "m9co",
       "slug": "m9co-stack",
       "players": [
@@ -678,7 +688,7 @@
       }
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Nevermore team",
       "slug": "nevermore-team",
       "players": [
@@ -726,7 +736,12 @@
         },
         {
           "nick": "Vast0k",
-          "role": "SUBSTITUTE",
+          "role": "PLAYER",
+          "price": 225,
+          "maps": 4,
+          "rating": 1.53,
+          "position": "Снайпер",
+          "rank": 23,
           "stats": {
             "maps": 4,
             "rating": 1.53,
@@ -758,12 +773,7 @@
         },
         {
           "nick": "absolut",
-          "role": "PLAYER",
-          "price": 205,
-          "maps": 4,
-          "rating": 1.16,
-          "position": "Рифлер",
-          "rank": 22,
+          "role": "SUBSTITUTE",
           "stats": {
             "maps": 4,
             "rating": 1.16,
@@ -785,6 +795,27 @@
           "rating": null,
           "position": "Без роли",
           "rank": 22,
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
+        },
+        {
+          "nick": "p1xep",
+          "role": "PLAYER",
+          "price": 195,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": 23,
           "stats": {
             "maps": 0,
             "rating": 0,
@@ -881,27 +912,6 @@
           }
         },
         {
-          "nick": "frostb1te",
-          "role": "PLAYER",
-          "price": 200,
-          "maps": 6,
-          "rating": 0.99,
-          "position": "Энтри",
-          "rank": 11,
-          "stats": {
-            "maps": 6,
-            "rating": 0.99,
-            "kd": 0.93,
-            "adr": 78.9,
-            "kast": 72.7,
-            "hs": 60,
-            "kills": 100,
-            "deaths": 108,
-            "assists": 36,
-            "rounds": 143
-          }
-        },
-        {
           "nick": "NEX",
           "role": "PLAYER",
           "price": 195,
@@ -958,7 +968,7 @@
       }
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "KRAIT TEAM",
       "slug": "row-team",
       "players": [
@@ -1275,7 +1285,7 @@
       }
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "Synapse Team",
       "slug": "synapseteam",
       "players": [
@@ -1394,7 +1404,7 @@
       }
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "Vixen Academy Main",
       "slug": "vixen-academy-main",
       "players": [
@@ -1642,7 +1652,7 @@
       }
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "X-cyber esports",
       "slug": "x-cyber-esports",
       "players": [
@@ -1792,6 +1802,24 @@
   "leaders": [],
   "news": [
     {
+      "title": "W1N Team обновляет состав",
+      "page": "teams",
+      "kind": "Составы",
+      "date": "2026-12-23T15:44:46.487128+00:00"
+    },
+    {
+      "title": "Nevermore team обновляет состав",
+      "page": "teams",
+      "kind": "Составы",
+      "date": "2026-12-23T15:44:46.487128+00:00"
+    },
+    {
+      "title": "BlaZe Esports обновляет состав",
+      "page": "teams",
+      "kind": "Составы",
+      "date": "2026-12-23T15:44:46.487128+00:00"
+    },
+    {
       "title": "whtleaf присоединяется к Winter Qualifier",
       "page": "teams",
       "kind": "Участники",
@@ -1876,5 +1904,5 @@
       "date": "2026-12-20T19:33:29.280570+00:00"
     }
   ],
-  "updated": "2026-12-22T21:25:50.127205+00:00"
+  "updated": "2026-12-23T15:44:46.487263+00:00"
 }
