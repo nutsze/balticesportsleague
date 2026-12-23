@@ -20,6 +20,130 @@
   ],
   "teams": [
     {
+      "rank": null,
+      "name": "7ENSE Esports",
+      "slug": "7ense-esports",
+      "players": [
+        {
+          "nick": "Excalibur",
+          "role": "OWNER",
+          "price": 190,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": null,
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
+        },
+        {
+          "nick": "ta1ex",
+          "role": "PLAYER",
+          "price": 190,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": null,
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
+        },
+        {
+          "nick": "Valens0",
+          "role": "PLAYER",
+          "price": 190,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": null,
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
+        },
+        {
+          "nick": "flash",
+          "role": "PLAYER",
+          "price": 190,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": null,
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
+        },
+        {
+          "nick": "kaptilka",
+          "role": "PLAYER",
+          "price": 190,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": null,
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
+        }
+      ],
+      "stats": {
+        "maps": 0,
+        "mapWins": 0,
+        "mapWinrate": null,
+        "kd": null,
+        "ct": null,
+        "t": null,
+        "pistol": null,
+        "roundsWon": 0,
+        "roundsLost": 0,
+        "clutches": 0
+      }
+    },
+    {
       "rank": 20,
       "name": "AETHER",
       "slug": "aether",
@@ -441,6 +565,130 @@
         "pistol": 50,
         "roundsWon": 10,
         "roundsLost": 13,
+        "clutches": 1
+      }
+    },
+    {
+      "rank": 12,
+      "name": "GENERATION 3",
+      "slug": "generation-3",
+      "players": [
+        {
+          "nick": "0bv1ous",
+          "role": "OWNER",
+          "price": 195,
+          "maps": 2,
+          "rating": 0.96,
+          "position": "Рифлер",
+          "rank": 12,
+          "stats": {
+            "maps": 2,
+            "rating": 0.96,
+            "kd": 0.93,
+            "adr": 65.8,
+            "kast": 70.7,
+            "hs": 42.3,
+            "kills": 26,
+            "deaths": 28,
+            "assists": 6,
+            "rounds": 41
+          }
+        },
+        {
+          "nick": "Chydno1",
+          "role": "PLAYER",
+          "price": 180,
+          "maps": 2,
+          "rating": 0.49,
+          "position": "Рифлер",
+          "rank": 12,
+          "stats": {
+            "maps": 2,
+            "rating": 0.49,
+            "kd": 0.41,
+            "adr": 45,
+            "kast": 58.5,
+            "hs": 64.3,
+            "kills": 14,
+            "deaths": 34,
+            "assists": 6,
+            "rounds": 41
+          }
+        },
+        {
+          "nick": "Sain_s",
+          "role": "PLAYER",
+          "price": 205,
+          "maps": 2,
+          "rating": 1.14,
+          "position": "Рифлер",
+          "rank": 12,
+          "stats": {
+            "maps": 2,
+            "rating": 1.14,
+            "kd": 1,
+            "adr": 100,
+            "kast": 68.3,
+            "hs": 51.6,
+            "kills": 31,
+            "deaths": 31,
+            "assists": 12,
+            "rounds": 41
+          }
+        },
+        {
+          "nick": "gho1l",
+          "role": "PLAYER",
+          "price": 195,
+          "maps": 2,
+          "rating": 0.72,
+          "position": "Снайпер",
+          "rank": 12,
+          "stats": {
+            "maps": 2,
+            "rating": 0.72,
+            "kd": 0.74,
+            "adr": 61.1,
+            "kast": 65.9,
+            "hs": 21.7,
+            "kills": 23,
+            "deaths": 31,
+            "assists": 8,
+            "rounds": 41
+          }
+        },
+        {
+          "nick": "RaZzychka",
+          "role": "PLAYER",
+          "price": 195,
+          "maps": 2,
+          "rating": 0.87,
+          "position": "Поддержка",
+          "rank": 12,
+          "stats": {
+            "maps": 2,
+            "rating": 0.87,
+            "kd": 0.82,
+            "adr": 71.8,
+            "kast": 65.9,
+            "hs": 55.6,
+            "kills": 27,
+            "deaths": 33,
+            "assists": 11,
+            "rounds": 41
+          }
+        }
+      ],
+      "stats": {
+        "maps": 2,
+        "mapWins": 0,
+        "mapWinrate": 0,
+        "kd": 0.77,
+        "ct": 50,
+        "t": 26.3,
+        "pistol": 25,
+        "roundsWon": 15,
+        "roundsLost": 24,
         "clutches": 1
       }
     },
@@ -1388,6 +1636,27 @@
             "assists": 4,
             "rounds": 18
           }
+        },
+        {
+          "nick": "dayrobtw",
+          "role": "PLAYER",
+          "price": 195,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": 25,
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
         }
       ],
       "stats": {
@@ -1802,6 +2071,24 @@
   "leaders": [],
   "news": [
     {
+      "title": "Synapse Team обновляет состав",
+      "page": "teams",
+      "kind": "Составы",
+      "date": "2026-12-23T21:18:10.733944+00:00"
+    },
+    {
+      "title": "GENERATION 3 присоединяется к Winter Qualifier",
+      "page": "teams",
+      "kind": "Участники",
+      "date": "2026-12-23T21:18:10.733944+00:00"
+    },
+    {
+      "title": "7ENSE Esports присоединяется к Winter Qualifier",
+      "page": "teams",
+      "kind": "Участники",
+      "date": "2026-12-23T21:18:10.733944+00:00"
+    },
+    {
       "title": "W1N Team обновляет состав",
       "page": "teams",
       "kind": "Составы",
@@ -1904,5 +2191,5 @@
       "date": "2026-12-20T19:33:29.280570+00:00"
     }
   ],
-  "updated": "2026-12-23T15:44:46.487263+00:00"
+  "updated": "2026-12-23T21:18:10.734061+00:00"
 }
