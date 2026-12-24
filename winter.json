@@ -1862,8 +1862,7 @@
             "deaths": 0,
             "assists": 0,
             "rounds": 0
-          },
-          "delayed": true
+          }
         },
         {
           "nick": "son1x",
@@ -1884,8 +1883,7 @@
             "deaths": 0,
             "assists": 0,
             "rounds": 0
-          },
-          "delayed": true
+          }
         },
         {
           "nick": "h1tch337",
@@ -1906,8 +1904,7 @@
             "deaths": 43,
             "assists": 11,
             "rounds": 63
-          },
-          "delayed": true
+          }
         },
         {
           "nick": "m0RES",
@@ -1928,8 +1925,7 @@
             "deaths": 0,
             "assists": 0,
             "rounds": 0
-          },
-          "delayed": true
+          }
         }
       ],
       "stats": {
@@ -1969,8 +1965,7 @@
             "deaths": 130,
             "assists": 51,
             "rounds": 182
-          },
-          "delayed": true
+          }
         },
         {
           "nick": "neptunsky",
@@ -1991,8 +1986,7 @@
             "deaths": 142,
             "assists": 25,
             "rounds": 182
-          },
-          "delayed": true
+          }
         },
         {
           "nick": "Tetsu",
@@ -2013,8 +2007,7 @@
             "deaths": 114,
             "assists": 26,
             "rounds": 158
-          },
-          "delayed": true
+          }
         },
         {
           "nick": "K1YO",
@@ -2035,8 +2028,7 @@
             "deaths": 84,
             "assists": 23,
             "rounds": 122
-          },
-          "delayed": true
+          }
         },
         {
           "nick": "blokid",
@@ -2052,8 +2044,7 @@
             "deaths": 48,
             "assists": 11,
             "rounds": 60
-          },
-          "delayed": true
+          }
         },
         {
           "nick": "dnaknow",
@@ -2074,8 +2065,7 @@
             "deaths": 61,
             "assists": 27,
             "rounds": 98
-          },
-          "delayed": true
+          }
         }
       ],
       "stats": {
@@ -2089,8 +2079,7 @@
         "roundsWon": 90,
         "roundsLost": 83,
         "clutches": 7
-      },
-      "delayed": true
+      }
     }
   ],
   "league": {
@@ -2229,5 +2218,5 @@
       "date": "2026-12-20T19:33:29.280570+00:00"
     }
   ],
-  "updated": "2026-12-24T16:25:47.635127+00:00"
+  "updated": "2026-12-24T21:29:16.898384+00:00"
 }
