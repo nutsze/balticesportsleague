@@ -144,7 +144,7 @@
       }
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "AETHER",
       "slug": "aether",
       "players": [
@@ -300,7 +300,7 @@
       }
     },
     {
-      "rank": 15,
+      "rank": 13,
       "name": "BlaZe Esports",
       "slug": "blaze-esports",
       "players": [
@@ -569,7 +569,7 @@
       }
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "GENERATION 3",
       "slug": "generation-3",
       "players": [
@@ -693,7 +693,7 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "Heavenly Spirit",
       "slug": "heavenly-spirit",
       "players": [
@@ -1092,7 +1092,7 @@
       }
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "W1N Team",
       "slug": "quantum",
       "players": [
@@ -1237,7 +1237,7 @@
       }
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "KRAIT TEAM",
       "slug": "row-team",
       "players": [
@@ -1393,7 +1393,7 @@
       }
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "Sigma United eSports",
       "slug": "sigma-united-esports",
       "players": [
@@ -1818,7 +1818,7 @@
       }
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "X-cyber esports",
       "slug": "x-cyber-esports",
       "players": [
@@ -2106,5 +2106,5 @@
       "date": "2026-12-20T19:33:29.280570+00:00"
     }
   ],
-  "updated": "2026-12-26T19:24:21.903951+00:00"
+  "updated": "2026-12-26T23:00:15.301690+00:00"
 }
