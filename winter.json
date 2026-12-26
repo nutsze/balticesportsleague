@@ -1237,7 +1237,7 @@
       }
     },
     {
-      "rank": 36,
+      "rank": 35,
       "name": "KRAIT TEAM",
       "slug": "row-team",
       "players": [
@@ -1818,130 +1818,6 @@
       }
     },
     {
-      "rank": null,
-      "name": "whtleaf",
-      "slug": "whtleaf",
-      "players": [
-        {
-          "nick": "crystt1y",
-          "role": "OWNER",
-          "price": 190,
-          "maps": 0,
-          "rating": null,
-          "position": "Без роли",
-          "rank": null,
-          "stats": {
-            "maps": 0,
-            "rating": 0,
-            "kd": 0,
-            "adr": 0,
-            "kast": 0,
-            "hs": 0,
-            "kills": 0,
-            "deaths": 0,
-            "assists": 0,
-            "rounds": 0
-          }
-        },
-        {
-          "nick": "minami2007",
-          "role": "PLAYER",
-          "price": 190,
-          "maps": 0,
-          "rating": null,
-          "position": "Без роли",
-          "rank": null,
-          "stats": {
-            "maps": 0,
-            "rating": 0,
-            "kd": 0,
-            "adr": 0,
-            "kast": 0,
-            "hs": 0,
-            "kills": 0,
-            "deaths": 0,
-            "assists": 0,
-            "rounds": 0
-          }
-        },
-        {
-          "nick": "son1x",
-          "role": "PLAYER",
-          "price": 190,
-          "maps": 0,
-          "rating": null,
-          "position": "Без роли",
-          "rank": null,
-          "stats": {
-            "maps": 0,
-            "rating": 0,
-            "kd": 0,
-            "adr": 0,
-            "kast": 0,
-            "hs": 0,
-            "kills": 0,
-            "deaths": 0,
-            "assists": 0,
-            "rounds": 0
-          }
-        },
-        {
-          "nick": "h1tch337",
-          "role": "PLAYER",
-          "price": 190,
-          "maps": 3,
-          "rating": 1,
-          "position": "Рифлер",
-          "rank": null,
-          "stats": {
-            "maps": 3,
-            "rating": 1,
-            "kd": 1.02,
-            "adr": 71.7,
-            "kast": 68.3,
-            "hs": 59.1,
-            "kills": 44,
-            "deaths": 43,
-            "assists": 11,
-            "rounds": 63
-          }
-        },
-        {
-          "nick": "m0RES",
-          "role": "PLAYER",
-          "price": 190,
-          "maps": 0,
-          "rating": null,
-          "position": "Без роли",
-          "rank": null,
-          "stats": {
-            "maps": 0,
-            "rating": 0,
-            "kd": 0,
-            "adr": 0,
-            "kast": 0,
-            "hs": 0,
-            "kills": 0,
-            "deaths": 0,
-            "assists": 0,
-            "rounds": 0
-          }
-        }
-      ],
-      "stats": {
-        "maps": 0,
-        "mapWins": 0,
-        "mapWinrate": null,
-        "kd": null,
-        "ct": null,
-        "t": null,
-        "pistol": null,
-        "roundsWon": 0,
-        "roundsLost": 0,
-        "clutches": 0
-      }
-    },
-    {
       "rank": 20,
       "name": "X-cyber esports",
       "slug": "x-cyber-esports",
@@ -2092,6 +1968,12 @@
   "leaders": [],
   "news": [
     {
+      "title": "Обновлён список участников Winter Qualifier",
+      "page": "teams",
+      "kind": "Участники",
+      "date": "2026-12-26T19:24:21.903840+00:00"
+    },
+    {
       "title": "Sigma United eSports обновляет состав",
       "page": "teams",
       "kind": "Составы",
@@ -2224,5 +2106,5 @@
       "date": "2026-12-20T19:33:29.280570+00:00"
     }
   ],
-  "updated": "2026-12-26T14:52:29.811191+00:00"
+  "updated": "2026-12-26T19:24:21.903951+00:00"
 }
