@@ -1462,12 +1462,7 @@
         },
         {
           "nick": "foront",
-          "role": "PLAYER",
-          "price": 220,
-          "maps": 7,
-          "rating": 1.27,
-          "position": "Снайпер",
-          "rank": 14,
+          "role": "SUBSTITUTE",
           "stats": {
             "maps": 7,
             "rating": 1.24,
@@ -1525,7 +1520,12 @@
         },
         {
           "nick": "Xc8r5ed",
-          "role": "SUBSTITUTE",
+          "role": "PLAYER",
+          "price": 200,
+          "maps": 1,
+          "rating": 0.91,
+          "position": "Снайпер",
+          "rank": 16,
           "stats": {
             "maps": 1,
             "rating": 0.91,
@@ -2092,6 +2092,12 @@
   "leaders": [],
   "news": [
     {
+      "title": "Sigma United eSports обновляет состав",
+      "page": "teams",
+      "kind": "Составы",
+      "date": "2026-12-26T14:52:29.810996+00:00"
+    },
+    {
       "title": "W1N Team обновляет состав",
       "page": "teams",
       "kind": "Составы",
@@ -2218,5 +2224,5 @@
       "date": "2026-12-20T19:33:29.280570+00:00"
     }
   ],
-  "updated": "2026-12-24T21:29:16.898384+00:00"
+  "updated": "2026-12-26T14:52:29.811191+00:00"
 }
