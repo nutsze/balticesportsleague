@@ -20,7 +20,7 @@
   ],
   "teams": [
     {
-      "rank": null,
+      "rank": 22,
       "name": "7ENSE Esports",
       "slug": "7ense-esports",
       "players": [
@@ -33,16 +33,16 @@
           "position": "Без роли",
           "rank": null,
           "stats": {
-            "maps": 0,
-            "rating": 0,
-            "kd": 0,
-            "adr": 0,
-            "kast": 0,
-            "hs": 0,
-            "kills": 0,
-            "deaths": 0,
-            "assists": 0,
-            "rounds": 0
+            "maps": 3,
+            "rating": 1.26,
+            "kd": 1.2,
+            "adr": 88.6,
+            "kast": 68.8,
+            "hs": 58.2,
+            "kills": 55,
+            "deaths": 46,
+            "assists": 11,
+            "rounds": 64
           }
         },
         {
@@ -54,16 +54,16 @@
           "position": "Без роли",
           "rank": null,
           "stats": {
-            "maps": 0,
-            "rating": 0,
-            "kd": 0,
-            "adr": 0,
-            "kast": 0,
-            "hs": 0,
-            "kills": 0,
-            "deaths": 0,
-            "assists": 0,
-            "rounds": 0
+            "maps": 3,
+            "rating": 1.06,
+            "kd": 0.9,
+            "adr": 81,
+            "kast": 65.6,
+            "hs": 59.1,
+            "kills": 44,
+            "deaths": 49,
+            "assists": 18,
+            "rounds": 64
           }
         },
         {
@@ -75,16 +75,16 @@
           "position": "Без роли",
           "rank": null,
           "stats": {
-            "maps": 0,
-            "rating": 0,
-            "kd": 0,
-            "adr": 0,
-            "kast": 0,
-            "hs": 0,
-            "kills": 0,
-            "deaths": 0,
-            "assists": 0,
-            "rounds": 0
+            "maps": 3,
+            "rating": 0.55,
+            "kd": 0.52,
+            "adr": 48,
+            "kast": 54.7,
+            "hs": 52,
+            "kills": 25,
+            "deaths": 48,
+            "assists": 9,
+            "rounds": 64
           }
         },
         {
@@ -96,16 +96,16 @@
           "position": "Без роли",
           "rank": null,
           "stats": {
-            "maps": 0,
-            "rating": 0,
-            "kd": 0,
-            "adr": 0,
-            "kast": 0,
-            "hs": 0,
-            "kills": 0,
-            "deaths": 0,
-            "assists": 0,
-            "rounds": 0
+            "maps": 3,
+            "rating": 1.41,
+            "kd": 1.48,
+            "adr": 98.8,
+            "kast": 71.9,
+            "hs": 40.7,
+            "kills": 59,
+            "deaths": 40,
+            "assists": 14,
+            "rounds": 64
           }
         },
         {
@@ -133,30 +133,46 @@
           "position": "Без роли",
           "rank": null,
           "stats": {
-            "maps": 0,
-            "rating": 0,
-            "kd": 0,
-            "adr": 0,
-            "kast": 0,
-            "hs": 0,
-            "kills": 0,
-            "deaths": 0,
-            "assists": 0,
-            "rounds": 0
+            "maps": 1,
+            "rating": 1.36,
+            "kd": 1.08,
+            "adr": 75.4,
+            "kast": 90.5,
+            "hs": 61.5,
+            "kills": 13,
+            "deaths": 12,
+            "assists": 4,
+            "rounds": 21
+          }
+        },
+        {
+          "nick": "RklBebro",
+          "role": "SUBSTITUTE",
+          "stats": {
+            "maps": 2,
+            "rating": 0.87,
+            "kd": 0.74,
+            "adr": 60,
+            "kast": 58.1,
+            "hs": 47.8,
+            "kills": 23,
+            "deaths": 31,
+            "assists": 8,
+            "rounds": 43
           }
         }
       ],
       "stats": {
-        "maps": 0,
-        "mapWins": 0,
-        "mapWinrate": null,
-        "kd": null,
-        "ct": null,
-        "t": null,
-        "pistol": null,
-        "roundsWon": 0,
-        "roundsLost": 0,
-        "clutches": 0
+        "maps": 3,
+        "mapWins": 2,
+        "mapWinrate": 66.7,
+        "kd": 0.97,
+        "ct": 70,
+        "t": 38.7,
+        "pistol": 50,
+        "roundsWon": 33,
+        "roundsLost": 28,
+        "clutches": 5
       }
     },
     {
@@ -316,7 +332,7 @@
       }
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "BlaZe Esports",
       "slug": "blaze-esports",
       "players": [
@@ -598,16 +614,16 @@
           "position": "Рифлер",
           "rank": 12,
           "stats": {
-            "maps": 2,
-            "rating": 0.96,
-            "kd": 0.93,
-            "adr": 65.8,
-            "kast": 70.7,
-            "hs": 42.3,
-            "kills": 26,
-            "deaths": 28,
-            "assists": 6,
-            "rounds": 41
+            "maps": 3,
+            "rating": 1.01,
+            "kd": 0.98,
+            "adr": 72.7,
+            "kast": 67.7,
+            "hs": 54.5,
+            "kills": 44,
+            "deaths": 45,
+            "assists": 9,
+            "rounds": 62
           }
         },
         {
@@ -619,16 +635,16 @@
           "position": "Рифлер",
           "rank": 12,
           "stats": {
-            "maps": 2,
-            "rating": 0.49,
-            "kd": 0.41,
-            "adr": 45,
-            "kast": 58.5,
-            "hs": 64.3,
-            "kills": 14,
-            "deaths": 34,
-            "assists": 6,
-            "rounds": 41
+            "maps": 3,
+            "rating": 0.58,
+            "kd": 0.54,
+            "adr": 52,
+            "kast": 61.3,
+            "hs": 59.3,
+            "kills": 27,
+            "deaths": 50,
+            "assists": 11,
+            "rounds": 62
           }
         },
         {
@@ -640,16 +656,16 @@
           "position": "Рифлер",
           "rank": 12,
           "stats": {
-            "maps": 2,
-            "rating": 1.14,
-            "kd": 1,
-            "adr": 100,
-            "kast": 68.3,
-            "hs": 51.6,
-            "kills": 31,
-            "deaths": 31,
-            "assists": 12,
-            "rounds": 41
+            "maps": 3,
+            "rating": 1.13,
+            "kd": 1.04,
+            "adr": 92.7,
+            "kast": 69.4,
+            "hs": 42.6,
+            "kills": 47,
+            "deaths": 45,
+            "assists": 14,
+            "rounds": 62
           }
         },
         {
@@ -661,16 +677,16 @@
           "position": "Снайпер",
           "rank": 12,
           "stats": {
-            "maps": 2,
-            "rating": 0.72,
-            "kd": 0.74,
-            "adr": 61.1,
-            "kast": 65.9,
-            "hs": 21.7,
-            "kills": 23,
-            "deaths": 31,
-            "assists": 8,
-            "rounds": 41
+            "maps": 3,
+            "rating": 0.85,
+            "kd": 0.85,
+            "adr": 67.6,
+            "kast": 69.4,
+            "hs": 33.3,
+            "kills": 39,
+            "deaths": 46,
+            "assists": 12,
+            "rounds": 62
           }
         },
         {
@@ -682,56 +698,56 @@
           "position": "Поддержка",
           "rank": 12,
           "stats": {
-            "maps": 2,
-            "rating": 0.87,
-            "kd": 0.82,
-            "adr": 71.8,
-            "kast": 65.9,
-            "hs": 55.6,
-            "kills": 27,
-            "deaths": 33,
-            "assists": 11,
-            "rounds": 41
+            "maps": 3,
+            "rating": 0.71,
+            "kd": 0.67,
+            "adr": 63.8,
+            "kast": 61.3,
+            "hs": 51.5,
+            "kills": 33,
+            "deaths": 49,
+            "assists": 18,
+            "rounds": 62
           }
         }
       ],
       "stats": {
-        "maps": 2,
+        "maps": 3,
         "mapWins": 0,
         "mapWinrate": 0,
-        "kd": 0.77,
-        "ct": 50,
-        "t": 26.3,
-        "pistol": 25,
-        "roundsWon": 15,
-        "roundsLost": 24,
+        "kd": 0.81,
+        "ct": 58.6,
+        "t": 20,
+        "pistol": 33.3,
+        "roundsWon": 23,
+        "roundsLost": 36,
         "clutches": 1
       }
     },
     {
-      "rank": 13,
+      "rank": 10,
       "name": "Heavenly Spirit",
       "slug": "heavenly-spirit",
       "players": [
         {
-          "nick": "krystalxgod",
+          "nick": "KiseRyota",
           "role": "CAPTAIN",
-          "price": 225,
-          "maps": 3,
-          "rating": 1.48,
-          "position": "Снайпер",
-          "rank": 13,
+          "price": 200,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": 10,
           "stats": {
-            "maps": 4,
-            "rating": 1.34,
-            "kd": 1.22,
-            "adr": 87.1,
-            "kast": 73.9,
-            "hs": 51.6,
-            "kills": 62,
-            "deaths": 51,
-            "assists": 16,
-            "rounds": 69
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
           }
         },
         {
@@ -798,13 +814,29 @@
           }
         },
         {
-          "nick": "swok1nz",
+          "nick": "krystalxgod",
           "role": "PLAYER",
-          "price": 190,
-          "maps": 3,
-          "rating": 0.86,
-          "position": "Рифлер",
-          "rank": 13,
+          "price": 220,
+          "maps": 4,
+          "rating": 1.34,
+          "position": "Снайпер",
+          "rank": 10,
+          "stats": {
+            "maps": 4,
+            "rating": 1.34,
+            "kd": 1.22,
+            "adr": 87.1,
+            "kast": 73.9,
+            "hs": 51.6,
+            "kills": 62,
+            "deaths": 51,
+            "assists": 16,
+            "rounds": 69
+          }
+        },
+        {
+          "nick": "swok1nz",
+          "role": "SUBSTITUTE",
           "stats": {
             "maps": 4,
             "rating": 0.89,
@@ -816,6 +848,27 @@
             "deaths": 52,
             "assists": 22,
             "rounds": 73
+          }
+        },
+        {
+          "nick": "LDK",
+          "role": "PLAYER",
+          "price": 200,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": 10,
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
           }
         }
       ],
@@ -952,7 +1005,7 @@
       }
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Nevermore team",
       "slug": "nevermore-team",
       "players": [
@@ -1108,7 +1161,7 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 15,
       "name": "W1N Team",
       "slug": "quantum",
       "players": [
@@ -1121,16 +1174,16 @@
           "position": "Снайпер",
           "rank": 11,
           "stats": {
-            "maps": 6,
-            "rating": 1.45,
-            "kd": 1.49,
-            "adr": 99.8,
-            "kast": 80.1,
-            "hs": 51.5,
-            "kills": 130,
-            "deaths": 87,
-            "assists": 32,
-            "rounds": 136
+            "maps": 8,
+            "rating": 1.47,
+            "kd": 1.51,
+            "adr": 99.5,
+            "kast": 78.4,
+            "hs": 53,
+            "kills": 168,
+            "deaths": 111,
+            "assists": 41,
+            "rounds": 176
           }
         },
         {
@@ -1163,16 +1216,16 @@
           "position": "Рифлер",
           "rank": 11,
           "stats": {
-            "maps": 7,
+            "maps": 9,
             "rating": 1.07,
-            "kd": 1.07,
-            "adr": 83.5,
-            "kast": 73.1,
-            "hs": 46.3,
-            "kills": 121,
-            "deaths": 113,
-            "assists": 47,
-            "rounds": 160
+            "kd": 1.06,
+            "adr": 79.9,
+            "kast": 71,
+            "hs": 45.6,
+            "kills": 147,
+            "deaths": 139,
+            "assists": 52,
+            "rounds": 200
           }
         },
         {
@@ -1184,16 +1237,16 @@
           "position": "Без роли",
           "rank": 11,
           "stats": {
-            "maps": 1,
-            "rating": 1.25,
-            "kd": 1.15,
-            "adr": 98.2,
-            "kast": 70.6,
-            "hs": 73.3,
-            "kills": 15,
-            "deaths": 13,
-            "assists": 5,
-            "rounds": 17
+            "maps": 3,
+            "rating": 0.66,
+            "kd": 0.6,
+            "adr": 60.5,
+            "kast": 61.4,
+            "hs": 62.1,
+            "kills": 29,
+            "deaths": 48,
+            "assists": 16,
+            "rounds": 57
           }
         },
         {
@@ -1205,16 +1258,16 @@
           "position": "Без роли",
           "rank": 13,
           "stats": {
-            "maps": 1,
-            "rating": 1.45,
-            "kd": 2,
-            "adr": 98.2,
-            "kast": 70.6,
-            "hs": 61.1,
-            "kills": 18,
-            "deaths": 9,
-            "assists": 3,
-            "rounds": 17
+            "maps": 3,
+            "rating": 1.4,
+            "kd": 1.54,
+            "adr": 96.7,
+            "kast": 77.2,
+            "hs": 46.3,
+            "kills": 54,
+            "deaths": 35,
+            "assists": 16,
+            "rounds": 57
           }
         },
         {
@@ -1226,34 +1279,34 @@
           "position": "Снайпер",
           "rank": 11,
           "stats": {
-            "maps": 4,
-            "rating": 1.13,
-            "kd": 1.15,
-            "adr": 82,
-            "kast": 79.2,
-            "hs": 49.3,
-            "kills": 75,
-            "deaths": 65,
-            "assists": 13,
-            "rounds": 96
+            "maps": 6,
+            "rating": 1.05,
+            "kd": 1.03,
+            "adr": 77.9,
+            "kast": 75.7,
+            "hs": 51.5,
+            "kills": 97,
+            "deaths": 94,
+            "assists": 23,
+            "rounds": 136
           }
         }
       ],
       "stats": {
-        "maps": 7,
+        "maps": 8,
         "mapWins": 5,
-        "mapWinrate": 71.4,
-        "kd": 1.1,
-        "ct": 66.7,
-        "t": 56.3,
-        "pistol": 58.3,
-        "roundsWon": 80,
-        "roundsLost": 50,
-        "clutches": 9
+        "mapWinrate": 62.5,
+        "kd": 1.07,
+        "ct": 59.7,
+        "t": 56.2,
+        "pistol": 57.1,
+        "roundsWon": 87,
+        "roundsLost": 63,
+        "clutches": 10
       }
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "KRAIT TEAM",
       "slug": "row-team",
       "players": [
@@ -1409,7 +1462,7 @@
       }
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "Sigma United eSports",
       "slug": "sigma-united-esports",
       "players": [
@@ -1554,7 +1607,7 @@
       }
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "Synapse Team",
       "slug": "synapseteam",
       "players": [
@@ -1662,6 +1715,22 @@
             "assists": 0,
             "rounds": 0
           }
+        },
+        {
+          "nick": "Kudos",
+          "role": "SUBSTITUTE",
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
         }
       ],
       "stats": {
@@ -1678,7 +1747,7 @@
       }
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "Vixen Academy Main",
       "slug": "vixen-academy-main",
       "players": [
@@ -1691,16 +1760,16 @@
           "position": "Рифлер",
           "rank": null,
           "stats": {
-            "maps": 6,
-            "rating": 1.23,
-            "kd": 1.17,
-            "adr": 91.5,
-            "kast": 73.7,
-            "hs": 38.7,
-            "kills": 111,
-            "deaths": 95,
-            "assists": 30,
-            "rounds": 133
+            "maps": 7,
+            "rating": 1.2,
+            "kd": 1.11,
+            "adr": 90.6,
+            "kast": 73.3,
+            "hs": 39,
+            "kills": 118,
+            "deaths": 106,
+            "assists": 36,
+            "rounds": 146
           }
         },
         {
@@ -1712,16 +1781,16 @@
           "position": "Рифлер",
           "rank": null,
           "stats": {
-            "maps": 5,
-            "rating": 1.16,
-            "kd": 1.12,
-            "adr": 91.8,
-            "kast": 67.5,
-            "hs": 36.6,
-            "kills": 93,
-            "deaths": 83,
+            "maps": 6,
+            "rating": 1.1,
+            "kd": 1.06,
+            "adr": 88,
+            "kast": 66.9,
+            "hs": 37.6,
+            "kills": 101,
+            "deaths": 95,
             "assists": 24,
-            "rounds": 114
+            "rounds": 127
           }
         },
         {
@@ -1754,16 +1823,16 @@
           "position": "Рифлер",
           "rank": 32,
           "stats": {
-            "maps": 2,
-            "rating": 1.1,
-            "kd": 1.13,
-            "adr": 89.9,
-            "kast": 66,
-            "hs": 65.7,
-            "kills": 35,
-            "deaths": 31,
-            "assists": 12,
-            "rounds": 47
+            "maps": 3,
+            "rating": 0.98,
+            "kd": 0.93,
+            "adr": 85.8,
+            "kast": 65,
+            "hs": 65.9,
+            "kills": 41,
+            "deaths": 44,
+            "assists": 14,
+            "rounds": 60
           }
         },
         {
@@ -1775,45 +1844,45 @@
           "position": "Без роли",
           "rank": null,
           "stats": {
-            "maps": 2,
-            "rating": 1.14,
-            "kd": 1.11,
-            "adr": 72.4,
-            "kast": 63.8,
-            "hs": 35.5,
-            "kills": 31,
-            "deaths": 28,
-            "assists": 3,
-            "rounds": 47
+            "maps": 3,
+            "rating": 0.99,
+            "kd": 0.9,
+            "adr": 65.6,
+            "kast": 65,
+            "hs": 34.3,
+            "kills": 35,
+            "deaths": 39,
+            "assists": 5,
+            "rounds": 60
           }
         },
         {
           "nick": "M3wo",
           "role": "SUBSTITUTE",
           "stats": {
-            "maps": 12,
-            "rating": 0.95,
-            "kd": 0.86,
-            "adr": 79.1,
-            "kast": 58.8,
-            "hs": 54.1,
-            "kills": 157,
-            "deaths": 182,
+            "maps": 13,
+            "rating": 0.91,
+            "kd": 0.84,
+            "adr": 76.9,
+            "kast": 57.2,
+            "hs": 53.4,
+            "kills": 163,
+            "deaths": 195,
             "assists": 30,
-            "rounds": 216
+            "rounds": 229
           }
         }
       ],
       "stats": {
-        "maps": 2,
+        "maps": 3,
         "mapWins": 1,
-        "mapWinrate": 50,
-        "kd": 0.92,
-        "ct": 56.5,
-        "t": 45.5,
-        "pistol": 50,
+        "mapWinrate": 33.3,
+        "kd": 0.81,
+        "ct": 38.2,
+        "t": 43.5,
+        "pistol": 40,
         "roundsWon": 23,
-        "roundsLost": 22,
+        "roundsLost": 34,
         "clutches": 0
       }
     },
@@ -1968,6 +2037,24 @@
   "leaders": [],
   "news": [
     {
+      "title": "Synapse Team обновляет состав",
+      "page": "teams",
+      "kind": "Составы",
+      "date": "2026-12-27T20:59:21.204144+00:00"
+    },
+    {
+      "title": "Heavenly Spirit обновляет состав",
+      "page": "teams",
+      "kind": "Составы",
+      "date": "2026-12-27T20:59:21.204144+00:00"
+    },
+    {
+      "title": "7ENSE Esports обновляет состав",
+      "page": "teams",
+      "kind": "Составы",
+      "date": "2026-12-27T20:59:21.204144+00:00"
+    },
+    {
       "title": "Vixen Academy Main обновляет состав",
       "page": "teams",
       "kind": "Составы",
@@ -2098,25 +2185,7 @@
       "page": "teams",
       "kind": "Участники",
       "date": "2026-12-22T01:20:35.790421+00:00"
-    },
-    {
-      "title": "X-cyber esports присоединяется к Winter Qualifier",
-      "page": "teams",
-      "kind": "Участники",
-      "date": "2026-12-21T18:52:54.831743+00:00"
-    },
-    {
-      "title": "Synapse Team присоединяется к Winter Qualifier",
-      "page": "teams",
-      "kind": "Участники",
-      "date": "2026-12-21T18:52:54.831743+00:00"
-    },
-    {
-      "title": "Sigma United eSports присоединяется к Winter Qualifier",
-      "page": "teams",
-      "kind": "Участники",
-      "date": "2026-12-21T18:52:54.831743+00:00"
     }
   ],
-  "updated": "2026-12-27T16:36:59.019387+00:00"
+  "updated": "2026-12-27T20:59:21.204266+00:00"
 }
