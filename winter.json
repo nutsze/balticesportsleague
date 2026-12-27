@@ -741,12 +741,7 @@
         },
         {
           "nick": "mAVR1K",
-          "role": "PLAYER",
-          "price": 195,
-          "maps": 3,
-          "rating": 1.02,
-          "position": "Рифлер",
-          "rank": 13,
+          "role": "SUBSTITUTE",
           "stats": {
             "maps": 3,
             "rating": 1,
@@ -800,6 +795,27 @@
             "deaths": 38,
             "assists": 17,
             "rounds": 56
+          }
+        },
+        {
+          "nick": "KiseRyota",
+          "role": "PLAYER",
+          "price": 195,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": 11,
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
           }
         }
       ],
@@ -1461,22 +1477,6 @@
           }
         },
         {
-          "nick": "foront",
-          "role": "SUBSTITUTE",
-          "stats": {
-            "maps": 7,
-            "rating": 1.24,
-            "kd": 1.15,
-            "adr": 88.6,
-            "kast": 69.2,
-            "hs": 51.9,
-            "kills": 133,
-            "deaths": 116,
-            "assists": 32,
-            "rounds": 159
-          }
-        },
-        {
           "nick": "sorento",
           "role": "PLAYER",
           "price": 210,
@@ -1968,6 +1968,18 @@
   "leaders": [],
   "news": [
     {
+      "title": "Sigma United eSports обновляет состав",
+      "page": "teams",
+      "kind": "Составы",
+      "date": "2026-12-27T09:24:20.743840+00:00"
+    },
+    {
+      "title": "Heavenly Spirit обновляет состав",
+      "page": "teams",
+      "kind": "Составы",
+      "date": "2026-12-27T09:24:20.743840+00:00"
+    },
+    {
       "title": "Обновлён список участников Winter Qualifier",
       "page": "teams",
       "kind": "Участники",
@@ -2106,5 +2118,5 @@
       "date": "2026-12-20T19:33:29.280570+00:00"
     }
   ],
-  "updated": "2026-12-26T23:00:15.301690+00:00"
+  "updated": "2026-12-27T09:24:20.744000+00:00"
 }
