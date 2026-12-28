@@ -109,22 +109,6 @@
           }
         },
         {
-          "nick": "kaptilka",
-          "role": "SUBSTITUTE",
-          "stats": {
-            "maps": 0,
-            "rating": 0,
-            "kd": 0,
-            "adr": 0,
-            "kast": 0,
-            "hs": 0,
-            "kills": 0,
-            "deaths": 0,
-            "assists": 0,
-            "rounds": 0
-          }
-        },
-        {
           "nick": "cayn0xxxx",
           "role": "PLAYER",
           "price": 190,
@@ -167,10 +151,10 @@
         "mapWins": 2,
         "mapWinrate": 66.7,
         "kd": 0.97,
-        "ct": 70,
-        "t": 38.7,
+        "ct": 71.9,
+        "t": 40.6,
         "pistol": 50,
-        "roundsWon": 33,
+        "roundsWon": 36,
         "roundsLost": 28,
         "clutches": 5
       }
@@ -323,11 +307,11 @@
         "mapWins": 1,
         "mapWinrate": 33.3,
         "kd": 0.7,
-        "ct": 36.4,
-        "t": 20,
-        "pistol": 60,
-        "roundsWon": 13,
-        "roundsLost": 34,
+        "ct": 39.1,
+        "t": 22.2,
+        "pistol": 50,
+        "roundsWon": 15,
+        "roundsLost": 35,
         "clutches": 2
       }
     },
@@ -468,11 +452,11 @@
         "mapWins": 3,
         "mapWinrate": 60,
         "kd": 0.9,
-        "ct": 54.5,
-        "t": 36.4,
-        "pistol": 50,
-        "roundsWon": 46,
-        "roundsLost": 53,
+        "ct": 53.4,
+        "t": 37.8,
+        "pistol": 60,
+        "roundsWon": 49,
+        "roundsLost": 55,
         "clutches": 4
       }
     },
@@ -592,10 +576,10 @@
         "mapWins": 0,
         "mapWinrate": 0,
         "kd": 0.94,
-        "ct": 54.5,
+        "ct": 58.3,
         "t": 33.3,
         "pistol": 50,
-        "roundsWon": 10,
+        "roundsWon": 11,
         "roundsLost": 13,
         "clutches": 1
       }
@@ -716,17 +700,17 @@
         "mapWins": 0,
         "mapWinrate": 0,
         "kd": 0.81,
-        "ct": 58.6,
-        "t": 20,
-        "pistol": 33.3,
+        "ct": 56.7,
+        "t": 18.8,
+        "pistol": 16.7,
         "roundsWon": 23,
-        "roundsLost": 36,
+        "roundsLost": 39,
         "clutches": 1
       }
     },
     {
       "rank": 10,
-      "name": "Heavenly Spirit",
+      "name": "LAURA Team",
       "slug": "heavenly-spirit",
       "players": [
         {
@@ -877,11 +861,11 @@
         "mapWins": 1,
         "mapWinrate": 25,
         "kd": 0.78,
-        "ct": 45.9,
-        "t": 31.3,
-        "pistol": 37.5,
-        "roundsWon": 27,
-        "roundsLost": 42,
+        "ct": 43.6,
+        "t": 35.3,
+        "pistol": 50,
+        "roundsWon": 29,
+        "roundsLost": 44,
         "clutches": 2
       }
     },
@@ -1152,11 +1136,11 @@
         "mapWins": 2,
         "mapWinrate": 50,
         "kd": 1.01,
-        "ct": 59.5,
-        "t": 56.7,
-        "pistol": 57.1,
-        "roundsWon": 39,
-        "roundsLost": 28,
+        "ct": 59,
+        "t": 56.3,
+        "pistol": 62.5,
+        "roundsWon": 41,
+        "roundsLost": 30,
         "clutches": 2
       }
     },
@@ -1297,11 +1281,11 @@
         "mapWins": 5,
         "mapWinrate": 62.5,
         "kd": 1.07,
-        "ct": 59.7,
-        "t": 56.2,
-        "pistol": 57.1,
-        "roundsWon": 87,
-        "roundsLost": 63,
+        "ct": 59.8,
+        "t": 56.6,
+        "pistol": 60,
+        "roundsWon": 92,
+        "roundsLost": 66,
         "clutches": 10
       }
     },
@@ -1598,11 +1582,11 @@
         "mapWins": 4,
         "mapWinrate": 50,
         "kd": 0.91,
-        "ct": 38.8,
-        "t": 55.7,
+        "ct": 38.6,
+        "t": 54.8,
         "pistol": 50,
-        "roundsWon": 80,
-        "roundsLost": 88,
+        "roundsWon": 83,
+        "roundsLost": 93,
         "clutches": 5
       }
     },
@@ -1738,11 +1722,11 @@
         "mapWins": 0,
         "mapWinrate": 0,
         "kd": 0.68,
-        "ct": 36.4,
+        "ct": 33.3,
         "t": 16.7,
-        "pistol": 50,
+        "pistol": 0,
         "roundsWon": 5,
-        "roundsLost": 12,
+        "roundsLost": 13,
         "clutches": 2
       }
     },
@@ -1878,11 +1862,11 @@
         "mapWins": 1,
         "mapWinrate": 33.3,
         "kd": 0.81,
-        "ct": 38.2,
-        "t": 43.5,
-        "pistol": 40,
+        "ct": 36.1,
+        "t": 41.7,
+        "pistol": 33.3,
         "roundsWon": 23,
-        "roundsLost": 34,
+        "roundsLost": 37,
         "clutches": 0
       }
     },
@@ -2018,11 +2002,11 @@
         "mapWins": 4,
         "mapWinrate": 44.4,
         "kd": 1,
-        "ct": 53.8,
-        "t": 50.5,
-        "pistol": 72.2,
-        "roundsWon": 90,
-        "roundsLost": 83,
+        "ct": 53,
+        "t": 52.5,
+        "pistol": 66.7,
+        "roundsWon": 96,
+        "roundsLost": 86,
         "clutches": 7
       }
     }
@@ -2036,6 +2020,12 @@
   "matches": 0,
   "leaders": [],
   "news": [
+    {
+      "title": "7ENSE Esports обновляет состав",
+      "page": "teams",
+      "kind": "Составы",
+      "date": "2026-12-28T18:56:07.433481+00:00"
+    },
     {
       "title": "Synapse Team обновляет состав",
       "page": "teams",
@@ -2179,13 +2169,7 @@
       "page": "teams",
       "kind": "Составы",
       "date": "2026-12-22T15:49:46.313374+00:00"
-    },
-    {
-      "title": "KRAIT TEAM присоединяется к Winter Qualifier",
-      "page": "teams",
-      "kind": "Участники",
-      "date": "2026-12-22T01:20:35.790421+00:00"
     }
   ],
-  "updated": "2026-12-27T20:59:21.204266+00:00"
+  "updated": "2026-12-28T18:56:07.433610+00:00"
 }
