@@ -461,7 +461,7 @@
       }
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "EXD Team",
       "slug": "exd-team",
       "players": [
@@ -1290,7 +1290,7 @@
       }
     },
     {
-      "rank": 40,
+      "rank": 41,
       "name": "KRAIT TEAM",
       "slug": "row-team",
       "players": [
@@ -1591,7 +1591,7 @@
       }
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "Synapse Team",
       "slug": "synapseteam",
       "players": [
@@ -2171,5 +2171,5 @@
       "date": "2026-12-22T15:49:46.313374+00:00"
     }
   ],
-  "updated": "2026-12-28T18:56:07.433610+00:00"
+  "updated": "2026-12-29T02:20:57.002734+00:00"
 }
