@@ -1036,27 +1036,6 @@
           }
         },
         {
-          "nick": "Vast0k",
-          "role": "PLAYER",
-          "price": 225,
-          "maps": 4,
-          "rating": 1.53,
-          "position": "Снайпер",
-          "rank": 23,
-          "stats": {
-            "maps": 4,
-            "rating": 1.53,
-            "kd": 1.55,
-            "adr": 101.1,
-            "kast": 76.1,
-            "hs": 35.6,
-            "kills": 73,
-            "deaths": 47,
-            "assists": 12,
-            "rounds": 71
-          }
-        },
-        {
           "nick": "kurosio-_-101",
           "role": "SUBSTITUTE",
           "stats": {
@@ -1089,13 +1068,13 @@
           }
         },
         {
-          "nick": "incredible",
+          "nick": "p1xep",
           "role": "PLAYER",
           "price": 195,
           "maps": 0,
           "rating": null,
           "position": "Без роли",
-          "rank": 22,
+          "rank": 23,
           "stats": {
             "maps": 0,
             "rating": 0,
@@ -1110,13 +1089,13 @@
           }
         },
         {
-          "nick": "p1xep",
+          "nick": "VaLkyr1e",
           "role": "PLAYER",
           "price": 195,
           "maps": 0,
           "rating": null,
           "position": "Без роли",
-          "rank": 23,
+          "rank": 22,
           "stats": {
             "maps": 0,
             "rating": 0,
@@ -1235,12 +1214,7 @@
         },
         {
           "nick": "P1kstar",
-          "role": "PLAYER",
-          "price": 210,
-          "maps": 3,
-          "rating": 1.14,
-          "position": "Снайпер",
-          "rank": 11,
+          "role": "SUBSTITUTE",
           "stats": {
             "maps": 6,
             "rating": 1.05,
@@ -1252,6 +1226,48 @@
             "deaths": 94,
             "assists": 23,
             "rounds": 136
+          }
+        },
+        {
+          "nick": "frostb1te",
+          "role": "PLAYER",
+          "price": 205,
+          "maps": 6,
+          "rating": 0.99,
+          "position": "Энтри",
+          "rank": 8,
+          "stats": {
+            "maps": 6,
+            "rating": 0.99,
+            "kd": 0.93,
+            "adr": 78.9,
+            "kast": 72.7,
+            "hs": 60,
+            "kills": 100,
+            "deaths": 108,
+            "assists": 36,
+            "rounds": 143
+          }
+        },
+        {
+          "nick": "dekosuk",
+          "role": "PLAYER",
+          "price": 200,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": 8,
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
           }
         }
       ],
@@ -1597,12 +1613,7 @@
         },
         {
           "nick": "Sxmth1ng",
-          "role": "PLAYER",
-          "price": 195,
-          "maps": 1,
-          "rating": 0.95,
-          "position": "Энтри",
-          "rank": 24,
+          "role": "SUBSTITUTE",
           "stats": {
             "maps": 1,
             "rating": 1.02,
@@ -1682,6 +1693,27 @@
         {
           "nick": "Kudos",
           "role": "SUBSTITUTE",
+          "stats": {
+            "maps": 0,
+            "rating": 0,
+            "kd": 0,
+            "adr": 0,
+            "kast": 0,
+            "hs": 0,
+            "kills": 0,
+            "deaths": 0,
+            "assists": 0,
+            "rounds": 0
+          }
+        },
+        {
+          "nick": "synd3x",
+          "role": "PLAYER",
+          "price": 195,
+          "maps": 0,
+          "rating": null,
+          "position": "Без роли",
+          "rank": 24,
           "stats": {
             "maps": 0,
             "rating": 0,
@@ -2000,6 +2032,24 @@
   "leaders": [],
   "news": [
     {
+      "title": "Synapse Team обновляет состав",
+      "page": "teams",
+      "kind": "Составы",
+      "date": "2026-12-31T00:02:39.335637+00:00"
+    },
+    {
+      "title": "W1N Team обновляет состав",
+      "page": "teams",
+      "kind": "Составы",
+      "date": "2026-12-31T00:02:39.335637+00:00"
+    },
+    {
+      "title": "Nevermore team обновляет состав",
+      "page": "teams",
+      "kind": "Составы",
+      "date": "2026-12-31T00:02:39.335637+00:00"
+    },
+    {
       "title": "W1N Team обновляет состав",
       "page": "teams",
       "kind": "Составы",
@@ -2130,25 +2180,7 @@
       "page": "teams",
       "kind": "Участники",
       "date": "2026-12-22T21:25:50.127091+00:00"
-    },
-    {
-      "title": "m9co обновляет состав",
-      "page": "teams",
-      "kind": "Составы",
-      "date": "2026-12-22T21:25:50.127091+00:00"
-    },
-    {
-      "title": "Synapse Team обновляет состав",
-      "page": "teams",
-      "kind": "Составы",
-      "date": "2026-12-22T15:49:46.313374+00:00"
-    },
-    {
-      "title": "W1N Team присоединяется к Winter Qualifier",
-      "page": "teams",
-      "kind": "Участники",
-      "date": "2026-12-22T15:49:46.313374+00:00"
     }
   ],
-  "updated": "2026-12-30T18:43:05.465072+00:00"
+  "updated": "2026-12-31T00:02:39.335797+00:00"
 }
