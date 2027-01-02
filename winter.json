@@ -1171,27 +1171,6 @@
           }
         },
         {
-          "nick": "tobiyache",
-          "role": "PLAYER",
-          "price": 205,
-          "maps": 6,
-          "rating": 1.11,
-          "position": "Рифлер",
-          "rank": 11,
-          "stats": {
-            "maps": 9,
-            "rating": 1.07,
-            "kd": 1.06,
-            "adr": 79.9,
-            "kast": 71,
-            "hs": 45.6,
-            "kills": 147,
-            "deaths": 139,
-            "assists": 52,
-            "rounds": 200
-          }
-        },
-        {
           "nick": "NEX",
           "role": "PLAYER",
           "price": 195,
@@ -1773,27 +1752,6 @@
           }
         },
         {
-          "nick": "av1s0n",
-          "role": "PLAYER",
-          "price": 200,
-          "maps": 3,
-          "rating": 1.21,
-          "position": "Рифлер",
-          "rank": null,
-          "stats": {
-            "maps": 5,
-            "rating": 0.92,
-            "kd": 0.84,
-            "adr": 68.7,
-            "kast": 67.5,
-            "hs": 50.7,
-            "kills": 69,
-            "deaths": 82,
-            "assists": 27,
-            "rounds": 114
-          }
-        },
-        {
           "nick": "Manna",
           "role": "PLAYER",
           "price": 195,
@@ -2016,6 +1974,18 @@
   "leaders": [],
   "news": [
     {
+      "title": "Vixen Academy Main обновляет состав",
+      "page": "teams",
+      "kind": "Составы",
+      "date": "2027-01-02T17:23:27.366067+00:00"
+    },
+    {
+      "title": "W1N Team обновляет состав",
+      "page": "teams",
+      "kind": "Составы",
+      "date": "2027-01-02T17:23:27.366067+00:00"
+    },
+    {
       "title": "Synapse Team обновляет состав",
       "page": "teams",
       "kind": "Составы",
@@ -2152,19 +2122,7 @@
       "page": "teams",
       "kind": "Составы",
       "date": "2026-12-23T15:44:46.487128+00:00"
-    },
-    {
-      "title": "Nevermore team обновляет состав",
-      "page": "teams",
-      "kind": "Составы",
-      "date": "2026-12-23T15:44:46.487128+00:00"
-    },
-    {
-      "title": "BlaZe Esports обновляет состав",
-      "page": "teams",
-      "kind": "Составы",
-      "date": "2026-12-23T15:44:46.487128+00:00"
     }
   ],
-  "updated": "2027-01-02T10:47:12.621996+00:00"
+  "updated": "2027-01-02T17:23:27.366295+00:00"
 }
